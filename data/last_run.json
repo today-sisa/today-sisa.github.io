@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 116,
+   "count": 112,
    "raw_entries": 120
   },
   {
@@ -33,38 +33,38 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 95,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 94,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 97,
+   "count": 99,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 83,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 98,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 89,
-   "raw_entries": 99
+   "count": 96,
+   "raw_entries": 100
   }
  ],
  "notes": [],
@@ -81,98 +81,91 @@
  "picks": [
   {
    "rank": 1,
-   "type": "debate",
+   "type": "useful",
    "source": "JTBC",
-   "title": "수능 만점 받고도 숨는다…AI 부정행위 논란에 ‘쉬쉬’"
+   "title": "'또 해킹' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출"
   },
   {
    "rank": 2,
-   "type": "useful",
-   "source": "YTN",
-   "title": "미국 '과잉 생산 관세' 한국 15% 유지...'25% 인상' 여지는 남겨"
+   "type": "debate",
+   "source": "연합뉴스TV",
+   "title": "떼면 흔적 남는 스티커에 연필 지급…토익도 AI 커닝 차단"
   },
   {
    "rank": 3,
-   "type": "useful",
-   "source": "SBS",
-   "title": "'핵잠 원자로' 추정 장비…회담 요구에 핵으로 답하다"
+   "type": "debate",
+   "source": "JTBC",
+   "title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "SBS",
-   "title": "종부세 19만 명 더 낸다…\"저절로 올랐는데\" 불만도"
+   "source": "JTBC",
+   "title": "조희대 탄핵 분수령 될 전국법관회의…여야 앞다퉈 '호소전'"
   },
   {
    "rank": 5,
    "type": "useful",
    "source": "SBS",
-   "title": "'고물가 우려' 금리 또 인상…내년 성장률 4.1%로 높여"
+   "title": "빈 컵 들고 '두리번'…명동 간 관광객들 '당혹'"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 898,
-   "video_candidates": 3,
+   "body_chars": 0,
+   "video_candidates": 2,
    "video": true,
    "problems": [
-    "오늘의 낱말 '개정안'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '개정안'를 그대로 넣어 다시 쓸 것"
+    "학습용 기사가 너무 짧음 (413자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
-   "alerts": []
-  },
-  {
-   "rank": 2,
-   "body_chars": 1230,
-   "video_candidates": 8,
-   "video": true,
-   "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 다른 나라 물건을 들여올 때 내는 세…",
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 나라와 나라 사이에 물건을 주고받는 …",
-    "사실·의견 문장이(가) 너무 김 (32자, 30자 이내로): 미국은 한국에 대한 관세 상한 15%…",
-    "사실·의견 문장이(가) 너무 김 (32자, 30자 이내로): 미국이 관세를 25%까지 올릴 수 있…",
-    "사실·의견 문장이(가) 너무 김 (37자, 30자 이내로): 이번 발표는 실제로 관세를 높이려는 …",
-    "사실·의견 문장이(가) 너무 김 (37자, 30자 이내로): 우리 정부가 글로벌 공급 과잉을 유발…",
-    "발문 impact_question이(가) 너무 김 (33자, 30자 이내로): 다른 나라와의 무역 갈등은 우리 생활…"
-   ],
-   "alerts": []
-  },
-  {
-   "rank": 3,
-   "body_chars": 1891,
-   "video_candidates": 1,
-   "video": true,
-   "problems": [],
    "alerts": [
     "아이들이 불안해할 수 있어요"
    ]
   },
   {
-   "rank": 4,
-   "body_chars": 1653,
+   "rank": 2,
+   "body_chars": 1324,
    "video_candidates": 1,
-   "video": false,
+   "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 비싼 집을 가진 사람이 내는 세금이에…",
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 정부가 정한 집의 공식적인 가격이에요…",
-    "도전 문항이(가) 너무 김 (49자, 45자 이내로): 집값을 올리지 않았는데 세금이 늘어나…"
+    "학습용 기사가 너무 짧음 (447자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
+   "alerts": []
+  },
+  {
+   "rank": 3,
+   "body_chars": 1771,
+   "video_candidates": 5,
+   "video": true,
+   "problems": [
+    "발문 issue이(가) 너무 김 (32자, 30자 이내로): 집값이 떨어질 때 정부가 집을 사들이…",
+    "오늘의 낱말 '임대'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '임대'를 그대로 넣어 다시 쓸 것",
+    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
+   ],
+   "alerts": []
+  },
+  {
+   "rank": 4,
+   "body_chars": 2830,
+   "video_candidates": 4,
+   "video": true,
+   "problems": [
+    "학습용 기사가 너무 짧음 (325자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 1746,
-   "video_candidates": 1,
-   "video": false,
+   "body_chars": 1892,
+   "video_candidates": 2,
+   "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 은행에서 돈을 빌려주는 쉬운 방법이에…",
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 물건을 살 때 꼭 내야 하는 세금이에…",
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 공장에서 물건을 만들 때 드는 돈이에…",
-    "학습용 기사가 너무 짧음 (325자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "학습용 기사가 너무 짧음 (349자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-11-27T05:52+09:00"
+ "finished_at": "2026-11-30T05:52+09:00"
 }

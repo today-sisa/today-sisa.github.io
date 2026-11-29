@@ -1,0 +1,689 @@
+{
+ "version": 2,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T05:52+09:00",
+ "hidden": false,
+ "sample": false,
+ "items": [
+  {
+   "title": "인터넷 우체국 해킹으로 개인 정보 유출",
+   "words": [
+    {
+     "word": "해킹",
+     "meaning": "남의 컴퓨터에 몰래 침입해요",
+     "wrong": [
+      "컴퓨터 고장 난 것을 고쳐요",
+      "인터넷 선을 새것으로 바꿔요"
+     ]
+    },
+    {
+     "word": "유출",
+     "meaning": "중요한 정보가 밖으로 새어나가요",
+     "wrong": [
+      "물건을 상자에 안전하게 넣어요",
+      "편지를 우체통에 바르게 넣어요"
+     ]
+    }
+   ],
+   "summary": [
+    "인터넷 우체국이 해킹 공격을 받았어요.",
+    "등기우편 이용자 정보가 유출됐어요.",
+    "정부는 피해 규모를 조사하고 있어요."
+   ],
+   "five_w": {
+    "who": "우정사업본부와 해커",
+    "when": "최근",
+    "where": "인터넷 우체국",
+    "what": "개인 정보 유출",
+    "how": "해외 인터넷 주소로",
+    "why": "보안을 뚫고 침입해"
+   },
+   "activity": {
+    "impact_question": "내 정보가 새어나가면 어떤 일이 생길까요?",
+    "wonder_question": "비밀 번호는 어떻게 바꿔야 안전할까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "인터넷 우체국이 외부 해킹을 당했어요.",
+     "answer": "사실",
+     "reason": "조사로 확인된 일이에요."
+    },
+    {
+     "sentence": "11만 명 넘는 정보가 유출되었어요.",
+     "answer": "사실",
+     "reason": "우정사업본부가 밝힌 수치예요."
+    },
+    {
+     "sentence": "누구나 해킹을 쉽게 막을 수 있어요.",
+     "answer": "의견",
+     "reason": "사람마다 다르게 생각해요."
+    },
+    {
+     "sentence": "앞으로 해킹 피해가 더 줄어들 거예요.",
+     "answer": "의견",
+     "reason": "아직 일어나지 않은 일이에요."
+    }
+   ],
+   "challenge": "내 정보를 지키기 위해 내가 실천할 수 있는 한 가지는 무엇인가요?",
+   "article": {
+    "happened": [
+     "최근 인터넷 우체국이 외부에서 해킹 공격을 받았다. 이 사건으로 등기우편 서비스를 이용하던 사람들의 정보가 빠져나갔다. 과학기술정보통신부와 우정사업본부는 이 사실을 확인하고 즉시 조사에 들어갔다.",
+     "이번 공격은 해외 인터넷 프로토콜(IP)을 이용해 이루어졌다. 해커들은 보안이 허술한 틈을 타 시스템에 몰래 침입했다. 이 과정에서 법인을 포함해 11만 명이 넘는 이용자의 소중한 정보가 유출됐다.",
+     "우체국 측은 피해를 입은 이용자들에게 이 사실을 알리고 있다. 비밀번호 변경 등 추가 피해를 막기 위한 조치를 안내하는 중이다. 더 정확한 피해 규모와 원인도 계속 파악하고 있다."
+    ],
+    "why": "정부는 이번 해킹 사고의 정확한 원인을 철저히 조사할 예정이다. 앞으로 공공기관의 인터넷 보안을 더 단단하게 강화하여 비슷한 일이 다시 일어나지 않도록 막겠다고 밝혔다.",
+    "background": {
+     "title": "인터넷 주소(IP)란 무엇일까요?",
+     "text": "인터넷을 쓸 때 컴퓨터마다 붙는 고유한 번호예요. 우체국 주소처럼 어디서 접속했는지 알 수 있어요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 인권 존중과 정의로운 사회",
+    "사회 6-1 우리나라의 정치 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "내 이름이나 전화번호로 나쁜 연락이 올 수 있어요.",
+     "wonder_question": "비밀번호는 주기적으로 바꾸고 쉬운 번호는 쓰지 않아요.",
+     "challenge": "비밀번호를 자주 바꾸고 모르는 링크는 누르지 않아요."
+    },
+    "extra_questions": [
+     "개인 정보가 유출되었을 때 가장 먼저 해야 할 일은 무엇일까요?",
+     "공공기관 누리집을 이용할 때 우리가 조심해야 할 점은 무엇일까요?"
+    ],
+    "cautions": [
+     "해킹이나 개인 정보 유출이라는 단어가 아이들에게 무섭게 느껴지지 않도록 평소 보안의 중요성을 차분하게 지도해 주세요."
+    ]
+   },
+   "rank": 1,
+   "type": "useful",
+   "category": "사회",
+   "topic": "인터넷우체국 해킹",
+   "reason": "공공기관 해킹으로 대규모 개인정보가 유출된 사건으로 디지털 시대 정보 보안의 중요성을 다룬다.",
+   "source": "JTBC",
+   "link": "https://news.jtbc.co.kr/article/NB12330298",
+   "original_title": "'또 해킹' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출",
+   "member_titles": [
+    "인터넷우체국 해킹…등기우편 고객 정보 11만명 이상 유출",
+    "인터넷우체국 해킹으로 개인정보 유출‥하루치만 11만3천여명",
+    "인터넷우체국도 뚫렸다‥11만 명 개인정보 유출 '맞춤형 보이스피싱' 우려",
+    "'또 해킹' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출",
+    "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
+    "인터넷우체국 개인정보 유출…하루치만 11만 3천여 명"
+   ],
+   "pub": "2026-11-28",
+   "related": [
+    {
+     "source": "KBS",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxYTY5dHA0OWJvUDlYZUhGUzB3TVRLSDFNclhkaUJoQ09ONHRVZXNfa0JRZFE2dERJY3ZNTjY0S3BCWTJUMDFMbWtrNTAzSGh6WWhHZHVNXzZUUjg?oc=5"
+    },
+    {
+     "source": "MBC",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVl9Zd2U4eG54Q1FKM0dTWHhJcnYwQ1p2WU9EeUlQcWg0SEZwRVRDMTNvWGpNeVRoajNQMDluUFZlaVlQQ0pFdVFBbnBhalVnM1R5QzJDcjg1V2NLcUtKQUQ4QjQwNng2dlE4RUJtUGQzMnNm0gF0QVVfeXFMTlhDbVpjS2xrdEF3NGxNTHhxNjk1V3lmc1BGTnhYbEI1cUx1YWY3Y3VQdUVxWm50LW5DVjVDeWJKZDMzSnl5cjUxUDBkSGJ6M0xRa3FhNWllZkFvU0E3WlpwaTBHZUU1QWlFQUlfOUJKQUE3Zzc?oc=5"
+    },
+    {
+     "source": "MBC",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OT2dxS3FFdFJKR29PRGhzN09Jd3J0Z2dKQmozLUthMVUwUXJvR0g4NU1nS1lnaUN3X3lXdDd0bnRRUzcwRjdHYkFiSmRmdkJyX1gyVlM5bHpvUW9abk50VFFWUnYxZnFkbGJwb2dOOWljbVktSERHQdIBeEFVX3lxTE1QeUNWQWNVb3hocFNlOEZ5STlwUDZfT0ZoRzlUYkFQQ01oUkNPTk5icXM4ZUo5YkRpdmpnYXBvX0dMeXN0VDdrZDgyaTFqUUJDWFFiQ0lPNlFRX21FS0tDTHFGM1pRMHU4QWVTbVNaNkNIRVVfRnJIaw?oc=5"
+    },
+    {
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YWnNCLWt5bDRjSEdZeTV0MElSRFlIVnZtUmRFaTI5ZXlueElxUnBsd3RpbXpfV29tSjQ5SThBdUJ6NWJrZVdFaHozbUN2SUdadTFRUlI4ckJkWnFIM3dqWm1FcUxYQ1E?oc=5"
+    }
+   ],
+   "video": {
+    "id": "3TYVP1nWWmI",
+    "title": "'또 해킹' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출 / JTBC 뉴스룸",
+    "channel": "JTBC News",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [
+    {
+     "label": "아이들이 불안해할 수 있어요",
+     "detail": "개인 정보 유출로 불안할 수 있어요"
+    }
+   ],
+   "needs_review": true,
+   "review_notes": [
+    "학습용 기사가 너무 짧음 (413자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ]
+  },
+  {
+   "title": "공정한 시험을 위한 새로운 보안 규칙",
+   "words": [
+    {
+     "word": "부정행위",
+     "meaning": "시험에서 규칙을 어기는 행동",
+     "wrong": [
+      "시험을 정해진 시간에 끝내는 일",
+      "문제를 열심히 풀어서 맞히는 일"
+     ]
+    },
+    {
+     "word": "보안",
+     "meaning": "안전하게 지키거나 막아 주는 일",
+     "wrong": [
+      "물건을 다른 사람에게 빌려주는 일",
+      "시험 문제를 미리 나누어주는 일"
+     ]
+    }
+   ],
+   "summary": [
+    "인공지능 커닝을 막으려고 시험장 규칙이 강화됐어요.",
+    "안경에 스티커를 붙이고 개인 필기구 사용을 막았어요.",
+    "수험생들은 공정한 시험을 위해 필요한 조치라고 말해요."
+   ],
+   "five_w": {
+    "who": "토익 시험 주관사와 대학",
+    "when": "최근",
+    "where": "토익 시험장과 대학 논술장",
+    "what": "강화된 보안 규정 도입",
+    "how": "스티커와 전파탐지기 활용",
+    "why": "인공지능 부정행위 차단"
+   },
+   "activity": {
+    "issue": "시험에서 철저한 보안 규칙은 꼭 필요할까요?",
+    "side_a": {
+     "title": "필요해요",
+     "reasons": [
+      "공정한 경쟁을 위해 부정행위를 확실히 막아야 해요."
+     ]
+    },
+    "side_b": {
+     "title": "지나쳐요",
+     "reasons": [
+      "준비 과정이 번거롭고 수험생에게 부담을 줘요."
+     ]
+    },
+    "choose_question": "나는 어느 쪽이에요? 그 까닭은요?",
+    "other_side_question": "반대쪽 생각의 좋은 점은 뭘까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "시험장에 전파탐지기가 새롭게 배치되었어요.",
+     "answer": "사실",
+     "reason": "기사에 나온 실제 도입 내용이에요."
+    },
+    {
+     "sentence": "안경에 스티커를 붙이는 일은 조금 번거로워요.",
+     "answer": "의견",
+     "reason": "사람마다 다르게 느낄 수 있는 생각이에요."
+    },
+    {
+     "sentence": "일부 대학 논술 시험장은 후드 착용을 막았어요.",
+     "answer": "사실",
+     "reason": "실제 대학에서 시행한 규칙이에요."
+    },
+    {
+     "sentence": "모든 시험에서 개인 필기구를 금지해야 해요.",
+     "answer": "의견",
+     "reason": "개인의 주관적인 생각과 주장이에요."
+    }
+   ],
+   "challenge": "시험에서 공정함을 지키기 위한 좋은 방법을 한 가지 적어 봐요.",
+   "article": {
+    "happened": [
+     "최근 여러 시험장에서 인공지능 기계를 이용한 부정행위 논란이 불거졌다. 이를 막기 위해 토익 시험과 대학 논술 시험에 새로운 보안 규칙이 처음으로 도입됐다. 시험을 치르는 동안 공정한 경쟁을 지키기 위한 조치였다.",
+     "토익 시험장에서는 안경테에 떼면 흔적이 남는 보안 스티커를 붙였다. 또한 수험생이 직접 가져온 필기구를 쓰지 못하게 하고 주관사에서 나눠준 연필과 지우개만 사용하도록 했다. 모자 착용도 전면으로 금지됐다.",
+     "모든 고사장에는 전파탐지기가 배치되었고 의심스러운 정황이 나오면 금속탐지기로 추가 검사도 진행했다. 대학 논술 시험장에서도 아날로그 손목시계 반입을 제한하고 양쪽 귀가 모두 보이게 하는 등 감독을 강화했다."
+    ],
+    "why": "새로운 기술이 발전하면서 이를 악용하는 부정행위 수법도 함께 진화하고 있다. 이에 따라 시험의 공정성을 지키기 위한 각 시험장의 보안 규칙은 앞으로 더욱 촘촘해질 것으로 보인다.",
+    "background": {
+     "title": "보안 스티커란?",
+     "text": "한 번 떼어내면 자국이 남아서 몰래 떼었다가 다시 붙이는 것을 막아 주는 특별한 스티커예요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 인권 존중과 정의로운 사회",
+    "사회 6-1 우리나라의 정치 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "choose_question": "필요해요. 열심히 공부한 사람들이 손해를 보지 않도록 부정행위를 철저히 막아야 하기 때문이에요.",
+     "challenge": "시험을 시작하기 전에 스마트기기를 전용 보관함에 모두 넣고 철저하게 확인해요."
+    },
+    "extra_questions": [
+     "내가 만약 수험생이라면 이런 규칙을 어떻게 느낄까요?",
+     "새로운 기술이 우리 생활에 어떤 변화를 가져오나요?"
+    ],
+    "cautions": [
+     "규칙의 엄격함에만 치우치지 말고, 시험의 공정성이라는 가치에 초점을 맞춰 지도합니다."
+    ]
+   },
+   "rank": 2,
+   "type": "debate",
+   "category": "생활·문화",
+   "topic": "시험 AI 부정행위 대책",
+   "reason": "인공지능 기술 발전에 따른 시험 부정행위 방지 대책과 학생들의 권리·규제 강화 사이의 찬반을 살펴볼 수 있다.",
+   "source": "연합뉴스TV",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129205021A6m",
+   "original_title": "떼면 흔적 남는 스티커에 연필 지급…토익도 AI 커닝 차단",
+   "member_titles": [
+    "떼면 흔적 남는 스티커에 연필 지급…토익도 AI 커닝 차단",
+    "토익 시험 하루 전 '경고 문자'…\"이런 복장은 금지\"",
+    "한국 '커닝논란' 촉발 스마트안경, 美기업·공공기관서도 골머리"
+   ],
+   "pub": "2026-11-30",
+   "related": [
+    {
+     "source": "SBS",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868864&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261130001300071"
+    }
+   ],
+   "video": {
+    "id": "CIUNHfHIJDc",
+    "title": "떼면 흔적 남는 스티커에 연필 지급…토익도 AI 커닝 차단 / 연합뉴스TV (YonhapnewsTV)",
+    "channel": "연합뉴스TV",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "학습용 기사가 너무 짧음 (447자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ]
+  },
+  {
+   "title": "집값 하락과 정부의 대책",
+   "words": [
+    {
+     "word": "공공매입",
+     "meaning": "정부나 공공기관이 집을 사들이는 일",
+     "wrong": [
+      "집을 새로 지어서 나누어 주는 일",
+      "부동산 세금을 한꺼번에 깎아 주는 일"
+     ]
+    },
+    {
+     "word": "임대",
+     "meaning": "돈을 받고 물건이나 집을 빌려주는 일",
+     "wrong": [
+      "내 돈으로 집을 완전히 사들이는 일",
+      "다른 사람에게 집을 공짜로 주는 일"
+     ]
+    }
+   ],
+   "summary": [
+    "최근 주요 지역의 주택 가격이 크게 떨어지고 있어요.",
+    "대통령은 집값 하락에 대비한 대책 검토를 지시했어요.",
+    "집값이 너무 떨어지면 공공매입을 늘린다고 밝혔어요."
+   ],
+   "five_w": {
+    "who": "대통령",
+    "when": "최근",
+    "where": "기자들과 만난 자리",
+    "what": "집값 하락 대응책 지시",
+    "how": "공공매입 확대 검토",
+    "why": "시장 충격을 줄이기 위해"
+   },
+   "activity": {
+    "issue": "집값이 떨어질 때 정부가 집을 사들이는 정책은 알맞을까요?",
+    "side_a": {
+     "title": "찬성해요",
+     "reasons": [
+      "시장 충격을 줄여서 경제 안정을 도울 수 있어요."
+     ]
+    },
+    "side_b": {
+     "title": "반대해요",
+     "reasons": [
+      "정부가 직접 시장에 개입하면 부작용이 생길 수 있어요."
+     ]
+    },
+    "choose_question": "나는 어느 쪽이에요? 그 까닭은요?",
+    "other_side_question": "반대쪽 생각의 좋은 점은 뭘까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "대통령이 청와대 출입기자단과 산행에 나섰어요.",
+     "answer": "사실",
+     "reason": "실제로 일어난 일이 기사에 적혀 있어요."
+    },
+    {
+     "sentence": "전월세 시장은 앞으로 안정될 것이라고 봐요.",
+     "answer": "의견",
+     "reason": "앞으로의 상황에 대한 생각을 나타냈어요."
+    },
+    {
+     "sentence": "주요 지역의 주택 가격이 예전보다 떨어졌어요.",
+     "answer": "사실",
+     "reason": "실제 시장 가격의 변화를 다루고 있어요."
+    },
+    {
+     "sentence": "집값이 일정 수준 이하로 떨어지면 사들여야 해요.",
+     "answer": "의견",
+     "reason": "앞으로 어떻게 해야 한다는 주장이에요."
+    }
+   ],
+   "challenge": "집값이 계속 오르거나 내릴 때 우리 생활에는 어떤 변화가 생길까요?",
+   "article": {
+    "happened": [
+     "최근 대한민국 주요 지역의 주택 가격이 이전보다 큰 폭으로 하락했다. 정부는 이러한 시장 변화에 대응하기 위해 새로운 주거 대책을 검토하고 나섰다. 관련 부처는 부동산 시장의 움직임을 주의 깊게 살피는 중이다.",
+     "대통령은 최근 기자들과 만난 자리에서 주택 가격 하락 상황을 언급했다. 가격 변동이 심해지면서 시장에 미칠 영향을 걱정하는 목소리가 나온다. 특히 일부 지역에서는 집값 변동 폭이 커서 주의가 필요하다는 지적이 이어졌다.",
+     "정부는 주택 가격이 계속 떨어질 경우를 대비해 다양한 방안을 살펴보고 있다. 그중 하나로 정부가 주택을 직접 사들이는 공공매입 제도가 거론되었다. 이는 급격한 가격 하락으로 인한 충격을 줄이기 위한 방법이다."
+    ],
+    "why": "집값 하락은 국민들의 주거 생활과 경제 전반에 큰 영향을 미칠 수 있다. 정부가 가격 하락에 대비하는 이유는 시장의 불안정을 막고 피해를 줄이기 위해서이다. 앞으로 부동산 시장이 어떻게 바뀔지 관심이 집중되고 있다.",
+    "background": {
+     "title": "공공매입과 주거 안정",
+     "text": "공공매입은 정부가 집을 사들여 필요한 사람들에게 빌려주는 정책이에요. 이를 통해 주거 안정을 돕고 시장의 충격을 줄일 수 있어요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 우리 사회의 경제 이야기",
+    "사회 6-1 우리나라의 경제 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "choose_question": "찬성해요. 정부가 나서서 가격 하락의 피해를 줄여야 시장이 안정되기 때문이에요.",
+     "challenge": "집값이 오르면 저축만으로 집을 사기 어려워지고, 집값이 내리면 경제 활동이 위축될 수 있어요."
+    },
+    "extra_questions": [
+     "집값 변화는 우리 주변 사람들에게 어떤 고민을 안겨줄까요?",
+     "정부가 시장에 개입할 때 가장 중요하게 봐야 할 점은 무엇일까요?"
+    ],
+    "cautions": [
+     "특정 정당이나 정치적 입장을 지지하거나 비판하지 않도록 중립적인 태도를 지도해요."
+    ]
+   },
+   "rank": 3,
+   "type": "debate",
+   "category": "경제",
+   "topic": "부동산 가격 하락과 공공 매입",
+   "reason": "주택 가격 하락에 따른 정부의 시장 개입과 공공 매입 정책의 타당성을 경제 관점에서 토론할 수 있다.",
+   "source": "JTBC",
+   "link": "https://news.jtbc.co.kr/article/NB12330396",
+   "original_title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토",
+   "member_titles": [
+    "\"핵심지, 놀라울 정도로 하락…위험한 폭탄 돌리기\"",
+    "이 대통령 \"부동산 고평가…핵심지 놀라울 정도로 떨어져\"",
+    "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토",
+    "서울 집값 상승 기대 꺾였다‥1년 4개월 만에 하락 전환"
+   ],
+   "pub": "2026-11-30",
+   "related": [
+    {
+     "source": "SBS",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868853&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "source": "연합뉴스TV",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130050953BF8"
+    },
+    {
+     "source": "MBC",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXZVUwanIxY2hQS19YZGx3LThQRHk2YWdVbmpvVEZTVkZMeFdDaTZleVdFTUYwdHNySXM0bnVnRHZleE9vMThSWHBseS1mZllKVEVrSjhvcm4wRFlvY1BEVUpxUGcySEFvcl9ZMVVKNnlRTFFfUmkybdIBeEFVX3lxTE0zbUZkd0p3YmVvQ0o0MGxjOVhyNVhUTndSYUFhTVZFcXJTRGx3VVBfeFNjN3k0cG1kZGd5UEhlM2FEcm45NVRNWXVTZjZUZTJzQ0lmLVkxRFVMREJFYmdrVW9CSTQtSW9qNGpESUEzZS1XekJOMHRvYQ?oc=5"
+    }
+   ],
+   "video": {
+    "id": "s_hU-SJeo0c",
+    "title": "\"핵심지, 놀라울 정도로 하락..위험한 폭탄 돌리기\" / SBS 8뉴스",
+    "channel": "SBS 뉴스",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "발문 issue이(가) 너무 김 (32자, 30자 이내로): 집값이 떨어질 때 정부가 집을 사들이…",
+    "오늘의 낱말 '임대'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '임대'를 그대로 넣어 다시 쓸 것",
+    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
+   ]
+  },
+  {
+   "title": "전국 판사들이 모여 회의를 열었어요",
+   "words": [
+    {
+     "word": "사법부",
+     "meaning": "재판을 맡은 국가 기관이에요",
+     "wrong": [
+      "나라의 살림을 맡아봐요",
+      "법을 만드는 곳이에요"
+     ]
+    },
+    {
+     "word": "탄핵",
+     "meaning": "공무원을 그만두게 해요",
+     "wrong": [
+      "새로운 상을 주어요",
+      "높은 자리에 올려요"
+     ]
+    }
+   ],
+   "summary": [
+    "전국 판사 대표들이 모여 회의를 열었어요.",
+    "대법원장 탄핵 안건이 회의에 올랐어요.",
+    "사법부 독립과 탄핵을 두고 의견이 갈려요."
+   ],
+   "five_w": {
+    "who": "전국 법관 대표들",
+    "when": "2026년 11월 30일",
+    "where": "경기도 고양시 사법연수원",
+    "what": "하반기 정기 회의 개최",
+    "how": "현장 발의안을 토론하고 의결",
+    "why": "대법원장 탄핵 추진 대응 논의"
+   },
+   "activity": {
+    "impact_question": "판사들의 회의는 우리에게 어떤 영향을 줄까요?",
+    "wonder_question": "이 회의가 끝난 뒤 어떤 결정이 났을까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "전국법관대표회의는 30일에 경기도에서 열렸어요.",
+     "answer": "사실",
+     "reason": "뉴스 기사에 나온 실제 일정이에요."
+    },
+    {
+     "sentence": "정치권의 사법부 압박은 삼권분립을 해쳐요.",
+     "answer": "의견",
+     "reason": "사람마다 다르게 생각할 수 있어요."
+    },
+    {
+     "sentence": "일부 판사들은 대법원장 탄핵 추진에 반대했어요.",
+     "answer": "사실",
+     "reason": "판사들이 직접 우려를 표명했어요."
+    },
+    {
+     "sentence": "판사들의 집단 회의는 나라를 위해 꼭 필요해요.",
+     "answer": "의견",
+     "reason": "중요성에 대해 생각이 다를 수 있어요."
+    }
+   ],
+   "challenge": "판사들이 직접 모여 목소리를 내는 행동은 어떤 의미가 있을까요?",
+   "article": {
+    "happened": [
+     "전국 법원 대표 판사들이 30일 경기도 고양시 사법연수원에 모여 하반기 정기 회의를 열었다. 이번 회의는 판사들이 모여 사법부의 현안을 논의하는 자리이다.",
+     "최근 정치권에서 대법원장 탄핵을 추진하면서 법원 내부에서 우려의 목소리가 나왔다. 이에 따라 당초 일정보다 일찍 회의가 열려 큰 관심을 받았다.",
+     "회의 현장에서는 정치권의 사법부 압박을 멈추라는 안건이 발의됐다. 판사들은 탄핵 추진에 대한 대응 방안과 문구 수위를 두고 치열하게 토론했다."
+    ],
+    "why": "정치권과 사법부 사이의 갈등이 깊어지면서 판사들이 직접 목소리를 내기 시작했다. 이번 회의 결과는 앞으로의 정국에 큰 영향을 줄 것으로 보인다.",
+    "background": {
+     "title": "삼권분립이란 무엇인가요?",
+     "text": "나라의 권력을 셋으로 나누어 서로 살피게 하는 제도예요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 인권 존중과 정의로운 사회",
+    "사회 6-1 우리나라의 정치 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "법원과 정치권의 관계가 더 긴장될 수 있어요.",
+     "wonder_question": "탄핵 반대 안건이 통과되었는지 궁금해요."
+    },
+    "extra_questions": [
+     "판사들이 직접 모여 회의를 연 까닭은 무엇인가요?",
+     "삼권분립이 왜 중요한지 이야기해 볼까요?"
+    ],
+    "cautions": [
+     "특정 정치인의 입장을 편들거나 비판하지 않도록 지도해요."
+    ]
+   },
+   "rank": 4,
+   "type": "useful",
+   "category": "사회",
+   "topic": "전국법관대표회의와 사법부 현안",
+   "reason": "사법부 독립과 대법원장 탄핵 논의 등 민주주의와 법치주의의 기본 원리를 이해하는 데 도움이 된다.",
+   "source": "JTBC",
+   "link": "https://news.jtbc.co.kr/article/NB12330393",
+   "original_title": "조희대 탄핵 분수령 될 전국법관회의…여야 앞다퉈 '호소전'",
+   "member_titles": [
+    "'조희대 탄핵추진'에 공동 입장 나오나…오늘 전국법관대표회의",
+    "오늘 전국법관대표회의 개최…'조희대 탄핵' 입장 표명 주목",
+    "조희대 탄핵 분수령 될 전국법관회의…여야 앞다퉈 '호소전'",
+    "전국법관대표회의 오늘 개최…‘조희대 탄핵 추진’ 공동 입장 내놓나",
+    "법관대표회의 'D-day'...'조희대 탄핵' 공동 입장 관심"
+   ],
+   "pub": "2026-11-30",
+   "related": [
+    {
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261129054900004"
+    },
+    {
+     "source": "연합뉴스TV",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130051138t2w"
+    },
+    {
+     "source": "KBS",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Lc2txLTNvOG9tZTltQ09zdVpUNFF4bWpIYk45S0FzaWdOQ1FRaEdyZEZvWGFMN1Q2VXJGZ29pZGpDZWJCdFVUNXBYdEJiQVVvY2NqVGh6VEJRdVk?oc=5"
+    },
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tLUY5eW9qNjUzNFpqZUZ2TXJrOVBCd3JsTUlCNk9NM25PMEgzOXNOeXpwTGp3bG43dEMxWHV3WGtPRE5wN19qY0JEOW9LOUFMRXJibG5iM1F4RHQ3SDJyOC1ES29qLXk4SHV6UmY2SQ?oc=5"
+    }
+   ],
+   "video": {
+    "id": "WawqRN0xgE0",
+    "title": "조희대 탄핵 분수령 될 전국법관회의…여야 앞다퉈 '호소전' / JTBC 뉴스룸",
+    "channel": "JTBC News",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "학습용 기사가 너무 짧음 (325자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ]
+  },
+  {
+   "title": "명동 거리에 쓰레기통이 없어요",
+   "words": [
+    {
+     "word": "쓰레기통",
+     "meaning": "쓰레기를 버리는 통이에요",
+     "wrong": [
+      "물건을 파는 가게예요",
+      "길을 안내하는 표지판이에요"
+     ]
+    },
+    {
+     "word": "관광객",
+     "meaning": "다른 곳으로 구경 온 사람이에요",
+     "wrong": [
+      "물건을 만드는 기술자예요",
+      "거리를 청소하는 분이에요"
+     ]
+    }
+   ],
+   "summary": [
+    "명동을 찾은 외국인들이 쓰레기통이 없어 불편을 겪고 있어요.",
+    "가게 주인들이 쓰레기가 쌓이는 것을 원치 않아 통을 없앴어요.",
+    "요즘은 노점상들이 관광객의 쓰레기를 대신 받고 있어요."
+   ],
+   "five_w": {
+    "who": "외국인 관광객",
+    "when": "요즘",
+    "where": "서울 명동 거리",
+    "what": "쓰레기통이 없어 불편을 겪음",
+    "how": "노점상들이 쓰레기를 대신 받아줌",
+    "why": "거리에 쓰레기통이 부족해서"
+   },
+   "activity": {
+    "impact_question": "거리에 쓰레기통이 없으면 어떤 일이 생길까요?",
+    "wonder_question": "쓰레기 문제를 어떻게 해결하면 좋을까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "명동 거리 안쪽에는 쓰레기통이 없어요.",
+     "answer": "사실",
+     "reason": "기사에 나온 실제 모습이에요."
+    },
+    {
+     "sentence": "중구의 쓰레기통 숫자는 최하위 수준이에요.",
+     "answer": "사실",
+     "reason": "서울 자치구 중 비교한 결과예요."
+    },
+    {
+     "sentence": "쓰레기 문제를 상인에게만 맡기면 안 돼요.",
+     "answer": "의견",
+     "reason": "글쓴이의 생각과 주장이에요."
+    },
+    {
+     "sentence": "정부가 나서서 대책을 논의해야 해요.",
+     "answer": "의견",
+     "reason": "필요하다고 생각하는 방안이에요."
+    }
+   ],
+   "challenge": "우리 동네에 쓰레기통이 늘어난다면 어떤 점이 좋을지 적어봐요.",
+   "article": {
+    "happened": [
+     "서울 명동을 찾은 외국인 관광객들이 거리에 쓰레기통이 없어 불편을 겪고 있다. 먹다 남은 컵이나 포장지를 버릴 곳을 찾지 못해 길을 헤매는 모습이다.",
+     "명동이 있는 중구는 외국인이 많이 찾는 곳이지만 거리 쓰레기통 숫자는 매우 적다. 과거에 쓰레기통을 두었으나 쓰레기가 너무 많이 쌓여 상인들이 설치를 반대했기 때문이다.",
+     "결국 서울시와 상인들이 협의해 노점 346곳에서 안내판을 달고 쓰레기를 받아주고 있다. 상인들은 자발적으로 종량제 봉투 비용을 내며 관광객을 돕고 있다."
+    ],
+    "why": "아직 홍보가 부족해 노점이 쓰레기를 받아준다는 사실을 모르는 관광객이 많다. 도심 환경과 관광 경쟁력을 위해 정부와 지자체의 근본적인 대책 마련이 필요하다.",
+    "background": {
+     "title": "공공 쓰레기통",
+     "text": "누구나 자유롭게 쓰레기를 버릴 수 있도록 길거리에 설치한 통이에요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 우리 지역의 자연환경과 생활",
+    "사회 6-2 우리 사회의 과제와 해결"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "거리에 쓰레기가 아무렇게나 버려져 지저분해져요.",
+     "wonder_question": "정부나 지자체가 공식 쓰레기통을 더 설치하면 좋겠어요.",
+     "challenge": "거리가 더 깨끗해지고 쓰레기를 버리려고 헤매지 않아도 돼요."
+    },
+    "extra_questions": [
+     "내가 만약 명동의 상인이라면 쓰레기를 받아줄 수 있을까요?",
+     "공공 쓰레기통이 많아지면 어떤 문제가 생길 수 있을까요?"
+    ],
+    "cautions": [
+     "상인들의 노력에 대해 칭찬하면서도 공공의 책임에 대해 함께 생각해 보게 지도해요."
+    ]
+   },
+   "rank": 5,
+   "type": "useful",
+   "category": "생활·문화",
+   "topic": "도심 쓰레기통 부족과 불편",
+   "reason": "외국인 관광객이 겪는 명동 거리의 쓰레기통 부족 문제를 통해 공공장소의 위생과 시민 의식을 돌아본다.",
+   "source": "SBS",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868865&plink=RSSLINK&cooper=RSSREADER",
+   "original_title": "빈 컵 들고 '두리번'…명동 간 관광객들 '당혹'",
+   "member_titles": [
+    "빈 컵 들고 '두리번'…명동 간 관광객들 '당혹'"
+   ],
+   "pub": "2026-11-29",
+   "related": [],
+   "video": {
+    "id": "Y_tubvjp2eA",
+    "title": "빈 컵 들고 '두리번'..명동 간 관광객들 '당혹' / SBS 8뉴스",
+    "channel": "SBS 뉴스",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "학습용 기사가 너무 짧음 (349자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ]
+  }
+ ]
+}
