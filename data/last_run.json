@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 112,
+   "count": 114,
    "raw_entries": 120
   },
   {
@@ -15,8 +15,8 @@
   {
    "source": "SBS",
    "via": "direct",
-   "count": 15,
-   "raw_entries": 15
+   "count": 16,
+   "raw_entries": 16
   },
   {
    "source": "JTBC",
@@ -33,7 +33,7 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 97,
+   "count": 93,
    "raw_entries": 100
   },
   {
@@ -45,25 +45,25 @@
   {
    "source": "MBC",
    "via": "google",
-   "count": 99,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 95,
+   "count": 87,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 94,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 96,
+   "count": 91,
    "raw_entries": 100
   }
  ],
@@ -81,91 +81,77 @@
  "picks": [
   {
    "rank": 1,
-   "type": "useful",
-   "source": "JTBC",
-   "title": "'또 해킹' 우체국도 뚫렸다…해외 IP로 11만3천명 정보 유출"
+   "type": "debate",
+   "source": "MBC",
+   "title": "AI 노래, 음악방송까지 1위‥어디까지 인간의 창작물?"
   },
   {
    "rank": 2,
-   "type": "debate",
-   "source": "연합뉴스TV",
-   "title": "떼면 흔적 남는 스티커에 연필 지급…토익도 AI 커닝 차단"
+   "type": "useful",
+   "source": "SBS",
+   "title": "\"암컷만 살아남는다\"…뜨거운 모래에 무너진 성비"
   },
   {
    "rank": 3,
-   "type": "debate",
-   "source": "JTBC",
-   "title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토"
+   "type": "useful",
+   "source": "SBS",
+   "title": "논술 시험 중 주머니에서 '슥'…화장실엔 휴대전화"
   },
   {
    "rank": 4,
-   "type": "useful",
-   "source": "JTBC",
-   "title": "조희대 탄핵 분수령 될 전국법관회의…여야 앞다퉈 '호소전'"
-  },
-  {
-   "rank": 5,
-   "type": "useful",
-   "source": "SBS",
-   "title": "빈 컵 들고 '두리번'…명동 간 관광객들 '당혹'"
+   "type": "debate",
+   "source": "연합뉴스",
+   "title": "아모데이, AI개발 속도제한 도입…차기모델 훈련 6주 이상 연기"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 0,
-   "video_candidates": 2,
+   "body_chars": 963,
+   "video_candidates": 3,
    "video": true,
    "problems": [
-    "학습용 기사가 너무 짧음 (413자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "낱말 뜻 보기이(가) 너무 김 (24자, 20자 이내로): 사람처럼 생각하고 학습하는 컴퓨터 기…",
+    "낱말 뜻 보기이(가) 너무 김 (24자, 20자 이내로): 사람이 직접 손으로 그림을 그리는 기…",
+    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 악기를 연주하는 로봇을 만드는 기술이…",
+    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 사람이 새로 만들어 낸 예술 작품이에…",
+    "발문 issue이(가) 너무 김 (37자, 30자 이내로): 인공지능이 만든 노래를 사람이 만든 …",
+    "오늘의 낱말 '창작물'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '창작물'를 그대로 넣어 다시 쓸 것",
+    "학습용 기사가 너무 짧음 (420자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
-   "alerts": [
-    "아이들이 불안해할 수 있어요"
-   ]
+   "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 1324,
-   "video_candidates": 1,
+   "body_chars": 2045,
+   "video_candidates": 2,
    "video": true,
    "problems": [
-    "학습용 기사가 너무 짧음 (447자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "학습용 기사가 너무 짧음 (431자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1771,
-   "video_candidates": 5,
-   "video": true,
+   "body_chars": 1721,
+   "video_candidates": 1,
+   "video": false,
    "problems": [
-    "발문 issue이(가) 너무 김 (32자, 30자 이내로): 집값이 떨어질 때 정부가 집을 사들이…",
-    "오늘의 낱말 '임대'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '임대'를 그대로 넣어 다시 쓸 것",
-    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
+    "학습용 기사가 너무 짧음 (339자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 2830,
-   "video_candidates": 4,
-   "video": true,
+   "body_chars": 1630,
+   "video_candidates": 0,
+   "video": false,
    "problems": [
-    "학습용 기사가 너무 짧음 (325자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
-   "alerts": []
-  },
-  {
-   "rank": 5,
-   "body_chars": 1892,
-   "video_candidates": 2,
-   "video": true,
-   "problems": [
-    "학습용 기사가 너무 짧음 (349자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "오늘의 낱말 '속도조절'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '속도조절'를 그대로 넣어 다시 쓸 것"
    ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-11-30T05:52+09:00"
+ "finished_at": "2026-12-01T06:01+09:00"
 }
