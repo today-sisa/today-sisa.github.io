@@ -15,8 +15,8 @@
   {
    "source": "SBS",
    "via": "direct",
-   "count": 16,
-   "raw_entries": 16
+   "count": 15,
+   "raw_entries": 15
   },
   {
    "source": "JTBC",
@@ -33,37 +33,37 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 93,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 93,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 97,
+   "count": 98,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 87,
+   "count": 86,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 97,
+   "count": 98,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 91,
+   "count": 93,
    "raw_entries": 100
   }
  ],
@@ -77,81 +77,83 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-lite-latest",
+ "model": "gemini-flash-latest",
  "picks": [
   {
    "rank": 1,
-   "type": "debate",
-   "source": "MBC",
-   "title": "AI 노래, 음악방송까지 1위‥어디까지 인간의 창작물?"
+   "type": "useful",
+   "source": "SBS",
+   "title": "'스시자로' 한국인 몰리자…\"접수 중단\" 대마도 막혔다"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "SBS",
-   "title": "\"암컷만 살아남는다\"…뜨거운 모래에 무너진 성비"
+   "source": "YTN",
+   "title": "'포스트 스마트폰' AI 안경 시장 놓고 빅테크 3파전"
   },
   {
    "rank": 3,
    "type": "useful",
    "source": "SBS",
-   "title": "논술 시험 중 주머니에서 '슥'…화장실엔 휴대전화"
+   "title": "명동 스크린 대전…한국판 '타임스스퀘어' 꿈꾼다"
   },
   {
    "rank": 4,
    "type": "debate",
+   "source": "YTN",
+   "title": "\"김치 사 먹겠다\"는 집만 40%...달라지는 김장철 풍경"
+  },
+  {
+   "rank": 5,
+   "type": "useful",
    "source": "연합뉴스",
-   "title": "아모데이, AI개발 속도제한 도입…차기모델 훈련 6주 이상 연기"
+   "title": "아마존, 자체AI '에르고' 공개…中주도 개방형 모델 시장 도전"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 963,
-   "video_candidates": 3,
+   "body_chars": 1647,
+   "video_candidates": 2,
    "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (24자, 20자 이내로): 사람처럼 생각하고 학습하는 컴퓨터 기…",
-    "낱말 뜻 보기이(가) 너무 김 (24자, 20자 이내로): 사람이 직접 손으로 그림을 그리는 기…",
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 악기를 연주하는 로봇을 만드는 기술이…",
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 사람이 새로 만들어 낸 예술 작품이에…",
-    "발문 issue이(가) 너무 김 (37자, 30자 이내로): 인공지능이 만든 노래를 사람이 만든 …",
-    "오늘의 낱말 '창작물'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '창작물'를 그대로 넣어 다시 쓸 것",
-    "학습용 기사가 너무 짧음 (420자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "학습용 기사가 너무 짧음 (402자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 2045,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 3,
    "video": true,
-   "problems": [
-    "학습용 기사가 너무 짧음 (431자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1721,
-   "video_candidates": 1,
-   "video": false,
-   "problems": [
-    "학습용 기사가 너무 짧음 (339자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
+   "body_chars": 1756,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 1630,
+   "body_chars": 0,
+   "video_candidates": 1,
+   "video": true,
+   "problems": [],
+   "alerts": []
+  },
+  {
+   "rank": 5,
+   "body_chars": 2609,
    "video_candidates": 0,
    "video": false,
-   "problems": [
-    "오늘의 낱말 '속도조절'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '속도조절'를 그대로 넣어 다시 쓸 것"
-   ],
+   "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-01T06:01+09:00"
+ "finished_at": "2026-12-02T05:55+09:00"
 }
