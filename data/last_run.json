@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 114,
+   "count": 109,
    "raw_entries": 120
   },
   {
@@ -15,13 +15,13 @@
   {
    "source": "SBS",
    "via": "direct",
-   "count": 15,
-   "raw_entries": 15
+   "count": 16,
+   "raw_entries": 16
   },
   {
    "source": "JTBC",
    "via": "direct",
-   "count": 10,
+   "count": 9,
    "raw_entries": 10
   },
   {
@@ -33,13 +33,13 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 94,
+   "count": 89,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 95,
+   "count": 93,
    "raw_entries": 100
   },
   {
@@ -51,20 +51,20 @@
   {
    "source": "SBS",
    "via": "google",
-   "count": 86,
+   "count": 79,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 98,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 93,
-   "raw_entries": 100
+   "count": 92,
+   "raw_entries": 99
   }
  ],
  "notes": [],
@@ -77,83 +77,99 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-latest",
+ "model": "gemini-flash-lite-latest",
  "picks": [
   {
    "rank": 1,
    "type": "useful",
    "source": "SBS",
-   "title": "'스시자로' 한국인 몰리자…\"접수 중단\" 대마도 막혔다"
+   "title": "천 년 숨결 불어넣는 장인 손길…한지, 유산 등재"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "YTN",
-   "title": "'포스트 스마트폰' AI 안경 시장 놓고 빅테크 3파전"
+   "source": "연합뉴스TV",
+   "title": "’가능한 사랑’ 전도연, 아시아 최초 뉴욕비평가협회 여우주연상"
   },
   {
    "rank": 3,
    "type": "useful",
-   "source": "SBS",
-   "title": "명동 스크린 대전…한국판 '타임스스퀘어' 꿈꾼다"
+   "source": "MBC",
+   "title": "워런 버핏, 향년 96세로 별세‥\"역사상 가장 위대한 투자자\""
   },
   {
    "rank": 4,
-   "type": "debate",
-   "source": "YTN",
-   "title": "\"김치 사 먹겠다\"는 집만 40%...달라지는 김장철 풍경"
+   "type": "useful",
+   "source": "연합뉴스TV",
+   "title": "친교 외교 마친 김정은…경제 개방 거점 텐진 방문"
   },
   {
    "rank": 5,
-   "type": "useful",
-   "source": "연합뉴스",
-   "title": "아마존, 자체AI '에르고' 공개…中주도 개방형 모델 시장 도전"
+   "type": "debate",
+   "source": "SBS",
+   "title": "\"73년생부터 정년 65세\"…합의 없는 중재안 발의"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1647,
+   "body_chars": 2057,
    "video_candidates": 2,
    "video": true,
    "problems": [
-    "학습용 기사가 너무 짧음 (402자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "도전 문항이(가) 너무 김 (48자, 45자 이내로): 한지가 천 년 동안 오래 갈 수 있는…",
+    "학습용 기사가 너무 짧음 (333자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 2,
    "body_chars": 0,
-   "video_candidates": 3,
+   "video_candidates": 4,
    "video": true,
-   "problems": [],
+   "problems": [
+    "낱말 뜻 보기이(가) 너무 김 (32자, 20자 이내로): 영화에서 여자 주인공을 가장 잘한 배…",
+    "낱말 뜻 보기이(가) 너무 김 (25자, 20자 이내로): 영화나 예술 작품을 보고 평가하는 사…",
+    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 영화를 극장에 처음 상영하는 사람이에…",
+    "발문 impact_question이(가) 너무 김 (31자, 30자 이내로): 내가 좋아하는 배우가 상을 받는다면 …"
+   ],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1756,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 5,
    "video": true,
-   "problems": [],
-   "alerts": []
+   "problems": [
+    "금지어 포함: 주가"
+   ],
+   "alerts": [
+    "혐오감을 줄 수 있어요"
+   ]
   },
   {
    "rank": 4,
-   "body_chars": 0,
+   "body_chars": 1268,
    "video_candidates": 1,
    "video": true,
-   "problems": [],
-   "alerts": []
+   "problems": [
+    "학습용 기사가 너무 짧음 (315자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
+   "alerts": [
+    "민감한 인물이 등장해요"
+   ]
   },
   {
    "rank": 5,
-   "body_chars": 2609,
-   "video_candidates": 0,
-   "video": false,
-   "problems": [],
+   "body_chars": 1988,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [
+    "발문 issue이(가) 너무 김 (31자, 30자 이내로): 정년 연장 제도가 모든 노동자에게 똑…"
+   ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-02T05:55+09:00"
+ "finished_at": "2026-12-03T01:23+09:00"
 }
