@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 109,
+   "count": 116,
    "raw_entries": 120
   },
   {
@@ -33,38 +33,38 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 89,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 93,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 98,
+   "count": 91,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 79,
+   "count": 99,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 96,
+   "count": 92,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 92,
-   "raw_entries": 99
+   "count": 90,
+   "raw_entries": 100
   }
  ],
  "notes": [],
@@ -82,94 +82,90 @@
   {
    "rank": 1,
    "type": "useful",
-   "source": "SBS",
-   "title": "천 년 숨결 불어넣는 장인 손길…한지, 유산 등재"
+   "source": "JTBC",
+   "title": "강남 이어 '한강벨트'까지…서울 아파트 값 '하락 전환'"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "’가능한 사랑’ 전도연, 아시아 최초 뉴욕비평가협회 여우주연상"
+   "source": "JTBC",
+   "title": "축구대표팀 모레노 감독, ‘임시’ 꼬리표 뗐다…2027 아시안컵까지 지휘"
   },
   {
    "rank": 3,
    "type": "useful",
-   "source": "MBC",
-   "title": "워런 버핏, 향년 96세로 별세‥\"역사상 가장 위대한 투자자\""
+   "source": "연합뉴스TV",
+   "title": "젠슨 황, 첫 공개 청문회서 엔비디아칩 중국 밀반입 인정"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "친교 외교 마친 김정은…경제 개방 거점 텐진 방문"
+   "source": "SBS",
+   "title": "한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파"
   },
   {
    "rank": 5,
-   "type": "debate",
+   "type": "useful",
    "source": "SBS",
-   "title": "\"73년생부터 정년 65세\"…합의 없는 중재안 발의"
+   "title": "\"내리막길에서 브레이크가\" 유치원생 7명 탄 버스 '쾅' 아찔"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 2057,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 8,
    "video": true,
-   "problems": [
-    "도전 문항이(가) 너무 김 (48자, 45자 이내로): 한지가 천 년 동안 오래 갈 수 있는…",
-    "학습용 기사가 너무 짧음 (333자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 2,
    "body_chars": 0,
-   "video_candidates": 4,
+   "video_candidates": 1,
    "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (32자, 20자 이내로): 영화에서 여자 주인공을 가장 잘한 배…",
-    "낱말 뜻 보기이(가) 너무 김 (25자, 20자 이내로): 영화나 예술 작품을 보고 평가하는 사…",
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 영화를 극장에 처음 상영하는 사람이에…",
-    "발문 impact_question이(가) 너무 김 (31자, 30자 이내로): 내가 좋아하는 배우가 상을 받는다면 …"
+    "사실·의견 문장이(가) 너무 김 (33자, 30자 이내로): 오랫동안 호흡을 맞춘 감독이라 경기가…",
+    "도전 문항이(가) 너무 김 (50자, 45자 이내로): 새로운 감독과 함께 우리 대표팀이 경…"
    ],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 0,
-   "video_candidates": 5,
-   "video": true,
+   "body_chars": 986,
+   "video_candidates": 0,
+   "video": false,
    "problems": [
-    "금지어 포함: 주가"
+    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 정부가 사실을 조사하려고 여는 회의예…",
+    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 법을 어기고 몰래 물건을 들여오는 거…",
+    "발문 wonder_question이(가) 너무 김 (32자, 30자 이내로): 컴퓨터 칩이 몰래 넘어가는 것을 어떻…",
+    "학습용 기사가 너무 짧음 (377자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
-   "alerts": [
-    "혐오감을 줄 수 있어요"
-   ]
+   "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 1268,
-   "video_candidates": 1,
-   "video": true,
+   "body_chars": 1191,
+   "video_candidates": 0,
+   "video": false,
    "problems": [
-    "학습용 기사가 너무 짧음 (315자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
    ],
    "alerts": [
-    "민감한 인물이 등장해요"
+    "아이들이 불안해할 수 있어요"
    ]
   },
   {
    "rank": 5,
-   "body_chars": 1988,
-   "video_candidates": 2,
-   "video": true,
-   "problems": [
-    "발문 issue이(가) 너무 김 (31자, 30자 이내로): 정년 연장 제도가 모든 노동자에게 똑…"
-   ],
-   "alerts": []
+   "body_chars": 1306,
+   "video_candidates": 0,
+   "video": false,
+   "problems": [],
+   "alerts": [
+    "아이들이 불안해할 수 있어요"
+   ]
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-03T01:23+09:00"
+ "finished_at": "2026-12-04T05:49+09:00"
 }
