@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 116,
+   "count": 109,
    "raw_entries": 120
   },
   {
@@ -16,12 +16,12 @@
    "source": "SBS",
    "via": "direct",
    "count": 16,
-   "raw_entries": 16
+   "raw_entries": 17
   },
   {
    "source": "JTBC",
    "via": "direct",
-   "count": 9,
+   "count": 10,
    "raw_entries": 10
   },
   {
@@ -33,38 +33,38 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 94,
+   "count": 91,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 97,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 91,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 99,
+   "count": 83,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 92,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 90,
-   "raw_entries": 100
+   "count": 98,
+   "raw_entries": 99
   }
  ],
  "notes": [],
@@ -83,89 +83,83 @@
    "rank": 1,
    "type": "useful",
    "source": "JTBC",
-   "title": "강남 이어 '한강벨트'까지…서울 아파트 값 '하락 전환'"
+   "title": "AI 안경이 열어준 일상…누군가에겐 '보이는 귀·들리는 눈'"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "JTBC",
-   "title": "축구대표팀 모레노 감독, ‘임시’ 꼬리표 뗐다…2027 아시안컵까지 지휘"
+   "source": "SBS",
+   "title": "\"아기 주먹처럼 큰 게 쾅쾅\"…12월 일강수량 '신기록'"
   },
   {
    "rank": 3,
-   "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "젠슨 황, 첫 공개 청문회서 엔비디아칩 중국 밀반입 인정"
+   "type": "debate",
+   "source": "SBS",
+   "title": "차체 먼저 싸게 산다?…'배터리 구독' 소비자 반응은"
   },
   {
    "rank": 4,
    "type": "useful",
    "source": "SBS",
-   "title": "한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파"
+   "title": "\"여보 나 뭐 해야 돼?\"…'제 2인생' 도전장 낸 60대들"
   },
   {
    "rank": 5,
    "type": "useful",
    "source": "SBS",
-   "title": "\"내리막길에서 브레이크가\" 유치원생 7명 탄 버스 '쾅' 아찔"
+   "title": "동묘에 외국인도 '와글'…'구제 패딩' 10개씩 사간다?"
   }
  ],
  "items": [
   {
    "rank": 1,
    "body_chars": 0,
-   "video_candidates": 8,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 0,
-   "video_candidates": 1,
+   "body_chars": 1792,
+   "video_candidates": 2,
    "video": true,
-   "problems": [
-    "사실·의견 문장이(가) 너무 김 (33자, 30자 이내로): 오랫동안 호흡을 맞춘 감독이라 경기가…",
-    "도전 문항이(가) 너무 김 (50자, 45자 이내로): 새로운 감독과 함께 우리 대표팀이 경…"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 986,
-   "video_candidates": 0,
-   "video": false,
+   "body_chars": 1837,
+   "video_candidates": 2,
+   "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 정부가 사실을 조사하려고 여는 회의예…",
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 법을 어기고 몰래 물건을 들여오는 거…",
-    "발문 wonder_question이(가) 너무 김 (32자, 30자 이내로): 컴퓨터 칩이 몰래 넘어가는 것을 어떻…",
-    "학습용 기사가 너무 짧음 (377자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "낱말 뜻 보기이(가) 너무 김 (26자, 20자 이내로): 돈을 내고 물건이나 서비스를 빌려 쓰…",
+    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 자동차나 물건을 빌려주는 회사를 말해…",
+    "사실·의견 문장이(가) 너무 김 (35자, 30자 이내로): 올해 10월까지 팔린 전기차 4대 중…"
    ],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 1191,
-   "video_candidates": 0,
-   "video": false,
+   "body_chars": 1943,
+   "video_candidates": 2,
+   "video": true,
    "problems": [
-    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
+    "오늘의 낱말 '은퇴'이(가) 학습용 기사에 없음 — 기사 본문(happened나 why)에 '은퇴'를 그대로 넣어 다시 쓸 것"
    ],
-   "alerts": [
-    "아이들이 불안해할 수 있어요"
-   ]
+   "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 1306,
-   "video_candidates": 0,
-   "video": false,
-   "problems": [],
-   "alerts": [
-    "아이들이 불안해할 수 있어요"
-   ]
+   "body_chars": 1916,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [
+    "학습용 기사가 너무 짧음 (375자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
+   "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-04T05:49+09:00"
+ "finished_at": "2026-12-07T05:56+09:00"
 }
