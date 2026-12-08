@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 116,
+   "count": 114,
    "raw_entries": 120
   },
   {
@@ -33,13 +33,13 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 90,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 87,
+   "count": 88,
    "raw_entries": 100
   },
   {
@@ -51,20 +51,20 @@
   {
    "source": "SBS",
    "via": "google",
-   "count": 89,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 94,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 95,
-   "raw_entries": 99
+   "count": 93,
+   "raw_entries": 98
   }
  ],
  "notes": [],
@@ -82,88 +82,87 @@
   {
    "rank": 1,
    "type": "debate",
-   "source": "SBS",
-   "title": "오토바이 금지에 결국…\"정문 앞에\" 청담동 아파트 근황"
+   "source": "MBC",
+   "title": "법무부 \"촉법소년 기준 연령 13세로 하향\"‥소년법 개정 추진"
   },
   {
    "rank": 2,
-   "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "LG엔솔 사이버공격에…전세계 공장 셧다운"
+   "type": "debate",
+   "source": "SBS",
+   "title": "석 달 걸린 작곡 1분 만에…입시에도 'AI' 등장한 배경은"
   },
   {
    "rank": 3,
    "type": "useful",
-   "source": "KBS",
-   "title": "눈 없는 스키장 속출…스키장도 추억 속으로? [잇슈#태그]"
+   "source": "SBS",
+   "title": "10만 원 내면 13만 원 돌려받는다…연말정산 '기부테크'"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "SBS",
-   "title": "'운전대' 없는 택시도 달리는데…현대차는 \"2년 뒤에나\""
+   "source": "JTBC",
+   "title": "해킹당한 NHN페이코 '개인정보 570만건 유출' 서울청이 수사"
   },
   {
    "rank": 5,
-   "type": "debate",
+   "type": "useful",
    "source": "연합뉴스TV",
-   "title": "도입 24년 제주 무사증… 폐지 놓고 찬반 논란"
+   "title": "12월 최장 강수 신기록…강원 산지 70㎝ 폭설"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1760,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 8,
    "video": true,
-   "problems": [],
-   "alerts": []
+   "problems": [
+    "학습용 기사가 너무 짧음 (370자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
+   "alerts": [
+    "가정마다 생각이 크게 다를 수 있어요"
+   ]
   },
   {
    "rank": 2,
-   "body_chars": 1255,
-   "video_candidates": 7,
+   "body_chars": 2198,
+   "video_candidates": 1,
    "video": true,
    "problems": [
-    "육하원칙 why이(가) 너무 김 (22자, 18자 이내로): 외부 해킹으로 인한 추가 피해를 막으…"
+    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 사람처럼 생각하는 컴퓨터 프로그램이에…"
    ],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1600,
-   "video_candidates": 1,
+   "body_chars": 1635,
+   "video_candidates": 2,
    "video": true,
-   "problems": [],
+   "problems": [
+    "학습용 기사가 너무 짧음 (395자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 1879,
-   "video_candidates": 2,
-   "video": true,
+   "body_chars": 0,
+   "video_candidates": 0,
+   "video": false,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (30자, 20자 이내로): 사람이 운전하지 않고 자동차 스스로 …",
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 차의 속도를 일정하게 유지하는 장치예…",
-    "낱말 뜻 보기이(가) 너무 김 (30자, 20자 이내로): 만든 물건이나 기술을 실제로 쓸 수 …",
-    "낱말 뜻 보기이(가) 너무 김 (25자, 20자 이내로): 물건을 처음으로 발명해서 특허를 내는…",
-    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 공장에서 물건을 대량으로 버리는 일이…",
-    "사실·의견 문장이(가) 너무 김 (31자, 30자 이내로): 미국에서는 운전자 없는 무인택시가 승…",
-    "사실·의견 문장이(가) 너무 김 (31자, 30자 이내로): 현대차는 2년 뒤에 경쟁사 기술을 따…"
+    "낱말 뜻 보기이(가) 너무 김 (27자, 20자 이내로): 이름이나 전화번호처럼 나를 알 수 있…",
+    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 경찰이 범죄를 밝히려고 조사하는 일이…"
    ],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 0,
-   "video_candidates": 1,
-   "video": true,
-   "problems": [
-    "자료에 없는 숫자 '2002' (지어낸 내용일 수 있음)"
-   ],
+   "body_chars": 1087,
+   "video_candidates": 0,
+   "video": false,
+   "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-08T06:03+09:00"
+ "finished_at": "2026-12-09T05:58+09:00"
 }
