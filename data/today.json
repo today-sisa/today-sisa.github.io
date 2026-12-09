@@ -1,93 +1,85 @@
 {
  "version": 2,
- "date": "2026-12-09",
- "generated_at": "2026-12-09T05:58+09:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T05:56+09:00",
  "hidden": false,
  "sample": false,
  "items": [
   {
-   "title": "촉법소년 나이를 낮추기로 했어요",
+   "title": "가짜 번역가와 인공지능 책",
    "words": [
     {
-     "word": "촉법소년",
-     "meaning": "죄를 지어도 처벌 안 받는 청소년",
+     "word": "번역",
+     "meaning": "다른 나라 말을 우리말로 바꿈",
      "wrong": [
-      "반드시 감옥에 가는 청소년",
-      "학교에 다니지 않는 청소년"
+      "새 책을 인쇄하여 서점에 냄",
+      "틀린 글자를 바르게 고쳐 씀"
      ]
     },
     {
-     "word": "형사처벌",
-     "meaning": "법을 어겨서 받는 무거운 벌",
+     "word": "회수",
+     "meaning": "내보낸 물건을 도로 거두어들임",
      "wrong": [
-      "학교에서 받는 가벼운 벌",
-      "부모님이 내는 세금 벌칙"
+      "부서진 물건을 고쳐서 씀",
+      "물건의 값을 깎아 주는 일"
      ]
     }
    ],
    "summary": [
-    "정부는 촉법소년 기준을 낮추기로 했어요.",
-    "나이가 만 14세에서 13세로 바뀌어요.",
-    "오랜 토론 끝에 나온 결정이에요."
+    "출판사가 인공지능 번역 사실을 숨겼어요.",
+    "가짜 번역가를 내세웠다가 들통났어요.",
+    "서점에서 책을 거두고 사과했어요."
    ],
    "five_w": {
-    "who": "정부",
+    "who": "한 출판사",
     "when": "2026년 12월",
-    "where": "대한민국",
-    "what": "촉법소년 연령 하향",
-    "how": "소년법 개정 추진",
-    "why": "국민 불안 해소"
+    "where": "국내 서점",
+    "what": "가짜 번역가 책 판매",
+    "how": "인공지능 번역 숨김",
+    "why": "책을 빨리 내려고"
    },
    "activity": {
-    "issue": "촉법소년 나이를 낮추는 일, 어떻게 생각하나요?",
-    "side_a": {
-     "title": "찬성해요",
-     "reasons": [
-      "피해자를 보호하고 범죄를 줄일 수 있어요."
-     ]
-    },
-    "side_b": {
-     "title": "반대해요",
-     "reasons": [
-      "어린 청소년들이 전과자가 될 수 있어요."
-     ]
-    },
-    "choose_question": "나는 어느 쪽이에요? 그 까닭은요?",
-    "other_side_question": "반대쪽 생각의 좋은 점은 뭘까요?"
+    "feeling_choices": [
+     "화가 나고 놀라움",
+     "황당하고 어이없음",
+     "호기심이 생김"
+    ],
+    "why_question": "두 방송사는 왜 제목을 다르게 썼을까요?",
+    "rewrite_question": "내가 기자라면 어떤 제목을 짓고 싶나요?"
    },
    "facts_opinions": [
     {
-     "sentence": "정부는 촉법소년 기준을 13세로 낮추기로 했어요.",
+     "sentence": "출판사는 팔던 책을 모두 거두었어요.",
      "answer": "사실",
-     "reason": "실제 정부의 발표 내용이에요."
+     "reason": "실제 일어난 일이에요."
     },
     {
-     "sentence": "기존의 나이 기준은 73년간 이어졌어요.",
+     "sentence": "인공지능을 쓴 번역은 모두 엉터리예요.",
+     "answer": "의견",
+     "reason": "사람의 생각이에요."
+    },
+    {
+     "sentence": "가짜 번역가 이름으로 책이 나왔어요.",
      "answer": "사실",
-     "reason": "오랫동안 유지된 규정이에요."
+     "reason": "확인된 사실이에요."
     },
     {
-     "sentence": "나이를 낮추면 범죄가 완전히 사라질 거예요.",
+     "sentence": "인공지능 기술은 출판에 쓰면 안 돼요.",
      "answer": "의견",
-     "reason": "앞으로의 일은 확실하게 알 수 없어요."
-    },
-    {
-     "sentence": "청소년 범죄를 막는 가장 좋은 방법이에요.",
-     "answer": "의견",
-     "reason": "사람마다 생각이 다를 수 있어요."
+     "reason": "개인의 주장이에요."
     }
    ],
-   "challenge": "나이를 낮추는 것 외에 필요한 대책은 무엇이 있을까요?",
+   "challenge": "인공지능이 번역한 글을 표시해야 할지 써 봐요.",
    "article": {
     "happened": [
-     "정부가 중대한 범죄를 저지른 청소년의 나이 기준을 바꾸기로 했다. 그동안은 만 14세 미만인 경우 형사처벌을 받지 않았다. 이는 73년 동안 이어져 온 규정이었다.",
-     "하지만 최근에는 청소년들이 저지르는 범죄가 점점 심각해지고 있다는 지적이 많았다. 이에 따라 현실에 맞게 법을 고쳐야 한다는 목소리가 커졌다. 오랜 토론 끝에 정부는 결정을 내렸다.",
-     "정부는 촉법소년의 기준 연령을 만 13세로 낮추기로 했다. 이번 조치는 소년법 개정을 통해 추진될 예정이다. 앞으로 만 13세 청소년도 범죄를 저지르면 처벌을 받을 수 있게 된다."
+     "국내 한 출판사가 외국 책을 번역하면서 인공지능을 몰래 사용한 사실이 드러났다. 출판사는 사람이 직접 글을 옮긴 것처럼 보이게 하려고 가짜 번역가 이름을 지어냈다. 이 가공의 인물이 전문 지식을 갖춘 전문가인 것처럼 책에 소개하기도 했다.",
+     "서점에 나온 책을 읽은 독자들은 문장이 어색하다며 의문을 제기했다. 외국어 표현을 우리말 흐름에 맞추지 않고 그대로 바꾼 엉뚱한 문장이 많았기 때문이다. 결국 출판사가 인공지능 프로그램을 써서 책을 만든 사실이 뒤늦게 밝혀졌다.",
+     "독자들의 항의가 거세지자 서점에 깔렸던 책은 전량 회수 조치되었다. 출판사 대표는 중요한 시기에 맞춰 책을 서둘러 내려다 잘못된 판단을 내렸다고 인정했다. 출판사는 책을 산 사람들에게 돈을 돌려주고 고개를 숙여 사과했다."
     ],
-    "why": "이번 결정은 국민들의 불안한 마음을 고려한 조치이다. 청소년 범죄에 더 엄격하게 대응해야 한다는 의견이 힘을 얻으면서 기준이 바뀌게 되었다.",
+    "why": "책을 빠르게 만들어 팔려는 욕심 때문에 생긴 일이라는 지적이 나온다. 현행 법에는 가짜 지은이를 내세우면 처벌하는 규정이 있지만 인공지능 번역 기준은 아직 부족하다. 이번 사건을 계기로 출판 과정에서 기술을 올바르게 쓰기 위한 사회적 규칙이 필요해 보인다.",
     "background": {
-     "title": "촉법소년이란 무엇인가요?",
-     "text": "법을 어겼지만 나이가 어려서 감옥에 가는 대신 보호 처분을 받는 청소년을 말해요."
+     "title": "저작권법이란?",
+     "text": "책이나 그림을 만든 사람의 권리를 지켜 주는 법이에요. 다른 사람의 이름을 거짓으로 쓰면 법에 따라 처벌받을 수 있어요."
     }
    },
    "curriculum": [
@@ -96,567 +88,543 @@
    ],
    "teacher": {
     "sample_answers": {
-     "choose_question": "예시: 찬성해요. 피해자의 아픔을 생각하면 벌을 받는 것이 마땅해요.",
-     "other_side_question": "예시: 아이들이 스스로 반성할 기회를 잃을 수도 있다는 점이요.",
-     "challenge": "예시: 학교에서 바른 마음을 기르는 교육을 더 자주 해야 해요."
+     "why_question": "SBS는 가짜 번역가라는 거짓말과 사람들의 분노를 강조했고, MBC는 인공지능으로 쉽게 일하고 속인 행동을 비판하기 위해 다른 말을 썼습니다.",
+     "rewrite_question": "독자를 속인 AI 번역, 서점에서 사라진 가짜 번역가의 책",
+     "challenge": "독자가 인공지능이 번역했음을 알고 책을 고를 수 있도록 표지에 인공지능 번역 여부를 정확히 표시해야 한다고 생각합니다."
     },
     "extra_questions": [
-     "나이를 낮추면 어떤 변화가 생길까요?",
-     "법을 바꿀 때 가장 중요하게 봐야 할 것은 무엇인가요?"
+     "사람이 번역한 책과 인공지능이 번역한 책은 독자에게 어떤 차이를 줄 수 있을까요?",
+     "인공지능 기술을 책 만들기에 활용할 때 지켜야 할 정직함은 무엇일까요?"
     ],
     "cautions": [
-     "특정 사건이나 피해자의 아픔이 지나치게 강조되지 않도록 쟁점 중심으로 지도하세요."
+     "특정 출판사나 개인을 향한 무분별한 비난보다는, 기술을 정직하게 쓰는 윤리와 정보 투명성의 중요성에 초점을 맞추어 지도해 주세요."
     ]
    },
-   "rank": 1,
-   "type": "debate",
-   "category": "사회",
-   "topic": "촉법소년 연령 하향",
-   "reason": "형사처벌을 받지 않는 소년법의 연령 기준을 낮추는 정책에 대해 찬반 의견과 사회적 책임을 논의할 수 있는 교과 연계형 뉴스이다.",
-   "source": "MBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iZ0xXd0lycV8zNF93TFFsTWVZTHRHdG1OWGxqTzY2Vk5ITElLcGJQQktVOHlXaE1XbjFHdmtzOVhtd0xhSUlvZ0pxdi1FTDVSRTJQenNIcm1manB6Yms3ZlllbERFNERuMDVNNWVpcVg5X3hMcjhn0gF3QVVfeXFMTjdKNGhqa2d4a3VTMC03TWNWd1RCUnFaOG5VajMxanl2bjA5dU16U1lKUVhGQm9MdWNCYThIRlRMb0l5dnFQd2h6NUo2XzFyVmsyWWt3ajVBa04teU04RnNrQmR1dndYWG0xaVpna0FKT0RySHlwcE0?oc=5",
-   "original_title": "법무부 \"촉법소년 기준 연령 13세로 하향\"‥소년법 개정 추진",
-   "member_titles": [
-    "73년 된 촉법 기준 '1살' 낮춘다…법무부 \"신속하게 개정\"",
-    "법무부 \"촉법소년 기준 연령 13세로 하향\"‥소년법 개정 추진",
-    "촉법소년 ‘14세→13세 미만’으로 낮춘다…\"소년법 개정 신속 추진\"",
-    "정부, 촉법소년 14세→13세 하향...\"일단 시행 후 추가 조치\""
-   ],
-   "pub": "2026-12-08",
-   "related": [
+   "headlines": [
     {
-     "source": "JTBC",
-     "link": "https://news.jtbc.co.kr/article/NB12331949"
+     "source": "SBS",
+     "title": "\"김주헌이 누구냐\" 분노 폭발…느닷없이 사라진 책 정체",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885586&plink=RSSLINK&cooper=RSSREADER"
     },
-    {
-     "source": "JTBC",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQcUJkZF84Sm4xZlJENmV6QlF4bHBJUVZzdmFPOFkyRjJ4Wk9yLXpPVkZRcDZpb2JNUUlkeE9qVE0yUWxfaTVMVXhQNUFTQ1Z0RTBFTg?oc=5"
-    },
-    {
-     "source": "YTN",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFWHBBMGNIMDhfRXNDb2FyZnE4QTBSdTRmZFF6QlhpUmNsQVFTMkRJR183YWkxTmtZX3lneUNpc29zUVVySmhVNUVLeG9lTXZWcjhVUG82dloxT2RFSnNsaTNEYTBMMVNQOFlRR2ZUTQ?oc=5"
-    }
-   ],
-   "video": {
-    "id": "axiccDQ1qe4",
-    "title": "[속보] 형사처벌 문턱 낮춘다..촉법소년 기준 '만 14세→13세' - [MBC뉴스속보] MBC뉴스 2026년 12월 08일",
-    "channel": "MBC News",
-    "kind": "news",
-    "match": 0.4583333333333333
-   },
-   "alerts": [
-    {
-     "label": "가정마다 생각이 크게 다를 수 있어요",
-     "detail": "처벌 강화와 교화 사이의 가치관이 갈려요."
-    }
-   ],
-   "needs_review": true,
-   "review_notes": [
-    "학습용 기사가 너무 짧음 (370자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ]
-  },
-  {
-   "title": "예술 입시와 창작에 등장한 AI",
-   "words": [
-    {
-     "word": "인공지능",
-     "meaning": "사람처럼 생각하는 컴퓨터 프로그램이에요.",
-     "wrong": [
-      "그림을 그리는 커다란 로봇 기계예요.",
-      "음악을 직접 연주하는 사람이에요."
-     ]
-    },
-    {
-     "word": "작곡",
-     "meaning": "새로운 음악을 만드는 일이에요.",
-     "wrong": [
-      "악기를 깨끗하게 닦는 일이에요.",
-      "노래를 큰 목소리로 부르는 거예요."
-     ]
-    }
-   ],
-   "summary": [
-    "인공지능이 예술 창작의 영역까지 들어왔어요.",
-    "일부 대학은 입시에 인공지능 사용을 허용했어요.",
-    "인공지능과 함께하는 창작의 미래를 고민해요."
-   ],
-   "five_w": {
-    "who": "예술 대학과 학생들",
-    "when": "최근",
-    "what": "입시에 인공지능 허용",
-    "where": "일부 대학 음악 전공 수업",
-    "how": "인공지능으로 곡을 만들어 제출",
-    "why": "창작의 경계가 사라지고 있어서"
-   },
-   "activity": {
-    "issue": "예술 입시에서 인공지능을 사용하는 것은 알맞을까요?",
-    "side_a": {
-     "title": "찬성해요",
-     "reasons": [
-      "새로운 도구를 적극적으로 배워야 해요."
-     ]
-    },
-    "side_b": {
-     "title": "반대해요",
-     "reasons": [
-      "사람만의 고유한 창작 능력이 줄어들어요."
-     ]
-    },
-    "choose_question": "나는 어느 쪽이에요? 그 까닭은요?",
-    "other_side_question": "반대쪽 생각의 좋은 점은 뭘까요?"
-   },
-   "facts_opinions": [
-    {
-     "sentence": "일부 대학은 입시에 인공지능 사용을 허용했어요.",
-     "answer": "사실",
-     "reason": "실제 대학에서 입시에 허용한 사실이 있어요."
-    },
-    {
-     "sentence": "수험생들이 인공지능으로 만든 자작곡을 제출했어요.",
-     "answer": "사실",
-     "reason": "지원자들이 실제로 곡을 제출했어요."
-    },
-    {
-     "sentence": "인공지능을 활용하는 것은 무조건 좋은 방법이에요.",
-     "answer": "의견",
-     "reason": "사람마다 생각이 다를 수 있는 주장이에요."
-    },
-    {
-     "sentence": "예술 창작에서 인공지능을 아예 쓰지 말아야 해요.",
-     "answer": "의견",
-     "reason": "개인의 관점에 따라 판단이 달라져요."
-    }
-   ],
-   "challenge": "인공지능이 예술 분야에서 사람을 완전히 대신할 수 있을까요?",
-   "article": {
-    "happened": [
-     "최근 예술 대학의 실용음악 전공 수업에 인공지능 과목이 처음으로 개설되었다. 학생들은 인공지능이 짧은 시간 만에 만든 곡을 두고 열띤 토론을 벌였다. 인공지능은 이제 음악을 전공하지 않는 일반인도 쉽게 곡을 만들 수 있게 돕고 있다.",
-     "수도권의 한 대학은 올해 입시에서 인공지능 사용을 전격 허용했다. 수시 지원자 중 일부는 인공지능의 도움을 받아 만든 자작곡을 제출했다. 대학이 이러한 새로운 시도에 뛰어든 것은 순수 창작의 경계가 빠르게 사라지고 있기 때문이다.",
-     "광고나 영화 등 여러 분야에서는 이미 인공지능으로 만든 콘텐츠가 널리 쓰이고 있다. 소규모 프로젝트에서도 인공지능을 활용하는 경우가 늘어나면서 창작자들은 다양한 반응을 보이고 있다. 인공지능을 창작의 도구로 적극 활용하자는 의견과 우려하는 시선이 함께 존재한다."
-    ],
-    "why": "인공지능 기술이 빠르게 발전하면서 예술가들의 역할과 창작의 의미를 다시 묻는 논의가 뜨거워지고 있다. 인간의 고유한 경험과 인공지능의 활용을 어떻게 조화롭게 섞을 것인지에 대한 고민이 깊어지는 시점이다.",
-    "background": {
-     "title": "생성형 인공지능이란?",
-     "text": "글이나 그림, 음악 같은 새로운 결과물을 만들어내는 컴퓨터 기술이에요."
-    }
-   },
-   "curriculum": [
-    "사회 5-1 인권 존중과 정의로운 사회",
-    "사회 6-1 우리나라의 정치 발전"
-   ],
-   "teacher": {
-    "sample_answers": {
-     "choose_question": "찬성 쪽은 새로운 도구를 배울 기회라고 보며, 반대 쪽은 인간의 창작 능력이 중요하다고 봐요.",
-     "challenge": "사람의 감정과 경험을 온전히 담아내기 어려우므로 완전히 대신하기는 힘들 것 같아요."
-    },
-    "extra_questions": [
-     "내가 만든 작품과 인공지능이 만든 작품의 가장 큰 차이는 무엇일까요?",
-     "앞으로 학교에서 인공지능을 어떻게 활용하면 좋을까요?"
-    ],
-    "cautions": [
-     "인공지능 사용에 대해 찬반 양쪽의 입장이 모두 타당함을 이해하도록 지도해요.",
-     "기술의 발전이 예술에 미치는 영향에 대해 자유롭게 의견을 나누게 해요."
-    ]
-   },
-   "rank": 2,
-   "type": "debate",
-   "category": "생활·문화",
-   "topic": "AI 시대 예술 창작과 진로",
-   "reason": "인공지능이 예술 창작의 영역까지 확장되면서 인간의 역할과 미래 진로에 대해 다양한 관점을 생각해 볼 수 있는 주제이다.",
-   "source": "SBS",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883532&plink=RSSLINK&cooper=RSSREADER",
-   "original_title": "석 달 걸린 작곡 1분 만에…입시에도 'AI' 등장한 배경은",
-   "member_titles": [
-    "석 달 걸린 작곡 1분 만에…입시에도 'AI' 등장한 배경은",
-    "AI 시대 인기 급등 철학과…전문가 \"유망학과 예측보단 나 자신 탐구해야\" / 풀버전",
-    "‘AI 활용 능력’ 강조하더니…정작 신입 채용은 ‘반토막’"
-   ],
-   "pub": "2026-12-08",
-   "related": [
-    {
-     "source": "JTBC",
-     "link": "https://news.jtbc.co.kr/article/NB12331993"
-    },
-    {
-     "source": "JTBC",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MV3dFZVBGZWk5cEQ5dmRvbms3T3kxLTJ2MlZzWGZlMDd5VUZkb0daVll5eW5UUklsOXNjZE1BVThCczZuSFBkVFRDWFAtX1VWWGJTNg?oc=5"
-    }
-   ],
-   "video": {
-    "id": "Geqkyf7taqA",
-    "title": "석 달 걸린 작곡 1분 만에..입시에도 'AI' 등장한 배경은 / SBS 8뉴스",
-    "channel": "SBS 뉴스",
-    "kind": "news",
-    "match": 1.0
-   },
-   "alerts": [],
-   "needs_review": true,
-   "review_notes": [
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 사람처럼 생각하는 컴퓨터 프로그램이에…"
-   ]
-  },
-  {
-   "title": "내고 돌려받는 기부 제도",
-   "words": [
-    {
-     "word": "세액공제",
-     "meaning": "내야 할 세금을 줄여 주는 일",
-     "wrong": [
-      "세금을 더 많이 내는 방법이에요",
-      "세금을 아예 안 내는 제도예요"
-     ]
-    },
-    {
-     "word": "답례품",
-     "meaning": "고마운 뜻으로 주는 선물",
-     "wrong": [
-      "물건을 살 때 내는 돈이에요",
-      "지역에서 걷는 세금이에요"
-     ]
-    }
-   ],
-   "summary": [
-    "자신의 주소지가 아닌 곳에 기부할 수 있어요.",
-    "기부하면 세금 혜택과 선물을 받을 수 있어요.",
-    "모인 기부금은 지역의 필요한 사업에 쓰여요."
-   ],
-   "five_w": {
-    "who": "기부에 참여하는 사람들",
-    "when": "연말이 다가올 때",
-    "where": "다른 지역의 지방 정부",
-    "what": "고향사랑기부 제도를 이용함",
-    "how": "인터넷으로 기부하고 혜택을 받음",
-    "why": "절세 효과와 지역 돕기를 위해"
-   },
-   "activity": {
-    "impact_question": "우리 동네에 기부금이 쓰인다면 어떤 일이 좋을까요?",
-    "wonder_question": "어떤 지역에 기부하고 싶은가요? 그 까닭은요?"
-   },
-   "facts_opinions": [
-    {
-     "sentence": "10만 원을 기부하면 세액공제와 답례품 혜택이 있어요.",
-     "answer": "사실",
-     "reason": "제도에 정해진 혜택 내용이에요."
-    },
-    {
-     "sentence": "기부금은 제주 남방큰돌고래 보호 등에 쓰여요.",
-     "answer": "사실",
-     "reason": "기부금이 쓰이는 실제 사업이에요."
-    },
-    {
-     "sentence": "고향사랑기부제는 누구나 꼭 참여해야 하는 제도예요.",
-     "answer": "의견",
-     "reason": "자유롭게 참여하는 제도예요."
-    },
-    {
-     "sentence": "기부하면서 선물을 받는 것은 좋은 방법이에요.",
-     "answer": "의견",
-     "reason": "사람마다 다르게 생각할 수 있어요."
-    }
-   ],
-   "challenge": "내가 만든 기부 제도가 있다면 어떤 선물을 주고 싶은지 적어 보세요.",
-   "article": {
-    "happened": [
-     "연말을 맞아 세금 혜택을 받을 수 있는 방법에 관심이 커졌다. 최근에는 기부를 하면서 혜택도 챙기는 제도가 주목을 받고 있다. 많은 사람들이 이 제도를 통해 여러 지역에 기부하고 있다.",
-     "고향사랑기부제는 자신의 주소지가 아닌 다른 지역에 기부하는 제도이다. 기부자는 세액공제를 받을 수 있고 기부액의 일정 비율만큼 답례품도 받는다. 인터넷을 통해 간편하게 참여할 수 있다.",
-     "10만 원을 기부하면 세금 혜택과 함께 지역 특산품이나 상품권 같은 선물을 얻을 수 있다. 다만 내야 할 세금이 적다면 혜택이 줄어들 수 있다. 올해도 기부금 모금액이 전보다 크게 늘어났다."
-    ],
-    "why": "이렇게 모인 기부금은 돌고래 보호나 소아과 운영 등 지역에 필요한 사업에 쓰인다. 올해 혜택을 받으려면 이달 말까지 본인 명의로 기부를 마쳐야 한다.",
-    "background": {
-     "title": "세액공제란 무엇인가요?",
-     "text": "국가에 내야 하는 세금 중에서 일정 금액을 빼 주는 제도로, 세금 부담을 줄여 주는 역할을 해요."
-    }
-   },
-   "curriculum": [
-    "사회 5-1 우리 사회의 세금과 공공 서비스",
-    "사회 6-1 우리나라의 경제 발전"
-   ],
-   "teacher": {
-    "sample_answers": {
-     "impact_question": "공원이나 도서관이 더 좋아져서 살기 편해질 것 같아요.",
-     "wonder_question": "우리 부모님이 태어난 고향에 기부하고 싶어요."
-    },
-    "extra_questions": [
-     "고향사랑기부제가 무엇인지 친구에게 설명해 볼까요?",
-     "기부할 때 가장 중요하게 생각해야 할 점은 무엇일까요?"
-    ],
-    "cautions": [
-     "특정 지역이나 상품이 홍보되는 것으로 보이지 않도록 제도의 원리에 집중하여 지도합니다."
-    ]
-   },
-   "rank": 3,
-   "type": "useful",
-   "category": "경제",
-   "topic": "연말정산 기부테크 제도",
-   "reason": "기부를 통해 세제 혜택을 받는 경제 원리를 초등학생 눈높이에 맞춰 합리적 소비와 나눔의 의미로 설명하기 좋다.",
-   "source": "SBS",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883560&plink=RSSLINK&cooper=RSSREADER",
-   "original_title": "10만 원 내면 13만 원 돌려받는다…연말정산 '기부테크'",
-   "member_titles": [
-    "10만 원 내면 13만 원 돌려받는다…연말정산 '기부테크'"
-   ],
-   "pub": "2026-12-08",
-   "related": [],
-   "video": {
-    "id": "9RKoPTWPLwE",
-    "title": "10만 원 내면 13만 원 돌려받는다..연말정산 '기부테크' / SBS 8뉴스",
-    "channel": "SBS 뉴스",
-    "kind": "news",
-    "match": 1.0
-   },
-   "alerts": [],
-   "needs_review": true,
-   "review_notes": [
-    "학습용 기사가 너무 짧음 (395자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ]
-  },
-  {
-   "title": "페이코 개인정보 570만 건 유출, 경찰 수사 시작",
-   "words": [
-    {
-     "word": "개인정보",
-     "meaning": "이름이나 전화번호처럼 나를 알 수 있는 정보예요.",
-     "wrong": [
-      "컴퓨터 바이러스 이름",
-      "인터넷으로 물건 사는 법"
-     ]
-    },
-    {
-     "word": "수사",
-     "meaning": "경찰이 범죄를 밝히려고 조사하는 일이에요.",
-     "wrong": [
-      "회사의 돈을 나누는 일",
-      "새로운 물건을 만드는 일"
-     ]
-    }
-   ],
-   "summary": [
-    "페이코 이용자 개인정보가 대규모로 유출됐어요.",
-    "경찰이 이 사건을 맡아 본격적인 수사에 나섰어요.",
-    "정확한 피해 규모와 유출 원인을 조사하고 있어요."
-   ],
-   "five_w": {
-    "who": "경찰",
-    "when": "2026년 12월 8일",
-    "where": "기사에 없음",
-    "what": "개인정보 유출 수사",
-    "how": "언론 공지",
-    "why": "대규모 유출 발생"
-   },
-   "activity": {
-    "impact_question": "내 정보가 유출된다면 어떤 문제가 생길까요?",
-    "wonder_question": "개인정보를 안전하게 지키는 방법은 무엇일까요?"
-   },
-   "facts_opinions": [
-    {
-     "sentence": "경찰이 NHN페이코 사건 수사에 착수했다.",
-     "answer": "사실",
-     "reason": "경찰청 공지로 확인된 내용이에요."
-    },
-    {
-     "sentence": "개인정보 유출 사건은 빠르게 해결될 것이다.",
-     "answer": "의견",
-     "reason": "앞으로의 일에 대한 예상이기 때문이에요."
-    },
-    {
-     "sentence": "페이코에서 570만 건의 정보가 유출됐다.",
-     "answer": "사실",
-     "reason": "기사에 보도된 구체적 수치예요."
-    },
-    {
-     "sentence": "인기업체들은 보안을 더 철저히 강화해야 한다.",
-     "answer": "의견",
-     "reason": "필요한 조치에 대한 주장이에요."
-    }
-   ],
-   "challenge": "개인정보를 안전하게 지키기 위해 내가 실천할 수 있는 방법을 한 가지 적어보세요.",
-   "article": {
-    "happened": [
-     "경찰이 간편결제 서비스 페이코를 운영하는 업체의 개인정보 유출 사건에 대해 수사에 착수했다. 이번 사건으로 유출된 개인정보는 무려 570만 건에 이르는 것으로 나타났다. 많은 사람이 이용하는 서비스에서 큰 규모의 정보 유출이 발생해 우려가 커지고 있다.",
-     "경찰청 국가수사본부는 언론 공지를 통해 관련 내용을 공식적으로 밝혔다. 현재 경찰은 서울경찰청을 중심으로 사건을 배정해 정밀한 수사를 벌이고 있다. 유출된 정보가 어떤 경로로 빠져나갔는지 집중적으로 확인하는 중이다.",
-     "최근 인터넷과 스마트폰을 이용한 서비스가 늘어나면서 보안의 중요성이 더욱 강조되고 있다. 이번 사건 역시 이용자들의 불안감을 높이는 주요 원인이 되고 있다. 경찰은 정확한 피해 규모와 사고 원인을 철저히 밝힐 예정이다."
-    ],
-    "why": "경찰이 수사에 나선 이유는 대규모 개인정보 유출로 인한 피해를 막기 위해서이다. 앞으로 경찰 조사 결과에 따라 회사의 책임과 추가 보안 대책이 정해질 것으로 보인다. 개인정보 보호의 중요성이 다시 한번 강조되는 계기가 되고 있다.",
-    "background": {
-     "title": "간편결제란 무엇일까요?",
-     "text": "비밀번호나 지문 등록만으로 물건 값을 쉽게 결제하는 인터넷 서비스예요."
-    }
-   },
-   "curriculum": [
-    "사회 5-1 인권 존중과 정의로운 사회",
-    "사회 6-1 우리나라의 정치 발전"
-   ],
-   "teacher": {
-    "sample_answers": {
-     "impact_question": "원하지 않는 광고 문자가 많이 오거나 내 정보가 도용될 수 있어요.",
-     "wonder_question": "비밀번호를 자주 바꾸거나 인증을 철저히 하는 방법이 있어요.",
-     "challenge": "모르는 링크나 의심스러운 인터넷 주소는 절대 누르지 않아요."
-    },
-    "extra_questions": [
-     "내 개인정보를 안전하게 지키려면 어떤 습관이 필요할까요?",
-     "회사가 이용자의 정보를 안전하게 지키지 못하면 어떤 책임을 져야 할까요?"
-    ],
-    "cautions": [
-     "학생들이 자신의 개인정보가 유출된 적이 있는지 과도하게 불안해하지 않도록 지도해 주세요."
-    ]
-   },
-   "rank": 4,
-   "type": "useful",
-   "category": "사회",
-   "topic": "간편결제 대규모 개인정보 유출",
-   "reason": "일상적으로 사용하는 간편결제 서비스에서 대규모 정보가 유출되어 디지털 보안과 개인정보 보호의 중요성을 일깨워준다.",
-   "source": "JTBC",
-   "link": "https://news.jtbc.co.kr/article/NB12331999",
-   "original_title": "해킹당한 NHN페이코 '개인정보 570만건 유출' 서울청이 수사",
-   "member_titles": [
-    "NHN페이코서 고객 570만 명 정보 유출‥금감원 현장조사 착수",
-    "해킹당한 NHN페이코 '개인정보 570만건 유출' 서울청이 수사",
-    "NHN페이코 해킹, 개인정보 570만건 유출…계좌·주민번호 등 포함"
-   ],
-   "pub": "2026-12-08",
-   "related": [
     {
      "source": "MBC",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5"
-    },
-    {
-     "source": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sN3NmUzhLVXZ3Z0NwdjBnWmFta1Y0QXdtVTZLcVVqN1o1QUVianZwOU1ldVJ3Tlc4UkI0TTlkRDNXS01HeEZvSnFXOEVmaGJOekZveXdSZFcxalN3b190cWhEQ1VtX3M?oc=5"
+     "title": "AI로 '딸깍 번역' 해 놓고‥\"직원 전공 섞어 '가짜 번역가'\"",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12Vmk4LTV4Z2pady1WdERyZmZhU3ZmMy1lay0zY05Qd0t1Q0VFZkc3dHB2VXQ1N3VQZXI5U0dwM2duVnd4cURyN0RscVR6WEE0Y0VlaDVFTGZDaWNNaVUyZlB4SC1QMXVEZXh4R01YcEZ5TWg1c01VM9IBeEFVX3lxTE10c1oyTXdMUHVHSzFEblotM3lpN1YwOV93QnphanhTbEV4WEs4M2V0ZExGbEZ3c0QzUzFNa1plSi1teFhKdjByeW92aWVZY01VeTBZdWNYdXZwYldvM2Fpc09UVDdxTlFiVVRwVVFXVzc5VkZvY0tVSw?oc=5"
     }
    ],
-   "video": null,
-   "alerts": [],
-   "needs_review": true,
-   "review_notes": [
-    "낱말 뜻 보기이(가) 너무 김 (27자, 20자 이내로): 이름이나 전화번호처럼 나를 알 수 있…",
-    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 경찰이 범죄를 밝히려고 조사하는 일이…"
-   ]
-  },
-  {
-   "title": "겨울에 내리는 비와 폭설",
-   "words": [
-    {
-     "word": "호우",
-     "meaning": "비가 아주 많이 내리는 날씨예요.",
-     "wrong": [
-      "바람이 거세게 부는 날씨예요.",
-      "눈이 소복이 쌓이는 날씨예요."
-     ]
-    },
-    {
-     "word": "폭설",
-     "meaning": "눈이 매우 많이 내리는 날씨예요.",
-     "wrong": [
-      "비와 우박이 함께 내리는 날씨예요.",
-      "날씨가 갑자기 추워지는 현상이에요."
-     ]
-    }
-   ],
-   "summary": [
-    "겨울인데도 장마철처럼 긴 비가 내려요.",
-    "강원 산지에는 많은 눈이 쌓일 예정이에요.",
-    "기상청은 시설물 피해가 없도록 당부했어요."
-   ],
-   "five_w": {
-    "who": "기상청",
-    "when": "이번 주",
-    "where": "전국과 강원 산지",
-    "what": "비와 폭설",
-    "how": "동풍의 영향으로",
-    "why": "기압골과 동풍 영향"
-   },
-   "activity": {
-    "impact_question": "우리 동네에 폭설이 내리면 어떤 일이 생길까요?",
-    "wonder_question": "겨울 날씨가 변하는 이유는 무엇일까요?"
-   },
-   "facts_opinions": [
-    {
-     "sentence": "강원 산지에는 최고 70센티미터의 눈이 내려요.",
-     "answer": "사실",
-     "reason": "기상청이 발표한 예보 내용이에요."
-    },
-    {
-     "sentence": "서울을 포함한 지역에서 최장 강수 기록이 나와요.",
-     "answer": "사실",
-     "reason": "예보를 통해 확인된 기록이에요."
-    },
-    {
-     "sentence": "겨울철 비는 우리 생활에 불편함만 줄 거예요.",
-     "answer": "의견",
-     "reason": "사람마다 다르게 느낄 수 있어요."
-    },
-    {
-     "sentence": "이번 눈은 무거워서 미리 치우는 것이 가장 좋아요.",
-     "answer": "의견",
-     "reason": "사람의 생각이나 판단이 담겨 있어요."
-    }
-   ],
-   "challenge": "겨울철 폭설로 도로가 얼었을 때 안전하게 이동하는 방법을 한 가지 적어 보세요.",
-   "article": {
-    "happened": [
-     "이번 주 전국에 겨울철 보기 드문 긴 비가 내리고 있다. 맑은 하늘 대신 먹구름이 가득하며 장마철 같은 날씨가 이어지는 중이다. 서울을 비롯한 많은 지역에서 12월 역대 최장 강수 기록을 새로 쓰고 있다. 이번 비는 목요일까지 계속될 것으로 보인다.",
-     "특히 강원 동해안 지역에는 많은 양의 호우가 한 차례 더 쏟아질 예정이다. 수도권과 충청 및 전북 지역에서도 비가 내리며 강수량이 이어지고 있다. 기압골이 차례로 지나가면서 전국 대부분 지역에서 비가 그치지 않고 있다.",
-     "강원 산지와 경북 북동 산지에는 눈이 예보되었다. 습한 동풍이 산맥에 부딪히면서 강원 영동에 강한 눈구름이 만들어지고 있다. 강원 산지에는 최고 70센티미터 이상의 폭설이 쏟아져 쌓일 것으로 예측된다."
-    ],
-    "why": "이번 현상은 주기적으로 지나가는 기압골에 동풍의 영향이 더해져 발생했다. 물기를 머금은 무거운 눈이 빠르게 쌓일 수 있어 철저한 대비가 필요하다. 기상청은 목요일 밤부터 비가 차차 그치겠지만 동해안은 금요일 오전까지 비와 눈이 이어질 것이라고 전망했다.",
-    "background": {
-     "title": "대설주의보란 무엇인가요?",
-     "text": "눈이 많이 내려서 위험할 수 있을 때 미리 알려주는 경고예요. 피해가 생기지 않도록 조심하라는 뜻이에요."
-    }
-   },
-   "curriculum": [
-    "사회 5-1 자연재해와 방재",
-    "사회 6-2 우리 고장의 환경 변화"
-   ],
-   "teacher": {
-    "sample_answers": {
-     "impact_question": "눈이 많이 쌓여서 차가 밀리거나 걸어갈 때 미끄러질 수 있어요.",
-     "wonder_question": "겨울에 왜 이렇게 비가 자주 내리는지 궁금해요.",
-     "challenge": "교통안전을 위해 대중교통을 이용하고 서서 걸어요."
-    },
-    "extra_questions": [
-     "겨울철에 눈이나 비가 많이 올 때 우리가 조심해야 할 점은 무엇인가요?",
-     "기상 예보를 미리 확인하면 우리 생활에 어떤 도움이 될까요?"
-    ],
-    "cautions": [
-     "기후 변화나 재난 상황에 대해 불안감을 느끼지 않도록 안전 대비 교육과 연결하여 지도해 주세요."
-    ]
-   },
-   "rank": 5,
-   "type": "useful",
-   "category": "과학·환경",
-   "topic": "겨울철 폭우와 대설 및 우박 피해",
-   "reason": "이상기후로 인해 겨울철에 발생한 폭우, 폭설, 우박 등 자연재해 현상을 과학 및 환경 교과와 연계하여 이해할 수 있다.",
-   "source": "연합뉴스TV",
-   "link": "https://www.yonhapnewstv.co.kr/news/MYH202612082035015cr",
-   "original_title": "12월 최장 강수 신기록…강원 산지 70㎝ 폭설",
+   "rank": 1,
+   "type": "media",
+   "category": "사회",
+   "topic": "AI 번역 숨긴 가짜 번역가 논란",
+   "reason": "생성형 AI로 번역한 도서를 가상 인물의 번역물로 속여 출간한 사례를 통해 AI 시대의 창작 윤리와 정직의 가치를 탐구할 수 있습니다.",
+   "source": "MBC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12Vmk4LTV4Z2pady1WdERyZmZhU3ZmMy1lay0zY05Qd0t1Q0VFZkc3dHB2VXQ1N3VQZXI5U0dwM2duVnd4cURyN0RscVR6WEE0Y0VlaDVFTGZDaWNNaVUyZlB4SC1QMXVEZXh4R01YcEZ5TWg1c01VM9IBeEFVX3lxTE10c1oyTXdMUHVHSzFEblotM3lpN1YwOV93QnphanhTbEV4WEs4M2V0ZExGbEZ3c0QzUzFNa1plSi1teFhKdjByeW92aWVZY01VeTBZdWNYdXZwYldvM2Fpc09UVDdxTlFiVVRwVVFXVzc5VkZvY0tVSw?oc=5",
+   "original_title": "AI로 '딸깍 번역' 해 놓고‥\"직원 전공 섞어 '가짜 번역가'\"",
    "member_titles": [
-    "태양광 패널도 차량도 '와장창'…'기습 우박'에 피해 속출",
-    "12월 최장 강수 신기록…강원 산지 70㎝ 폭설",
-    "정부 보험 들었는데 '우박' 보상 불가…\"하늘에서 내린건데?\"",
-    "대형 우박에 강풍·호우까지…이번 주 중반까지 비",
-    "강원 태백·삼척산지·동해산지에 대설주의보"
+    "\"김주헌이 누구냐\" 분노 폭발…느닷없이 사라진 책 정체",
+    "AI로 '딸깍 번역' 해 놓고‥\"직원 전공 섞어 '가짜 번역가'\""
    ],
    "pub": "2026-12-09",
    "related": [
     {
      "source": "SBS",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883520&plink=RSSLINK&cooper=RSSREADER"
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885586&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ],
+   "video": {
+    "id": "6wOrbU9IMLY",
+    "title": "AI로 '딸깍 번역' 해 놓고‥\"직원 전공 섞어 '가짜 번역가'\" (2026.12.09/뉴스데스크/MBC)",
+    "channel": "MBC News",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "title": "철도 파업 취소, 기차가 정상 운행해요",
+   "words": [
+    {
+     "word": "노사",
+     "meaning": "일하는 사람과 회사",
+     "wrong": [
+      "늙은 사람과 젊은이",
+      "선생님과 학생들"
+     ]
     },
     {
-     "source": "JTBC",
-     "link": "https://news.jtbc.co.kr/article/NB12331973"
+     "word": "유보",
+     "meaning": "어떤 일을 미룸",
+     "wrong": [
+      "돈을 은행에 모음",
+      "어린이를 돌봄"
+     ]
+    }
+   ],
+   "summary": [
+    "기차 회사와 노조가 대화를 나눴어요.",
+    "안전 인력 문제 등에 합의했어요.",
+    "예정됐던 파업을 미루고 정상 운행해요."
+   ],
+   "five_w": {
+    "who": "철도 회사와 노동조합",
+    "when": "2026년 12월 9일",
+    "where": "기사에 없음",
+    "what": "파업을 미루기로 합의함",
+    "how": "회의를 거쳐 타결함",
+    "why": "안전 인력 충원 문제 논의"
+   },
+   "activity": {
+    "impact_question": "기차가 멈추지 않아 우리 생활에 어떤 점이 다행일까요?",
+    "wonder_question": "철도 안전을 위해 더 알고 싶은 점은 무엇인가요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "철도 노사가 협상을 진행했어요.",
+     "answer": "사실",
+     "reason": "실제 일어난 일이에요."
     },
     {
-     "source": "KBS",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HdUpiRXdZTUpkQ0NlSlRETnpYV0gxSWhOSTA1SGVrWVFjbWJ5M25aekFYVnJ0cEpaZkt5SVBvTm1RUmdYVXkxNGNVeTVKakhzemllekk4bGU2MVJpTXoycExlZzdPQQ?oc=5"
+     "sentence": "합의를 해서 정말 다행이에요.",
+     "answer": "의견",
+     "reason": "개인의 마음 표현이에요."
+    },
+    {
+     "sentence": "파업 출정식을 열지 않기로 했어요.",
+     "answer": "사실",
+     "reason": "실제 결정된 일이에요."
+    },
+    {
+     "sentence": "철도 승진 제도는 아주 복잡해요.",
+     "answer": "의견",
+     "reason": "사람마다 생각이 달라요."
+    }
+   ],
+   "challenge": "노동조합과 회사가 대화로 갈등을 해결해야 하는 이유는 무엇일까요?",
+   "article": {
+    "happened": [
+     "기차를 운영하는 회사와 일하는 사람들의 모임인 철도 노사 양측이 밤샘 대화 끝에 약속을 맺었다. 이에 따라 12월 10일 아침부터 열릴 예정이었던 기차 멈춤 행사가 취소되었다. 기차는 멈추지 않고 평소처럼 달린다.",
+     "양측 대표들은 12월 9일 오후부터 모여 긴 시간 동안 회의를 열었다. 이들은 승객과 일하는 사람 모두의 안전을 위해 일할 사람을 더 뽑을지 의논했다. 또 직원의 승진 제도를 어떻게 바꿀지 여러 문제를 두고 깊이 대화했다.",
+     "길고 긴 대화 끝에 양측은 서로의 생각을 조금씩 양보하며 잠정적으로 뜻을 모았다. 결국 시작하려 했던 총파업 계획을 유보하기로 공식 발표했다. 전국 곳곳에서 열기로 했던 모임도 모두 열지 않기로 결정했다."
+    ],
+    "why": "기차는 매일 수많은 사람이 학교와 직장에 갈 때 타는 중요한 교통수단이다. 기차가 멈추면 시민들이 큰 불편을 겪을 수 있어 양측이 끝까지 대화를 이어갔다. 앞으로 세부적인 약속을 잘 지켜 안전하게 운행할지 지켜볼 일이다.",
+    "background": {
+     "title": "노동조합과 파업이란?",
+     "text": "일하는 사람들이 모여 더 좋은 일터를 만들기 위해 만든 모임이 노동조합이에요. 회사가 이야기를 듣지 않을 때 일을 잠시 멈추고 요구하는 행동을 파업이라고 불러요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 인권 존중과 정의로운 사회",
+    "사회 6-1 우리나라의 정치 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "출근하는 부모님이나 여행을 떠나는 사람들이 기차를 타지 못해 겪는 큰 불편을 피할 수 있게 되었습니다.",
+     "wonder_question": "승객들이 더 안전하게 기차를 이용하려면 앞으로 어떤 안전 기술이나 시설이 더 필요한지 궁금합니다.",
+     "challenge": "일방적으로 힘을 쓰기보다 대화와 타협으로 문제를 풀어야 시민들의 불편을 줄이고 평화롭게 해결할 수 있기 때문입니다."
+    },
+    "extra_questions": [
+     "만약 기차가 하루 동안 멈춘다면 우리 동네나 주변 사람들에게 어떤 일이 생길까요?",
+     "서로 원하는 것이 다를 때 평화롭게 뜻을 모으려면 어떤 태도가 필요할까요?"
+    ],
+    "cautions": [
+     "노동자의 권리 행사(파업권)와 대중교통 이용자의 편의라는 가치가 충돌할 수 있으므로, 어느 한쪽이 절대적으로 옳거나 나쁘다는 편견을 갖지 않도록 지도해 주세요."
+    ]
+   },
+   "rank": 2,
+   "type": "useful",
+   "category": "사회",
+   "topic": "철도 노사 극적 타결과 파업 철회",
+   "reason": "대중교통 안전과 근로 조건 개선을 두고 노사가 대화와 협상을 통해 파업 위기를 넘긴 갈등 해결 과정을 배울 수 있습니다.",
+   "source": "YTN",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YNmJtelpxX19xc1RZYVNGeF9LcjBCd1ByLW9mTUNzczhGNjhuOVdScW5Sclk4YzFlSW9WRDBONHRGc3ZrTFVqZ3Q2b1NQSTREc1pISi1pSjlMUVMxWXR3UVlScGtFcHVYbEpkNmF0TQ?oc=5",
+   "original_title": "철도 노사, 줄다리기 끝 잠정 합의...열차 정상운행",
+   "member_titles": [
+    "철도 파업 D-1...숙소·휴게시설 개선 등 쟁점 이견",
+    "철도 노사, 교섭 타결…오늘 총파업 유보",
+    "철도 노사, 줄다리기 끝 잠정 합의...열차 정상운행"
+   ],
+   "pub": "2026-12-10",
+   "related": [
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RbUItZWVudjlTa3NfRlJxNHQ0OHlKZXFVRFU5bVRxNVpYVFFXZWg2VV81LXdMYkxUSGlsQURpRW9sV1g1czBCTEF0WFVnam1lZHk2TEQ3OFJ1NEFvWEU3T3pfSEdkY2FGNHRzOUNJbw?oc=5"
+    },
+    {
+     "source": "연합뉴스TV",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH202612100512259F5"
+    }
+   ],
+   "video": {
+    "id": "YAQ32rimrjU",
+    "title": "철도 노사, 줄다리기 끝 잠정 합의...열차 정상운행 / YTN",
+    "channel": "YTN",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "title": "비 오는 날 도로 차선이 사라지는 비밀",
+   "words": [
+    {
+     "word": "반사",
+     "meaning": "빛이 부딪혀 튕겨 나옴",
+     "wrong": [
+      "빛을 안으로 흡수함",
+      "물체가 저절로 빛을 냄"
+     ]
+    },
+    {
+     "word": "기준",
+     "meaning": "판단할 때 바탕이 되는 규칙",
+     "wrong": [
+      "가장 비싼 물건의 가격",
+      "사람마다 다른 느낌"
+     ]
+    }
+   ],
+   "summary": [
+    "비 오는 날 밤엔 차선이 잘 보이지 않아요.",
+    "페인트 속 유리알이 닳아 빛을 반사 못 해요.",
+    "정해진 기준에 맞게 도로를 잘 살펴야 해요."
+   ],
+   "five_w": {
+    "who": "도로 관리 당국과 운전자",
+    "when": "2026년 12월 9일",
+    "where": "전국 도로",
+    "what": "비 오는 날 도로 차선이 안 보임",
+    "how": "유리알 마모와 빗물 때문",
+    "why": "안전 기준 미달과 부실 관리 때문"
+   },
+   "activity": {
+    "impact_question": "차선이 안 보이면 우리 동네엔 어떤 일이 생길까요?",
+    "wonder_question": "비 오는 날 안전한 도로를 만들려면 뭐가 더 궁금한가요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "차선 페인트 속 유리알은 빛을 튕겨내요.",
+     "answer": "사실",
+     "reason": "과학적 원리라서 사실이에요."
+    },
+    {
+     "sentence": "비 오는 밤길 운전은 세상에서 제일 무서워요.",
+     "answer": "의견",
+     "reason": "개인의 느낌이라서 의견이에요."
+    },
+    {
+     "sentence": "도로 차선이 밝게 보이도록 정한 기준이 있어요.",
+     "answer": "사실",
+     "reason": "실제 규칙이 있어서 사실이에요."
+    },
+    {
+     "sentence": "모든 도로의 차선을 당장 다시 칠해야 해요.",
+     "answer": "의견",
+     "reason": "주장하는 생각이라서 의견이에요."
+    }
+   ],
+   "challenge": "비 오는 날에도 잘 보이는 차선을 만들 아이디어를 써 봐요.",
+   "article": {
+    "happened": [
+     "비가 내리는 밤마다 도로의 차선이 갑자기 사라져 보이지 않는다는 운전자들의 불만이 이어졌다. 낮에는 하얗게 잘 보이던 차선이 어두워지고 비가 내리면 아예 보이지 않아 도로 위는 위험한 상황이 됐다. 운전자들은 옆 차가 어디로 달리는지 알기 힘들어 불안하다고 호소했다.",
+     "도로의 차선이 밤에도 잘 보이는 이유는 페인트 안에 섞여 있는 아주 작은 유리알 덕분이다. 자동차 전조등의 빛이 이 유리알에 닿으면, 빛이 운전자의 눈 쪽으로 도로 튕겨 나오는 반사 현상이 일어난다. 이 원리 때문에 밤에도 차선이 반짝이며 또렷하게 보이게 된다.",
+     "하지만 도로에 빗물이 고이면 물이 빛을 엉뚱한 방향으로 꺾어 반사를 방해한다. 게다가 차들이 자주 지나다니면서 페인트 속 유리알이 깨지거나 닳아 없어지기도 한다. 조사 결과 많은 도로의 차선이 정해진 밝기 기준에 크게 미치지 못하는 상태로 방치되어 있었다."
+    ],
+    "why": "차선을 칠할 때 규정에 맞는 품질 좋은 재료를 쓰지 않거나, 칠한 뒤에 제대로 검사하지 않는 관행이 문제로 지적됐다. 전문가들은 비가 와도 물에 잠기지 않는 특수 페인트를 쓰고 정기적으로 점검해야 사고를 막을 수 있다고 밝혔다. 당국은 차선 관리 점검을 서둘러 강화할 예정이다.",
+    "background": {
+     "title": "차선 속 작은 유리알",
+     "text": "차선 페인트에는 눈에 잘 안 보이는 유리 가루가 섞여 있어요. 빛을 그대로 되돌려 보내는 성질이 있어서 밤길을 밝혀 줘요."
+    }
+   },
+   "curriculum": [
+    "과학 5-2 빛과 렌즈",
+    "실과 6 안전한 생활"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "비 오는 날 밤에 자동차들이 차선을 벗어나 접촉 사고가 나거나, 길을 건너는 보행자를 보지 못해 다칠 위험이 커져요.",
+     "wonder_question": "물에 젖어도 물속에서 빛을 계속 반사할 수 있는 새로운 페인트나 특수 도로 기술이 있는지 알고 싶어요.",
+     "challenge": "빗물이 차선 위에 고이지 않고 옆으로 바로 빠져나가도록 홈을 파거나, 스스로 빛을 내는 LED 조명을 차선에 박아 두면 좋겠어요."
+    },
+    "extra_questions": [
+     "과학 시간에 배운 빛의 성질(직진, 반사, 굴절) 중 이 기사에 나오는 성질은 무엇일까요?",
+     "도로 안전을 지키기 위해 기술 개발 외에 우리 사회와 행정 기관은 어떤 노력을 해야 할까요?"
+    ],
+    "cautions": [
+     "단순히 비가 와서 어둡다는 상식에 머물지 않고, 페인트 속 유리알의 반사 원리와 마모 문제라는 과학적·제도적 원인을 함께 이해하도록 안내해 주세요."
+    ]
+   },
+   "rank": 3,
+   "type": "useful",
+   "category": "과학·환경",
+   "topic": "비 오는 날 도로 차선 사라지는 비밀",
+   "reason": "비 오는 날 차선이 보이지 않는 원인을 빛의 반사와 굴절이라는 과학 원리로 설명하며 생활 속 교통안전 의식을 높입니다.",
+   "source": "JTBC",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1TlQ0WkRWMzZ5NF9wNXlLMjBvWG5ScUl0VnRyUmY5NzBIdFdRa0xpRWk3aEJWSlN1SkZIR0dQc2RJaGY1SDNSaC1oTlJjbjRacGs2Mg?oc=5",
+   "original_title": "[팩트체크] 겨울비 내리자 ‘사라진 차선’…이유 찾아보니",
+   "member_titles": [
+    "[팩트체크] 겨울비 내리자 ‘사라진 차선’…이유 찾아보니"
+   ],
+   "pub": "2026-12-09",
+   "related": [],
+   "video": {
+    "id": "QUAmTdNXPoE",
+    "title": "[팩트체크] 겨울비 내리자 '사라진 차선'…이유 찾아보니 / JTBC 뉴스룸",
+    "channel": "JTBC News",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "발문 wonder_question이(가) 너무 김 (31자, 30자 이내로): 비 오는 날 안전한 도로를 만들려면 …"
+   ]
+  },
+  {
+   "title": "미국이 기준금리를 올린 까닭은?",
+   "words": [
+    {
+     "word": "기준금리",
+     "meaning": "이자의 기준이 되는 기본 금리",
+     "wrong": [
+      "물건 살 때 내는 세금",
+      "은행에 맡긴 돈의 총액"
+     ]
+    },
+    {
+     "word": "인플레이션",
+     "meaning": "물가가 계속해서 오르는 현상",
+     "wrong": [
+      "물건값이 계속 떨어지는 현상",
+      "돈의 가치가 크게 오르는 일"
+     ]
+    }
+   ],
+   "summary": [
+    "미국 중앙은행이 기준금리를 올렸어요.",
+    "물가가 오르는 인플레이션 때문이에요.",
+    "내년에도 금리를 더 올릴 수 있어요."
+   ],
+   "five_w": {
+    "who": "미국 연방준비제도",
+    "when": "2026년 12월 9일",
+    "where": "미국",
+    "what": "기준금리 0.25%p 인상",
+    "how": "위원 12명 만장일치 결정",
+    "why": "물가 상승세를 잡기 위해"
+   },
+   "activity": {
+    "impact_question": "미국 금리 인상은 우리에게 어떤 영향을 줄까요?",
+    "wonder_question": "미국 경제 결정에 대해 더 알고 싶은 점은요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "미국 기준금리가 0.25%포인트 올랐어요.",
+     "answer": "사실",
+     "reason": "실제로 일어난 일이에요."
+    },
+    {
+     "sentence": "물가를 잡으려면 금리를 더 올려야 해요.",
+     "answer": "의견",
+     "reason": "사람마다 생각이 달라요."
+    },
+    {
+     "sentence": "회의에 참여한 위원 12명이 모두 찬성했어요.",
+     "answer": "사실",
+     "reason": "회의 결과를 전한 사실이에요."
+    },
+    {
+     "sentence": "미국 금리가 오르면 주가는 더 떨어질 거예요.",
+     "answer": "의견",
+     "reason": "앞으로의 전망과 생각이에요."
+    }
+   ],
+   "challenge": "금리가 오르면 사람들의 소비는 어떻게 변할까요?",
+   "article": {
+    "happened": [
+     "미국 중앙은행인 연방준비제도가 기준금리를 0.25%포인트 올렸다. 이 결정으로 미국의 기준금리는 최대 4.25%까지 오르게 되었다. 이번 결정은 현지시간 9일에 열린 회의에서 위원 12명이 모두 찬성표를 던지며 만장일치로 통과되었다.",
+     "미국 중앙은행은 물가가 계속 오르는 인플레이션이 여전히 심각하다고 밝혔다. 기름값이나 밥상 물가가 내려가지 않자 돈의 흐름을 늦추기 위해 금리를 올린 것이다. 이번 결정은 석 달 만에 다시 이뤄진 것으로, 시장에서는 예상보다 강한 조치로 받아들였다.",
+     "금리 인상 소식이 전해지자 뉴욕 증권 시장에서 주식 가격이 떨어졌다. 돈을 빌릴 때 내야 하는 이자가 늘어나면서 기업들의 부담이 커졌기 때문이다. 많은 투자자는 앞으로 경제 활동이 다소 위축될 수 있다는 걱정을 나타냈다."
+    ],
+    "why": "미국 중앙은행은 내년 말 기준금리 전망치를 4.6%로 높였다. 이는 물가가 안정될 때까지 앞으로도 금리를 더 올릴 수 있다는 뜻이다. 전문가들은 물가를 잡기 위한 이번 금리 인상이 세계 여러 나라의 경제에도 큰 영향을 줄 수 있다고 내다봤다.",
+    "background": {
+     "title": "기준금리란 무엇일까요?",
+     "text": "은행들이 서로 돈을 거래할 때 쓰는 기본 이자율이에요. 이 금리가 오르면 우리가 은행에서 돈을 빌릴 때 내는 이자도 함께 올라가요."
+    }
+   },
+   "curriculum": [
+    "사회 5-2 우리 경제의 성장과 발전",
+    "사회 6-2 세계 여러 나라의 모습"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "은행 대출 이자가 올라가서 부모님의 이자 부담이 커지거나, 물건값이 변할 수 있어요.",
+     "wonder_question": "왜 미국에서 금리를 올리면 다른 나라 경제까지 흔들리는지 더 알고 싶어요.",
+     "challenge": "이자가 비싸지면 저금을 더 많이 하고 물건 사는 돈은 줄일 것 같아요."
+    },
+    "extra_questions": [
+     "금리가 오를 때와 내릴 때 사람들의 경제 활동은 어떻게 달라질까요?",
+     "물가를 안정시키는 것과 경제를 활발하게 만드는 것 중 무엇이 더 중요할까요?"
+    ],
+    "cautions": [
+     "금리나 주식 같은 경제 개념이 어려울 수 있으니 일상생활의 '빌린 돈에 붙는 이자'로 쉽게 설명해 주세요."
+    ]
+   },
+   "rank": 4,
+   "type": "useful",
+   "category": "경제",
+   "topic": "미국 기준금리 0.25%p 인상",
+   "reason": "미국 중앙은행의 기준금리 인상이 물가와 우리나라를 비롯한 세계 경제에 미치는 영향을 기초 경제 개념과 함께 익힐 수 있습니다.",
+   "source": "YTN",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rTUhiX0hnM0JBQTlZLWoxcjZGWHNrdWVodjRTaERrZEJ5RlhGcEpRU1EtbkdXMFhKSy02QnFMUk9lbjYxUjg3dXo0RVdOYk55R0plZ3pPdFZaUy1BcGRBbXNNOFdxQ2VjQXZ4N18xdw?oc=5",
+   "original_title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락",
+   "member_titles": [
+    "미 연준, 금리 0.25%p 인상…추가 인상도 시사",
+    "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+    "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락"
+   ],
+   "pub": "2026-12-10",
+   "related": [
+    {
+     "source": "연합뉴스TV",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261210052141t0X"
     },
     {
      "source": "연합뉴스",
-     "link": "https://www.yna.co.kr/view/AKR20261209004900527"
+     "link": "https://www.yna.co.kr/view/AKR20261210008700072"
     }
    ],
-   "video": null,
+   "video": {
+    "id": "6vo7D_2prPA",
+    "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락 / YTN",
+    "channel": "YTN",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [
+    {
+     "label": "혐오감을 줄 수 있어요",
+     "detail": "학습지에 '주가' 같은 말이 있어요"
+    }
+   ],
+   "needs_review": true,
+   "review_notes": [
+    "금지어 포함: 주가"
+   ]
+  },
+  {
+   "title": "스마트폰 시대에도 종이 달력이 인기래요",
+   "words": [
+    {
+     "word": "품귀",
+     "meaning": "물건이 드물고 부족함",
+     "wrong": [
+      "물건 값이 크게 떨어짐",
+      "물건이 아주 흔해짐"
+     ]
+    },
+    {
+     "word": "수요",
+     "meaning": "물건을 사려는 마음",
+     "wrong": [
+      "물건을 만드는 과정",
+      "물건을 내다 파는 일"
+     ]
+    }
+   ],
+   "summary": [
+    "연말이 되자 은행 달력을 받으려는 사람이 많아요.",
+    "은행 달력에 돈복이 들어온다는 믿음 때문이에요.",
+    "달력 수가 줄면서 구하기가 더 어려워졌어요."
+   ],
+   "five_w": {
+    "who": "시민들과 은행들",
+    "when": "연말(12월 초)",
+    "where": "전국 은행 영업점",
+    "what": "종이 달력 품귀 현상",
+    "how": "문 열기 전부터 줄서기",
+    "why": "제작 감소와 재물운 기대"
+   },
+   "activity": {
+    "impact_question": "이 일, 우리 생활에는 어떤 영향을 줄까요?",
+    "wonder_question": "은행 달력에 대해 더 알고 싶은 점은요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "스마트폰으로 일정을 확인하는 사람이 많아요.",
+     "answer": "사실",
+     "reason": "실제 확인 가능한 현상이에요."
+    },
+    {
+     "sentence": "은행 달력을 걸어 두면 돈이 많이 들어와요.",
+     "answer": "의견",
+     "reason": "사람들의 개인적 믿음이에요."
+    },
+    {
+     "sentence": "은행들은 종이 달력 만드는 양을 줄였어요.",
+     "answer": "사실",
+     "reason": "통계로 입증할 수 있어요."
+    },
+    {
+     "sentence": "종이 달력보다 스마트폰 달력이 훨씬 좋아요.",
+     "answer": "의견",
+     "reason": "사람마다 생각이 달라요."
+    }
+   ],
+   "challenge": "종이 달력을 아끼면서 돈복을 비는 좋은 방법은 무엇일까요?",
+   "article": {
+    "happened": [
+     "연말을 맞아 전국의 은행 창구마다 종이 달력을 받으려는 사람들로 긴 줄이 늘어섰다. 은행이 문을 열기 전부터 기다리는 이른바 '오픈런'이 이어지고 있다. 일부 시민은 달력을 구하려고 여러 동네 은행을 돌아다니는 달력 원정까지 나섰다.",
+     "시민들이 은행 달력을 찾는 가장 큰 이유는 복을 바라는 마음 때문이다. 예전부터 집에 은행 달력을 걸어 두면 돈이 많이 들어온다는 믿음이 널리 퍼져 있다. 스마트폰으로 날짜를 쉽게 확인하는 시대이지만, 종이 달력을 찾는 수요는 여전히 높은 상황이다.",
+     "하지만 시중 은행들이 찍어내는 달력 수는 해마다 눈에 띄게 줄어들고 있다. 은행을 찾는 손님이 줄자 달력 제작량도 함께 감축한 것이다. 공급량이 크게 줄어들면서 시중에서는 달력을 구하기 어려운 품귀 현상이 더욱 심해졌다."
+    ],
+    "why": "은행들은 종이와 제작비를 아끼고 환경을 보호하기 위해 달력 발행을 줄이고 있다. 디지털 금융이 늘면서 은행 영업점 방문자 자체가 적어진 탓도 크다. 반면 시민들의 애착은 여전해 앞으로도 연말마다 달력 구하기 경쟁이 이어질 것으로 보인다.",
+    "background": {
+     "title": "풍수지리와 풍습",
+     "text": "예로부터 사람들은 특정 물건이 좋은 기운을 부른다고 믿었어요. 돈을 다루는 은행 달력을 걸면 재물이 들어온다는 생각도 그런 믿음에서 시작된 풍습이에요."
+    }
+   },
+   "curriculum": [
+    "사회 5-2 우리 경제의 성장과 발전",
+    "사회 6-2 변화하는 세계와 다양한 문화"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "우리 집에서도 은행 달력을 구하려고 아침 일찍 은행에 가거나, 종이 달력 대신 스마트폰 앱을 더 자주 쓰게 될 것 같아요.",
+     "wonder_question": "은행 달력 하나를 만드는 데 비용이 얼마나 드는지, 또 다른 나라에도 은행 달력을 모으는 풍습이 있는지 궁금해요.",
+     "challenge": "한 해 계획을 적은 디지털 배경화면을 스마트폰에 설정하거나, 직접 만든 작은 종이 달력에 부자 기원 문구를 적어 걸어둘 수 있어요."
+    },
+    "extra_questions": [
+     "스마트폰이 있는데도 사람들이 굳이 종이 달력을 벽에 걸고 싶어 하는 진짜 이유는 무엇일까요?",
+     "은행이 종이 달력을 줄이는 것과 환경 보호는 어떤 관련이 있을까요?"
+    ],
+    "cautions": [
+     "달력을 걸면 돈이 들어온다는 이야기는 과학적 사실이 아니라 전통적인 믿음이나 풍습임을 안내해 주세요."
+    ]
+   },
+   "rank": 5,
+   "type": "useful",
+   "category": "생활·문화",
+   "topic": "스마트폰 시대 은행 종이 달력 품귀",
+   "reason": "디지털 일정 관리 앱이 일상화된 시대에도 종이 달력을 찾는 사람들의 문화적 풍습과 세대 간 차이를 생각해 볼 수 있습니다.",
+   "source": "MBC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaVldBZnIybnF6QjBEaldfcHVRcm5LakUtYzNYWEx3TVFHN0tYNW5JQjZlaVdOQWFUOExLQVRrdXFaZ3RQZ294eGcwdnRJTUxPeWR0YVZlMWIyOS04aktJT1dlMHFGRy13RlhVYzNYdzJCYzIyRzF0atIBeEFVX3lxTFBCdXRjS3VLUE1iTEowakM3Tm05aV9ySmN0UWpLaElfVHROeGd1aTRWcTJjdFlRLTdDdzYxeVBvbXB4ckdhZ09MRjVRRnU5dUhkRkJtVEF0MGNoRUxIaUgtcWtuQlFZLWxXd2gzX241enROc2FsWkhhZg?oc=5",
+   "original_title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\"",
+   "member_titles": [
+    "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\""
+   ],
+   "pub": "2026-12-07",
+   "related": [],
+   "video": {
+    "id": "vcSBoAXdxbE",
+    "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\" (2026.12.07/뉴스데스크/MBC)",
+    "channel": "MBC News",
+    "kind": "news",
+    "match": 1.0
+   },
    "alerts": [],
    "needs_review": false,
    "review_notes": []

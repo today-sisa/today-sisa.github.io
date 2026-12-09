@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 114,
+   "count": 115,
    "raw_entries": 120
   },
   {
@@ -33,38 +33,38 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 94,
+   "count": 91,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 88,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 94,
+   "count": 98,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 97,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 97,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 93,
-   "raw_entries": 98
+   "count": 91,
+   "raw_entries": 100
   }
  ],
  "notes": [],
@@ -77,92 +77,87 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-lite-latest",
+ "model": "gemini-flash-latest",
  "picks": [
   {
    "rank": 1,
-   "type": "debate",
+   "type": "media",
    "source": "MBC",
-   "title": "법무부 \"촉법소년 기준 연령 13세로 하향\"‥소년법 개정 추진"
+   "title": "AI로 '딸깍 번역' 해 놓고‥\"직원 전공 섞어 '가짜 번역가'\""
   },
   {
    "rank": 2,
-   "type": "debate",
-   "source": "SBS",
-   "title": "석 달 걸린 작곡 1분 만에…입시에도 'AI' 등장한 배경은"
+   "type": "useful",
+   "source": "YTN",
+   "title": "철도 노사, 줄다리기 끝 잠정 합의...열차 정상운행"
   },
   {
    "rank": 3,
    "type": "useful",
-   "source": "SBS",
-   "title": "10만 원 내면 13만 원 돌려받는다…연말정산 '기부테크'"
+   "source": "JTBC",
+   "title": "[팩트체크] 겨울비 내리자 ‘사라진 차선’…이유 찾아보니"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "JTBC",
-   "title": "해킹당한 NHN페이코 '개인정보 570만건 유출' 서울청이 수사"
+   "source": "YTN",
+   "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "12월 최장 강수 신기록…강원 산지 70㎝ 폭설"
+   "source": "MBC",
+   "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\""
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 0,
-   "video_candidates": 8,
+   "body_chars": 1884,
+   "video_candidates": 1,
    "video": true,
-   "problems": [
-    "학습용 기사가 너무 짧음 (370자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
-   "alerts": [
-    "가정마다 생각이 크게 다를 수 있어요"
-   ]
+   "problems": [],
+   "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 2198,
+   "body_chars": 518,
    "video_candidates": 1,
    "video": true,
-   "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 사람처럼 생각하는 컴퓨터 프로그램이에…"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1635,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 3,
    "video": true,
    "problems": [
-    "학습용 기사가 너무 짧음 (395자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "발문 wonder_question이(가) 너무 김 (31자, 30자 이내로): 비 오는 날 안전한 도로를 만들려면 …"
    ],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 0,
-   "video_candidates": 0,
-   "video": false,
+   "body_chars": 542,
+   "video_candidates": 1,
+   "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (27자, 20자 이내로): 이름이나 전화번호처럼 나를 알 수 있…",
-    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 경찰이 범죄를 밝히려고 조사하는 일이…"
+    "금지어 포함: 주가"
    ],
-   "alerts": []
+   "alerts": [
+    "혐오감을 줄 수 있어요"
+   ]
   },
   {
    "rank": 5,
-   "body_chars": 1087,
-   "video_candidates": 0,
-   "video": false,
+   "body_chars": 0,
+   "video_candidates": 1,
+   "video": true,
    "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-09T05:58+09:00"
+ "finished_at": "2026-12-10T05:56+09:00"
 }
