@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 115,
+   "count": 113,
    "raw_entries": 120
   },
   {
@@ -15,8 +15,8 @@
   {
    "source": "SBS",
    "via": "direct",
-   "count": 15,
-   "raw_entries": 15
+   "count": 16,
+   "raw_entries": 17
   },
   {
    "source": "JTBC",
@@ -33,19 +33,19 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 91,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 96,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 98,
+   "count": 97,
    "raw_entries": 100
   },
   {
@@ -57,13 +57,13 @@
   {
    "source": "JTBC",
    "via": "google",
-   "count": 96,
+   "count": 99,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 91,
+   "count": 92,
    "raw_entries": 100
   }
  ],
@@ -81,47 +81,49 @@
  "picks": [
   {
    "rank": 1,
-   "type": "media",
-   "source": "MBC",
-   "title": "AI로 '딸깍 번역' 해 놓고‥\"직원 전공 섞어 '가짜 번역가'\""
+   "type": "useful",
+   "source": "SBS",
+   "title": "공은 헌재로…'중대 위법' 여부가 운명 가른다"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "YTN",
-   "title": "철도 노사, 줄다리기 끝 잠정 합의...열차 정상운행"
+   "source": "KBS",
+   "title": "“김치로만 먹기 아깝다” 제철 배추의 재발견 [이슈픽]"
   },
   {
    "rank": 3,
    "type": "useful",
    "source": "JTBC",
-   "title": "[팩트체크] 겨울비 내리자 ‘사라진 차선’…이유 찾아보니"
+   "title": "메타 뮤즈 \"안녕, 코리아\"…한국도 'AI비서' 전쟁 시작 [소셜픽]"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "YTN",
-   "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락"
+   "source": "SBS",
+   "title": "광화문 스타벅스 24년 만에 문 닫았다…저가 커피 약진"
   },
   {
    "rank": 5,
    "type": "useful",
    "source": "MBC",
-   "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\""
+   "title": "건강진단 미실시·마스크 미착용‥위생불량 배달음식점 등 91곳 무더기 적발"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1884,
-   "video_candidates": 1,
+   "body_chars": 1861,
+   "video_candidates": 3,
    "video": true,
    "problems": [],
-   "alerts": []
+   "alerts": [
+    "민감한 인물이 등장해요"
+   ]
   },
   {
    "rank": 2,
-   "body_chars": 518,
+   "body_chars": 0,
    "video_candidates": 1,
    "video": true,
    "problems": [],
@@ -129,35 +131,29 @@
   },
   {
    "rank": 3,
-   "body_chars": 0,
-   "video_candidates": 3,
-   "video": true,
-   "problems": [
-    "발문 wonder_question이(가) 너무 김 (31자, 30자 이내로): 비 오는 날 안전한 도로를 만들려면 …"
-   ],
+   "body_chars": 1052,
+   "video_candidates": 0,
+   "video": false,
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 542,
+   "body_chars": 1693,
    "video_candidates": 1,
-   "video": true,
-   "problems": [
-    "금지어 포함: 주가"
-   ],
-   "alerts": [
-    "혐오감을 줄 수 있어요"
-   ]
+   "video": false,
+   "problems": [],
+   "alerts": []
   },
   {
    "rank": 5,
    "body_chars": 0,
-   "video_candidates": 1,
-   "video": true,
+   "video_candidates": 0,
+   "video": false,
    "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-10T05:56+09:00"
+ "finished_at": "2026-12-11T08:55+09:00"
 }
