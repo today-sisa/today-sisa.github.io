@@ -69,10 +69,38 @@ function setStamp(dateStr){
   document.getElementById('stamp').innerHTML = `<div><b>${d}</b><small>${wd}요일</small></div>`;
   document.getElementById('brandSub').textContent = `${m}월 ${d}일 아침 시사`;
 }
-function banners(forTeacher, it){
+/* 오늘 학습지가 아직 없을 때 (실패·만드는 중·쉬는 날) */
+let GEN = {};          // config.json의 쉬는 날 설정 (weekdays_only, skip_dates, pause_ranges)
+const isStale = () => !qs.get('date') && !!DAY && DAY.date !== todayKST();
+function staleMsg(){
+  const now = new Date(Date.now() + 9*3600e3), t = todayKST();
+  const hour = now.getUTCHours(), wd = now.getUTCDay();
+  const last = fmtDate(DAY.date);
+  const off = (GEN.weekdays_only !== false && (wd === 0 || wd === 6)) ? '주말'
+    : (GEN.skip_dates || []).includes(t) || (GEN.pause_ranges || []).some(r => r.from <= t && t <= r.to) ? '쉬는 날' : '';
+  if(off) return {kind:'info', off:true, short:`오늘은 ${off}이라 뉴스를 새로 만들지 않아요. 가장 최근(${last}) 학습지를 보여 줘요.`,
+    long:`오늘은 <b>${off}</b>이라 뉴스를 새로 만들지 않아요. 아래 최근 뉴스 중에서 골라 쓰실 수 있어요.`};
+  if(hour < 8) return {kind:'info', short:`오늘 뉴스를 만들고 있어요. 잠시 뒤 새로고침해 주세요. (지금은 ${last} 학습지)`,
+    long:`⏳ <b>오늘 뉴스를 만들고 있어요.</b> 보통 아침 6시 전후에 올라오니 잠시 뒤 새로고침해 주세요.<br>급하시면 아래 최근 3일 뉴스 중에서 골라 쓰셔도 돼요.`};
+  return {kind:'warn', short:`오늘 뉴스가 아직 준비되지 않았어요. 가장 최근(${last}) 학습지를 보여 줘요.`,
+    long:`⚠️ <b>오늘 뉴스가 아직 준비되지 않았어요.</b> 기다리시는 동안 아래 최근 3일 뉴스 중에서 골라 수업하실 수 있어요.<br><span class="muted">아래 '오늘의 뉴스' 목록은 ${last} 뉴스예요.</span>`};
+}
+function staleBox(){
+  const m = staleMsg();
+  const recent = INDEX.filter(e => !e.hidden).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+  return `<div class="banner ${m.kind} stale-box"><p style="margin:0 0 8px">${m.long}</p>
+    ${recent.length ? `<ul class="stale-list">${recent.map(e => `<li><button class="link-btn" data-recent="${e.date}" type="button"><b>${fmtDate(e.date)}</b> ${(e.titles||[e.title]).map(esc).join(' · ')}</button></li>`).join('')}</ul>` : ''}
+    ${m.off ? '' : '<div class="row"><button class="btn ghost small-btn" id="staleReload" type="button">🔄 새로고침</button></div>'}</div>`;
+}
+function bindStale(){
+  document.querySelectorAll('[data-recent]').forEach(b => b.onclick = () => go('pastDay', {date:b.dataset.recent}));
+  const r = document.getElementById('staleReload'); if(r) r.onclick = () => location.reload();
+}
+
+function banners(forTeacher, it, withPast){
   let h = '';
   if(DAY.sample) h += `<div class="banner info">지금은 <b>예시 화면</b>이에요. 첫 자동 실행이 끝나면 실제 뉴스로 바뀝니다.</div>`;
-  if(!qs.get('date') && DAY.date !== todayKST()) h += `<div class="banner info">오늘 학습지가 아직 없어 가장 최근(${esc(DAY.date)}) 학습지를 보여 줘요.</div>`;
+  if(isStale()) h += withPast ? staleBox() : `<div class="banner info">${staleMsg().short}</div>`;
   if(forTeacher && it && (it.alerts||[]).length) h += `<div class="banner warn">${it.alerts.map(a => `⚠️ <b>${esc(a.label)}</b>${a.detail ? ` <span>(${esc(a.detail)})</span>` : ''}`).join('<br>')}<br><span class="muted">수업 전에 영상과 교사용을 한 번 봐 주세요.</span></div>`;
   return h;
 }
@@ -222,7 +250,7 @@ VIEWS.teacherHome = () => {
   const paper = mode === 'paper';
   const mine = paper ? null : LS.get('myClass', null);
   const topicRank = mine ? LS.get(`topic:${mine.url}:${DAY.date}`, null) : null;
-  show(`${banners(false)}
+  show(`${banners(false, null, true)}
     <div class="mode-bar">지금: <b>${paper ? '🖨️ 종이 학습지' : '📱 웹앱 학습지'}</b> <button class="link-btn" id="chMode" type="button">바꾸기</button></div>
     ${paper ? '' : `<div class="panel">${mine
       ? `<b>우리 반: ${esc(mine.name)}</b>${mine.code ? ` · 반코드 <b>${esc(mine.code)}</b>` : ''}
@@ -262,6 +290,7 @@ VIEWS.teacherHome = () => {
   chMode.onclick = () => go('teacherMode');
   showStats();
   toPast.onclick = () => go('pastNews');
+  bindStale();
   if(mine) toLog.onclick = () => go('classLog', {tab:'date'});
   if(mine){ toQR.onclick = () => go('classReady'); toRes.onclick = () => go('results', {r: topicRank || 1}); refreshTopic(mine); }
   else if(!paper) toSetup.onclick = () => go('classSetup');
@@ -1331,6 +1360,7 @@ VIEWS.archive = () => {
 async function boot(){
   try{
     try{ INDEX = await getJSON('data/index.json'); }catch(e){ INDEX = []; }
+    try{ GEN = await getJSON('config.json'); }catch(e){ GEN = {}; }
     DAY = normalize(await getJSON(qs.get('date') ? `data/archive/${qs.get('date')}.json` : 'data/today.json'));
   }catch(e){ show(`<h2>학습지를 불러오지 못했어요</h2><p>잠시 뒤 새로고침해 주세요. 계속 안 되면 선생님께 알려 주세요.</p>`); return; }
   setStamp(DAY.date);
