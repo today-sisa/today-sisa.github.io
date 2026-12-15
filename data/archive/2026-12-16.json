@@ -1,0 +1,669 @@
+{
+ "version": 2,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T00:54+09:00",
+ "hidden": false,
+ "sample": false,
+ "items": [
+  {
+   "title": "세계 정상들의 AI 규제 생각 차이",
+   "words": [
+    {
+     "word": "규제",
+     "meaning": "지나친 행동을 규칙으로 막아요",
+     "wrong": [
+      "마음대로 자유롭게 하는 일이에요",
+      "가장 중요한 일을 뜻해요"
+     ]
+    },
+    {
+     "word": "화두",
+     "meaning": "여럿이 이야기하는 중심 주제예요",
+     "wrong": [
+      "불을 피우는 도구예요",
+      "이야기를 끝내는 말이에요"
+     ]
+    }
+   ],
+   "summary": [
+    "세계 정상들이 모여 AI 규제를 논의했어요.",
+    "유럽 국가들은 AI 위험을 경고하며 규제를 주장했어요.",
+    "미국은 안전장치를 두지 않는 것도 논의하자고 했어요."
+   ],
+   "five_w": {
+    "who": "세계 정상들",
+    "when": "2026년 12월",
+    "where": "미국 마이애미",
+    "what": "G20 정상회의 개최",
+    "how": "각자 생각을 발표함",
+    "why": "AI 규제 방법이 달라서"
+   },
+   "activity": {
+    "issue": "인공지능 규제, 어떻게 해야 할까요?",
+    "side_a": {
+     "title": "규제 강화",
+     "reasons": [
+      "AI 위험을 막아야 해요."
+     ]
+    },
+    "side_b": {
+     "title": "규제 반대",
+     "reasons": [
+      "발전에 방해가 돼요."
+     ]
+    },
+    "choose_question": "나는 어느 쪽이에요? 그 까닭은요?",
+    "other_side_question": "반대쪽 생각의 좋은 점은 뭘까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "G20 정상회의가 미국 마이애미에서 열렸어요.",
+     "answer": "사실",
+     "reason": "실제로 열린 회의예요."
+    },
+    {
+     "sentence": "영국 총리는 내년까지 국제 협약을 체결하겠다고 했어요.",
+     "answer": "사실",
+     "reason": "기사에 나온 실제 말이에요."
+    },
+    {
+     "sentence": "인공지능은 앞으로 우리 삶에 해로울 뿐이에요.",
+     "answer": "의견",
+     "reason": "사람마다 생각이 다를 수 있어요."
+    },
+    {
+     "sentence": "미국이 안전장치를 두지 않는 것은 잘못된 생각이에요.",
+     "answer": "의견",
+     "reason": "정답이 없는 주장이에요."
+    }
+   ],
+   "challenge": "내가 만약 정상회의에 간다면 어떤 AI 규칙을 제안하고 싶나요?",
+   "article": {
+    "happened": [
+     "주요 20개국 정상들이 모인 G20 정상회의에서 인공지능(AI) 규제 문제가 중요한 화두로 떠올랐다. 대다수 국가는 AI의 위험성을 경고하며 규제를 강화해야 한다고 주장했다.",
+     "영국과 핀란드 등 유럽 정상들은 AI 위험을 통제해야 한다고 강조했다. 반면 AI 패권국인 미국의 트럼프 대통령은 안전장치를 두지 않는 것도 논의할 수 있다고 밝혔다.",
+     "이 밖에 시진핑 중국 주석은 금융과 신흥 기술 위험 예방을 말했고, 푸틴 러시아 대통령은 AI의 군사적 활용을 경계했다."
+    ],
+    "why": "이처럼 인공지능의 위험을 다루는 방법을 두고 나라마다 이해관계가 엇갈리고 있다. 앞으로 국제사회가 어떤 합의를 이뤄낼지 주목된다.",
+    "background": {
+     "title": "G20 정상회의란 무엇인가요?",
+     "text": "세계 경제를 이끄는 주요 20개 나라의 지도자들이 모여 중요한 문제를 함께 의논하는 회의예요."
+    }
+   },
+   "curriculum": [
+    "사회 5-2 우리의 경제생활",
+    "사회 6-2 지구촌의 평화와 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "choose_question": "규제를 강화하는 쪽이에요. AI가 사람들에게 해를 끼칠 수 있기 때문이에요.",
+     "challenge": "모든 사람이 안전하게 쓸 수 있도록 거짓 정보를 만드는 AI를 금지하자고 제안하고 싶어요."
+    },
+    "extra_questions": [
+     "나라마다 AI에 대한 생각이 다른 이유는 무엇일까요?",
+     "우리 생활 속 AI를 안전하게 쓰려면 어떻게 해야 할까요?"
+    ],
+    "cautions": [
+     "특정 국가나 지도자의 정치적 입장을 비판하기보다 각국의 입장이 왜 다른지 이해하는 데 초점을 맞추세요."
+    ]
+   },
+   "rank": 1,
+   "type": "debate",
+   "category": "세계",
+   "topic": "G20 정상회의와 AI 규제 갈등",
+   "reason": "G20 정상회의에서 인공지능 규제 방향을 두고 각국 지도자들의 입장이 갈린 사안으로 국제 사회의 관점 차이를 토의하기 좋다.",
+   "source": "SBS",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894498&plink=RSSLINK&cooper=RSSREADER",
+   "original_title": "'AI·무역·전쟁' 동상이몽…국제사회 분열 생중계",
+   "member_titles": [
+    "이 대통령 \"G20 다시 위대하게\"…트럼프 \"베리 나이스\"",
+    "이 대통령, G20 공식 일정 돌입...\"과감한 투자와 규제 혁신\"",
+    "이 대통령 \"G20을 다시 위대하게\"...잠시 뒤 트럼프 만찬",
+    "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\"(종합)",
+    "'AI·무역·전쟁' 동상이몽…국제사회 분열 생중계",
+    "동맹 '찬밥' 日 총리 맨 뒷줄‥맨 앞은 에르도안 '트럼프의 계산법'"
+   ],
+   "pub": "2026-12-15",
+   "related": [
+    {
+     "source": "JTBC",
+     "link": "https://news.jtbc.co.kr/article/NB12333140"
+    },
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MWkw1dXJQcDJubzY1bU9Ld0EtRDFQbHVQQjFJVExwWDBoR01vRE0wVzY2NjJ6YTBCRU5zb3hmNXF6YS1WRmYzOGU0OEx6bWZLOWlqOG1DWW4wemh2SVBoQVpqRkZBN193Uk1wM200OA?oc=5"
+    },
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fMGYzQWR4dzRrbWhSbWVwMGl1TlJQV2RHR0k1ZGtxUk9wVUVtT1gtX203c2RoZXJMN1JWYWt2SGVhLS1hdHNNMnp2c2Z6d1lXdzh5bWtCY0NISHZ0MFhnbThwTU1FWUJmSzA2eXBPNA?oc=5"
+    },
+    {
+     "source": "연합뉴스",
+     "link": "https://www.yna.co.kr/view/AKR20261214177751001"
+    }
+   ],
+   "video": {
+    "id": "8pO1gIbNzFY",
+    "title": "'AI·무역·전쟁' 동상이몽..국제사회 분열 생중계 / SBS 8뉴스",
+    "channel": "SBS 뉴스",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "학습용 기사가 너무 짧음 (329자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ]
+  },
+  {
+   "title": "60년 동안 삼국유사를 영어로 바꾼 학자들",
+   "words": [
+    {
+     "word": "완역",
+     "meaning": "책의 처음부터 끝까지 빠짐없이 모두 번역함",
+     "wrong": [
+      "책의 중요한 부분만 골라서 번역함",
+      "다른 나라 말로 책을 새로 지어냄"
+     ]
+    },
+    {
+     "word": "주석",
+     "meaning": "단어나 문장의 뜻을 알기 쉽게 풀어 쓴 글",
+     "wrong": [
+      "책의 맨 뒤에 적어 둔 가격표",
+      "글쓴이가 숨겨 둔 비밀스러운 암호"
+     ]
+    }
+   ],
+   "summary": [
+    "네덜란드 학자 3대가 60년 동안 삼국유사를 영어로 번역했어요.",
+    "스승에서 제자로 이어져 학술서로는 처음으로 영어 완역본을 냈어요.",
+    "교육부는 이들의 노력을 인정해 장관상을 주기로 했어요."
+   ],
+   "five_w": {
+    "who": "네덜란드 학자 3대",
+    "when": "60년에 걸쳐",
+    "where": "레이던대학교",
+    "what": "삼국유사 첫 영어 완역본 출간",
+    "how": "스승에서 제자로 대를 이어",
+    "why": "우리 고전을 세계에 알리려고"
+   },
+   "activity": {
+    "impact_question": "우리 문화를 세계에 알리는 일은 왜 중요할까요?",
+    "wonder_question": "더 알고 싶은 외국인 학자의 이야기는요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "네덜란드 학자 3대가 삼국유사를 영어로 번역했어요.",
+     "answer": "사실",
+     "reason": "기사에 나온 실제 역사적 사실이에요."
+    },
+    {
+     "sentence": "삼국유사는 오늘날 K-콘텐츠의 든든한 뿌리에요.",
+     "answer": "의견",
+     "reason": "학자가 생각하는 주관적인 가치 판단이에요."
+    },
+    {
+     "sentence": "교육부는 이 번역을 대표 성과로 선정했어요.",
+     "answer": "사실",
+     "reason": "실제로 상을 주기로 결정된 내용이에요."
+    },
+    {
+     "sentence": "외국인이 우리 문화를 번역하는 일은 언제나 쉬워요.",
+     "answer": "의견",
+     "reason": "실제와 다른 개인의 생각일 뿐이에요."
+    }
+   ],
+   "challenge": "우리 고전을 외국 친구에게 한 문장으로 소개한다면요?",
+   "article": {
+    "happened": [
+     "우리 고전인 삼국유사 한 권에 60년을 바친 네덜란드 학자들이 있다. 고려 후기 승려 일연이 편찬한 삼국유사는 단군신화부터 다양한 설화를 담은 국보이다. 1970년대 첫 번역서가 나온 이후 50여 년 만에 영어 완역본이 출간되었다.",
+     "이번 완역본은 네덜란드 학자 3대가 60년에 걸쳐 완성했다. 1960년대 레이던대학교 한국학과를 세운 포스 교수가 번역을 시작했다. 이어 제자인 발라번 교수를 거쳐 그 제자인 브뢰커 교수에서 마침내 마무리되었다.",
+     "한문 원문을 영어로 옮기고 2천 개 가까운 주석까지 다는 과정은 매우 고된 작업이었다. 특히 향가는 한국 학자들조차 읽는 법이 달라서 번역하기가 쉽지 않았다. 학자들은 오랜 시간 동안 끈기 있게 매달려 책을 완성했다."
+    ],
+    "why": "학자들은 삼국유사가 오늘날 K-콘텐츠의 중요한 뿌리라고 믿기 때문에 이 작업을 이어갔다. AI 시대에도 인간의 번역은 여전히 큰 의미가 있다고 강조했다. 교육부는 이들의 노력을 한국학 분야 대표 성과로 선정하고 장관상을 수여할 예정이다.",
+    "background": {
+     "title": "삼국유사란 무엇인가요?",
+     "text": "고려 시대 승려 일연이 우리 나라의 고대 역사와 신화, 설화를 모아서 쓴 책이에요. 우리나라의 소중한 문화유산이지요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 우리의 전통 문화와 문화유산",
+    "사회 6-1 우리 나라의 문화와 세계 속의 한국"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "우리 나라를 더 잘 알릴 수 있고 세계인과 깊이 소통할 수 있어요.",
+     "wonder_question": "번역하면서 가장 어려웠던 향가는 어떤 구절인지 궁금해요.",
+     "challenge": "삼국유사는 우리 조상들의 재미난 신화와 옛이야기가 담긴 멋진 책이야."
+    },
+    "extra_questions": [
+     "60년 동안 한 가지만 꾸준히 해 본 경험이 있나요?",
+     "우리가 외국인에게 소개하고 싶은 우리 고전은 무엇인가요?"
+    ],
+    "cautions": [
+     "외국인이 우리 문화를 연구하는 태도를 긍정적으로 바라보도록 지도합니다."
+    ]
+   },
+   "rank": 2,
+   "type": "useful",
+   "category": "생활·문화",
+   "topic": "삼국유사 영문 완역 60년의 결실",
+   "reason": "외국인 학자들이 3대에 걸쳐 우리 고전 삼국유사를 번역해 낸 도전과 성취를 다룬 밝고 유익한 문화 뉴스이다.",
+   "source": "SBS",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894502&plink=RSSLINK&cooper=RSSREADER",
+   "original_title": "제자의 제자까지 60년 매달려…삼국유사 첫 완역본",
+   "member_titles": [
+    "제자의 제자까지 60년 매달려…삼국유사 첫 완역본"
+   ],
+   "pub": "2026-12-15",
+   "related": [],
+   "video": {
+    "id": "xQ7nydf3ioo",
+    "title": "제자의 제자까지 60년 매달려..삼국유사 첫 완역본 / SBS 8뉴스",
+    "channel": "SBS 뉴스",
+    "kind": "news",
+    "match": 1.0
+   },
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 책의 처음부터 끝까지 빠짐없이 모두 …",
+    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 단어나 문장의 뜻을 알기 쉽게 풀어 …",
+    "요약 문장이(가) 너무 김 (36자, 35자 이내로): 스승에서 제자로 이어져 학술서로는 처…"
+   ]
+  },
+  {
+   "title": "국민 AI 비서의 첫날과 한계",
+   "words": [
+    {
+     "word": "출시",
+     "meaning": "새로운 상품을 처음으로 시장에 내놓음",
+     "wrong": [
+      "물건을 깨끗하게 씻어서 정리함",
+      "가져왔던 물건을 다시 돌려줌"
+     ]
+    },
+    {
+     "word": "약관",
+     "meaning": "계약을 맺을 때 지키기로 한 규칙",
+     "wrong": [
+      "약속을 정하고 달력에 표시함",
+      "몸에 좋은 한약을 나누어 먹음"
+     ]
+    }
+   ],
+   "summary": [
+    "정부와 대기업이 함께 만든 AI 비서가 출시됐어요.",
+    "예매나 식당 찾기에서 일부 오류가 나타났어요.",
+    "오류로 생긴 피해는 사용자가 책임져야 해요."
+   ],
+   "five_w": {
+    "who": "정부와 대기업",
+    "when": "2026년 12월 15일",
+    "where": "기사에 없음",
+    "what": "인공지능 비서 서비스 출시",
+    "how": "앱을 통해 예매와 검색 기능 실행",
+    "why": "새로운 인공지능 서비스를 제공하려고"
+   },
+   "activity": {
+    "impact_question": "내가 AI 비서라면 어떤 일을 맡기고 싶나요?",
+    "wonder_question": "AI가 실수를 했을 때 누구의 책임일까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "정부와 대기업이 만든 AI 비서가 출시됐어요.",
+     "answer": "사실",
+     "reason": "기사에 직접 나온 내용이에요."
+    },
+    {
+     "sentence": "AI 비서가 아직은 조금 부족하다고 느껴져요.",
+     "answer": "의견",
+     "reason": "사람마다 다르게 생각할 수 있어요."
+    },
+    {
+     "sentence": "일부 서비스에서 결제와 예매 기능을 제공해요.",
+     "answer": "사실",
+     "reason": "기사에 사실로 적혀 있어요."
+    },
+    {
+     "sentence": "앞으로 AI 속도가 훨씬 더 빨라질 거예요.",
+     "answer": "의견",
+     "reason": "아직 일어나지 않은 일을 짐작했어요."
+    }
+   ],
+   "challenge": "AI 비서가 결제 오류를 낼 때 회사가 책임을 안 지는 규칙은 공평할까요?",
+   "article": {
+    "happened": [
+     "정부와 국내 대기업이 손잡고 만든 새로운 인공지능 비서 서비스가 출시됐다. 이 서비스는 스마트폰 앱을 통해 일정을 관리하고 필요한 정보를 찾아주는 역할을 한다. 많은 사람들이 새로운 기능을 써보기 위해 앱을 내려받았다.",
+     "기차가격이나 좌석을 알아보는 기능은 잘 작동했다. 하지만 자동으로 지정된 좌석을 바꾸지 못하거나 예매가 아직 안 되는 경우도 있었다. 주변 식당을 찾을 때 답변이 늦어지거나 요청한 내용을 잘 이해하지 못하는 모습도 보였다.",
+     "일부 기능은 이용자가 원하는 만큼 빠르게 작동하지 않았다. 미국산 인공지능 속도에 익숙한 사람들에게는 아쉬운 점이 많았다. AI가 대신 전화를 걸어준다고 답하고는 실제로 전화를 걸지 않는 오류도 나타났다."
+    ],
+    "why": "인공지능 비서가 의도를 제대로 이해하지 못하거나 속도가 느린 문제는 앞으로 차차 나아질 수 있다. 하지만 결제나 예약 과정에서 오류가 생겼을 때 이용약관에 따라 책임을 이용자가 직접 져야 하므로 주의가 필요하다.",
+    "background": {
+     "title": "이용약관이란 무엇인가요?",
+     "text": "서비스를 쓸 때 꼭 지키기로 미리 약속하는 규칙이에요."
+    }
+   },
+   "curriculum": [
+    "사회 5-1 인권 존중과 정의로운 사회",
+    "사회 6-1 우리나라의 정치 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "숙제 검사를 대신 해달라고 부탁하고 싶어요.",
+     "wonder_question": "만든 회사가 책임을 져야 한다고 생각해요."
+    },
+    "extra_questions": [
+     "우리 생활에 AI가 도움을 준 적이 있나요?",
+     "AI를 사용할 때 조심해야 할 점은 무엇일까요?"
+    ],
+    "cautions": [
+     "AI 기술의 장점과 한계를 균형 있게 바라보도록 지도해 주세요."
+    ]
+   },
+   "rank": 3,
+   "type": "useful",
+   "category": "과학·환경",
+   "topic": "국민 AI 비서의 첫날과 한계",
+   "reason": "정부와 대기업이 출시한 AI 비서 서비스의 첫날 오류와 보안 문제를 다뤄 디지털·AI 실과 교과 및 정보 보안 교육에 유익하다.",
+   "source": "SBS",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894496&plink=RSSLINK&cooper=RSSREADER",
+   "original_title": "곧잘 답하다 \"맥락 이해 못해\"…'모두의 AI' 첫날 어땠나",
+   "member_titles": [
+    "'모두의 AI' 출시 첫날부터 일부 기능 차질 속출",
+    "\"마통 5천만원\" 내 정보가 샌다…'AI 비서' 문제는 보안",
+    "곧잘 답하다 \"맥락 이해 못해\"…'모두의 AI' 첫날 어땠나",
+    "'모두의 AI' 출시 첫날부터 차질...품질 한계 드러나"
+   ],
+   "pub": "2026-12-15",
+   "related": [
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sa2lHNjctY1Qzem93cjF2ZENkd1NiaWU0QzNadGp0NUx5QW1fVzBBeUZfQ0JzRS1WVEF5dlN5SFZkQmplcWdoUTlOclVuZGpyY1pKcU10dWxHZ3kwV3JhbHFSczMzWWJRU1hFbVdPRQ?oc=5"
+    },
+    {
+     "source": "JTBC",
+     "link": "https://news.jtbc.co.kr/article/NB12333141"
+    },
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZazlVX3k0aDdBakc2bXhFQVNtTVJFcFBJdUpQR0RFWlB4cFpIWk11eDhsakhmNnA1c2hwdS1nWUN4MllIMUdtWHJ6eTZxRlh1bUFpT0lkdUlCMEVyZzFVODVGS3pxX2xXMk1taW1yOA?oc=5"
+    }
+   ],
+   "video": null,
+   "alerts": [],
+   "needs_review": true,
+   "review_notes": [
+    "육하원칙 why이(가) 너무 김 (19자, 18자 이내로): 새로운 인공지능 서비스를 제공하려고…"
+   ]
+  },
+  {
+   "title": "아파트 배달 오토바이, 들어와도 될까요?",
+   "words": [
+    {
+     "word": "출입",
+     "meaning": "밖에서 안으로 들어감",
+     "wrong": [
+      "나가는 것",
+      "물건을 옮김"
+     ]
+    },
+    {
+     "word": "갈등",
+     "meaning": "생각이 달라 다툼",
+     "wrong": [
+      "친한 사이",
+      "함께 일함"
+     ]
+    }
+   ],
+   "summary": [
+    "일부 아파트가 배달 오토바이 출입을 막아요.",
+    "주민 안전과 배달 편의 사이에서 다툼이 생겨요.",
+    "서로의 입장을 이해하려는 노력이 필요해요."
+   ],
+   "five_w": {
+    "who": "아파트 주민과 배달원",
+    "when": "2026년 12월",
+    "where": "일부 아파트 단지",
+    "what": "오토바이 출입 제한",
+    "how": "초소를 세워 막음",
+    "why": "안전과 편의의 차이"
+   },
+   "activity": {
+    "issue": "아파트 단지 내 오토바이 출입을 제한해야 할까요?",
+    "side_a": {
+     "title": "제한 찬성",
+     "reasons": [
+      "아이들의 안전을 지키기 위해서예요."
+     ]
+    },
+    "side_b": {
+     "title": "제한 반대",
+     "reasons": [
+      "음식 배달이 늦어져 불편하기 때문이에요."
+     ]
+    },
+    "choose_question": "나는 어느 쪽이에요? 그 까닭은요?",
+    "other_side_question": "반대쪽 생각의 좋은 점은 뭘까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "일부 아파트가 오토바이 출입을 막았어요.",
+     "answer": "사실",
+     "reason": "확인 가능한 현상이에요."
+    },
+    {
+     "sentence": "배달 오토바이는 위험해서 무조건 막아야 해요.",
+     "answer": "의견",
+     "reason": "사람마다 생각이 달라요."
+    },
+    {
+     "sentence": "아파트 단지에 초소가 설치되었어요.",
+     "answer": "사실",
+     "reason": "눈으로 볼 수 있는 사실이에요."
+    },
+    {
+     "sentence": "서로 배려하는 마음이 가장 중요해요.",
+     "answer": "의견",
+     "reason": "개인의 가치관이 담겼어요."
+    }
+   ],
+   "challenge": "모두가 만족할 만한 해결 방법은 무엇일까요?",
+   "article": {
+    "happened": [
+     "최근 일부 아파트 단지에서 배달 오토바이의 출입을 제한하는 일이 발생했다. 아파트 관리 사무소는 주민의 안전을 위해 오토바이의 지상 통행을 금지했다. 대신 단지 입구에 별도의 초소를 설치하여 배달원을 통제하고 있다.",
+     "이러한 조치에 대해 배달 업계는 강하게 반발하고 있다. 배달원은 단지 안으로 들어가지 못해 음식을 들고 먼 거리를 걸어야 한다고 주장한다. 이로 인해 배달 시간이 지체되어 고객과의 갈등이 잦아지고 있다.",
+     "주민들은 오토바이가 단지 내를 빠르게 달리는 것이 위험하다고 말한다. 특히 어린이나 노인이 다니는 길에서 오토바이와 마주치면 사고 위험이 크다는 입장이다. 양측은 서로의 입장을 굽히지 않고 대립하고 있다."
+    ],
+    "why": "이런 갈등은 안전을 중시하는 주민과 신속한 배달을 원하는 배달원의 생각이 다르기 때문이다. 앞으로 단지 내 보행로를 분리하거나 전용 통로를 만드는 등 대화와 타협을 통한 해결책 마련이 필요할 것으로 보인다.",
+    "background": {
+     "title": "보행자 우선 구역",
+     "text": "사람이 걸어 다니는 길을 보호하기 위해 차나 오토바이의 통행을 제한하는 구역이에요. 사고를 막기 위해 꼭 필요해요."
+    }
+   },
+   "curriculum": [
+    "사회 5-2 사회의 새로운 변화와 오늘날의 우리",
+    "사회 6-1 인권 존중과 정의로운 사회"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "choose_question": "찬성: 아이들이 마음껏 뛰어놀 수 있는 안전한 환경이 중요하기 때문이에요.",
+     "challenge": "오토바이 전용 통로를 만들거나 속도 제한 장치를 설치하는 방법이 있어요."
+    },
+    "extra_questions": [
+     "우리 동네 아파트에는 어떤 규칙이 있나요?",
+     "서로의 입장을 존중하려면 어떤 대화가 필요할까요?"
+    ],
+    "cautions": [
+     "특정 아파트나 배달원을 비난하지 않도록 주의해 주세요.",
+     "안전과 편의라는 두 가치가 충돌하는 상황임을 강조해 주세요."
+    ]
+   },
+   "rank": 4,
+   "type": "debate",
+   "category": "사회",
+   "topic": "배달 오토바이 출입 제한 갈등",
+   "reason": "아파트 단지 내 배달원 출입 제한과 감시 초소 설치 문제를 다루어 생활 속 갈등 요소와 상생의 가치를 토론하기 적절하다.",
+   "source": "JTBC",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90VU5mMlZGNVdaUXUzZ3dEcHZVTll1c1Zib3picGt2cnJ1OXR6Qk8yd1QtS2dqdkhIOFNUZm1BMWpQaUxOMlFiQzUyWUNKZVA5R21Bdg?oc=5",
+   "original_title": "음식은 받고 바이크는 막고…갑질 논란 아파트, 이젠 ‘초소’까지",
+   "member_titles": [
+    "\"걸어서 배달해\"...'갑질' 청담 아파트서 '감시 초소'까지 포착",
+    "음식은 받고 바이크는 막고…갑질 논란 아파트, 이젠 ‘초소’까지"
+   ],
+   "pub": "2026-12-15",
+   "related": [
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVmhxUlQ4cmlaQ2dLQXUxNlo3VEVzUGxndXd1SXlYMENVb3hJajMzNnRxaGFXX0UxejJtLWd2MHpIOElITEZXNjczN0hHYkxnNElPUFpMdEdYc3pZNHc?oc=5"
+    }
+   ],
+   "video": null,
+   "alerts": [
+    {
+     "label": "가정마다 생각이 크게 다를 수 있어요",
+     "detail": "안전과 직업의 자유에 대한 가치관 차이"
+    }
+   ],
+   "needs_review": false,
+   "review_notes": []
+  },
+  {
+   "title": "서울 도심에서 발생한 연쇄 추돌 사고",
+   "words": [
+    {
+     "word": "연쇄",
+     "meaning": "여러 개가 사슬처럼 이어짐",
+     "wrong": [
+      "연달아 쓴 글",
+      "연기하는 사람"
+     ]
+    },
+    {
+     "word": "결함",
+     "meaning": "물건이나 일의 부족한 점",
+     "wrong": [
+      "결석한 사람",
+      "결정을 함"
+     ]
+    }
+   ],
+   "summary": [
+    "서울 영등포에서 차량 8대가 부딪히는 사고가 났어요.",
+    "이 사고로 오토바이 운전자 한 명이 안타깝게 숨졌어요.",
+    "경찰은 버스 운전자의 진술을 토대로 원인을 조사 중이에요."
+   ],
+   "five_w": {
+    "who": "버스 운전자와 차량들",
+    "when": "12월 15일 낮",
+    "where": "서울 영등포시장 사거리",
+    "what": "8대 연쇄 추돌 사고",
+    "how": "버스가 앞차를 들이받음",
+    "why": "브레이크 작동 여부 조사 중"
+   },
+   "activity": {
+    "impact_question": "우리 동네에서 교통사고를 줄이려면 무엇이 필요할까요?",
+    "wonder_question": "사고 예방을 위해 운전자가 지켜야 할 규칙은 무엇일까요?"
+   },
+   "facts_opinions": [
+    {
+     "sentence": "사고로 오토바이 운전자 한 명이 숨졌다.",
+     "answer": "사실",
+     "reason": "확인 가능한 결과예요."
+    },
+    {
+     "sentence": "버스 운전자는 브레이크가 안 들었다고 말했다.",
+     "answer": "사실",
+     "reason": "운전자의 진술 내용이에요."
+    },
+    {
+     "sentence": "도심 속 운전은 언제나 위험해서 무섭다.",
+     "answer": "의견",
+     "reason": "개인의 생각이에요."
+    },
+    {
+     "sentence": "교통 법규를 더 엄격하게 바꿔야 한다.",
+     "answer": "의견",
+     "reason": "사람마다 생각이 달라요."
+    }
+   ],
+   "challenge": "사고 현장에서 구조 활동을 하는 분들을 위해 우리가 할 수 있는 일은 무엇일까요?",
+   "article": {
+    "happened": [
+     "지난 15일 낮 서울 영등포 청과시장 인근 도로에서 차량 8대가 잇따라 부딪히는 연쇄 사고가 발생했다. 시내버스 한 대가 앞서가던 승용차를 들이받으면서 뒤따르던 차량들이 연달아 충돌했다. 이 사고로 오토바이 운전자 한 명이 현장에서 숨지고 다른 운전자와 승객이 다쳐 병원으로 옮겨졌다.",
+     "사고 현장은 아수라장이 되었고 도로 시설물과 신호등이 쓰러지는 등 피해가 컸다. 사고 여파로 영등포시장 일대 도로가 전면 통제되어 주변 교통이 큰 혼잡을 빚었다. 관할 지자체는 안전 문자를 보내 시민들에게 우회 도로를 이용해 달라고 안내했다.",
+     "경찰은 버스 운전자를 교통사고처리 특례법 위반 혐의로 입건하여 조사하고 있다. 버스 운전자는 경찰 조사에서 브레이크가 작동하지 않았다고 진술했다. 경찰은 현장 CCTV를 확보해 분석하는 한편 버스 자체에 기계적 결함이 있었는지 정밀하게 확인하고 있다."
+    ],
+    "why": "이번 사고는 도심 한복판에서 발생해 많은 시민에게 불안감을 주었다. 경찰은 버스의 브레이크 장치에 문제가 있었는지 조사하여 정확한 사고 경위를 밝힐 예정이다. 대형 차량의 경우 정기적인 점검이 사고를 막는 데 매우 중요하다.",
+    "background": {
+     "title": "교통사고처리 특례법이란?",
+     "text": "교통사고를 낸 운전자가 처벌받는 기준을 정한 법이에요. 사람이 다치거나 죽었을 때 운전자의 잘못을 따져서 벌을 받게 해요."
+    }
+   },
+   "curriculum": [
+    "사회 5-2 사회의 새로운 변화와 오늘날의 우리",
+    "사회 6-1 우리나라의 정치 발전"
+   ],
+   "teacher": {
+    "sample_answers": {
+     "impact_question": "교통 법규를 잘 지키고, 횡단보도 주변에서는 속도를 줄여야 해요.",
+     "wonder_question": "버스나 대형 차량의 정기 점검은 어떻게 이루어지는지 궁금해요."
+    },
+    "extra_questions": [
+     "사고 현장을 목격했을 때 우리가 가장 먼저 해야 할 일은 무엇일까요?",
+     "도로에서 안전을 지키기 위해 운전자와 보행자가 각각 무엇을 해야 할까요?"
+    ],
+    "cautions": [
+     "사고로 인한 사망자가 발생한 사건이므로 학생들에게 자극적인 묘사보다는 안전의 중요성을 강조해 주세요."
+    ]
+   },
+   "rank": 5,
+   "type": "useful",
+   "category": "사회",
+   "topic": "서울 도심 연쇄 추돌 사고",
+   "reason": "서울 도심에서 발생한 대형 교통사고 뉴스로 일상생활 속 교통안전의 중요성을 강조하는 교육 자료로 적합하다.",
+   "source": "SBS",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894488&plink=RSSLINK&cooper=RSSREADER",
+   "original_title": "\"버스 브레이크 안 들어\"…8대 연쇄추돌로 1명 사망",
+   "member_titles": [
+    "서울 영등포시장 인근서 8중 추돌…1명 사망·2명 부상",
+    "\"버스 브레이크 안 들어\"…8대 연쇄추돌로 1명 사망",
+    "영등포시장 인근 시내버스 등 추돌사고...1명 심정지",
+    "영등포시장 인근 시내버스 등 추돌사고...1명 사망",
+    "영등포서 시내버스가 카니발 들이받아 8중 추돌…오토바이 운전자 심정지"
+   ],
+   "pub": "2026-12-15",
+   "related": [
+    {
+     "source": "연합뉴스TV",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215192937OGe"
+    },
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jcllSU2syN3JwVV8wZWlZYU9nejYxTjlaelctTkZ5a0RXM0F3azJCQzJIN1gyWV9XMnhXaFdVM2pWMTJWVk1wTlZPc002VmVyNVlaQ2ZpR1hLYnVJbmc?oc=5"
+    },
+    {
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MUkZxNHFHZ1AtLUZXekNFN3hndnItOVliVXpuU2VvVGxkdDdMcmJneU4tNHdvM1dxc19jMnQ0RTNzc013djBKUWlmUTRwdXd3TC1pLS1KTWRqNl9hTlE?oc=5"
+    },
+    {
+     "source": "JTBC",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZHRyN3dGMU5IWVdESVZRUkFub1VRekxKQlBxUnNGRk1yeUJZdTYtRjF2aGFhWERObVhGT0V6eVVVbHJpdmpQUTZFRjdNUm1iVXBTRA?oc=5"
+    }
+   ],
+   "video": null,
+   "alerts": [
+    {
+     "label": "아이들이 불안해할 수 있어요",
+     "detail": "교통사고로 인한 사망자가 발생한 사건입니다."
+    }
+   ],
+   "needs_review": true,
+   "review_notes": [
+    "발문 wonder_question이(가) 너무 김 (31자, 30자 이내로): 사고 예방을 위해 운전자가 지켜야 할…"
+   ]
+  }
+ ]
+}

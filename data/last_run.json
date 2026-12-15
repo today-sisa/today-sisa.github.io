@@ -3,8 +3,8 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 0,
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "count": 117,
+   "raw_entries": 120
   },
   {
    "source": "연합뉴스TV",
@@ -33,13 +33,13 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 97,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 94,
+   "count": 93,
    "raw_entries": 100
   },
   {
@@ -51,110 +51,121 @@
   {
    "source": "SBS",
    "via": "google",
-   "count": 94,
+   "count": 86,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 93,
+   "count": 95,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 94,
+   "count": 91,
    "raw_entries": 99
   }
  ],
  "notes": [],
  "candidates_by_source": {
-  "연합뉴스TV": 20,
-  "SBS": 20,
-  "JTBC": 20,
-  "YTN": 20,
-  "KBS": 20,
-  "MBC": 20
+  "연합뉴스": 18,
+  "연합뉴스TV": 17,
+  "SBS": 17,
+  "JTBC": 17,
+  "YTN": 17,
+  "KBS": 17,
+  "MBC": 17
  },
- "model": "gemini-flash-latest",
+ "model": "gemini-3.1-flash-lite",
  "picks": [
   {
    "rank": 1,
    "type": "debate",
    "source": "SBS",
-   "title": "\"예약해줘\" 한 마디면 '뚝딱'…'모두의 AI' 판도 바꿀까"
+   "title": "'AI·무역·전쟁' 동상이몽…국제사회 분열 생중계"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "YTN",
-   "title": "오늘밤 9시부터 별똥별 비처럼 쏟아진다...시간당 최대 150개 예상"
+   "source": "SBS",
+   "title": "제자의 제자까지 60년 매달려…삼국유사 첫 완역본"
   },
   {
    "rank": 3,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "[DM왔어요] “희망장소 OO파출소 앞”… ‘중고거래 성지’ 된 경찰서"
+   "source": "SBS",
+   "title": "곧잘 답하다 \"맥락 이해 못해\"…'모두의 AI' 첫날 어땠나"
   },
   {
    "rank": 4,
    "type": "debate",
    "source": "JTBC",
-   "title": "세종대왕이 쓴 책 아닌데…'가짜 저자' 논란, 출판계 발칵"
+   "title": "음식은 받고 바이크는 막고…갑질 논란 아파트, 이젠 ‘초소’까지"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "한국 OECD 가입 30년…수출 신화 뒤 양극화"
+   "source": "SBS",
+   "title": "\"버스 브레이크 안 들어\"…8대 연쇄추돌로 1명 사망"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1855,
+   "body_chars": 1760,
    "video_candidates": 2,
    "video": true,
-   "problems": [],
-   "alerts": [
-    "민감한 인물이 등장해요"
-   ]
+   "problems": [
+    "학습용 기사가 너무 짧음 (329자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
+   "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 0,
-   "video_candidates": 1,
+   "body_chars": 1900,
+   "video_candidates": 2,
    "video": true,
-   "problems": [],
+   "problems": [
+    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 책의 처음부터 끝까지 빠짐없이 모두 …",
+    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 단어나 문장의 뜻을 알기 쉽게 풀어 …",
+    "요약 문장이(가) 너무 김 (36자, 35자 이내로): 스승에서 제자로 이어져 학술서로는 처…"
+   ],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 0,
+   "body_chars": 1821,
    "video_candidates": 1,
-   "video": true,
-   "problems": [],
+   "video": false,
+   "problems": [
+    "육하원칙 why이(가) 너무 김 (19자, 18자 이내로): 새로운 인공지능 서비스를 제공하려고…"
+   ],
    "alerts": []
   },
   {
    "rank": 4,
    "body_chars": 0,
-   "video_candidates": 2,
-   "video": true,
+   "video_candidates": 0,
+   "video": false,
    "problems": [],
-   "alerts": []
+   "alerts": [
+    "가정마다 생각이 크게 다를 수 있어요"
+   ]
   },
   {
    "rank": 5,
-   "body_chars": 0,
+   "body_chars": 1642,
    "video_candidates": 1,
-   "video": true,
+   "video": false,
    "problems": [
-    "자료에 없는 숫자 '1996' (지어낸 내용일 수 있음)"
+    "발문 wonder_question이(가) 너무 김 (31자, 30자 이내로): 사고 예방을 위해 운전자가 지켜야 할…"
    ],
-   "alerts": []
+   "alerts": [
+    "아이들이 불안해할 수 있어요"
+   ]
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-15T05:50+09:00"
+ "finished_at": "2026-12-16T00:54+09:00"
 }
