@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 117,
+   "count": 115,
    "raw_entries": 120
   },
   {
@@ -39,32 +39,32 @@
   {
    "source": "KBS",
    "via": "google",
-   "count": 93,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 97,
+   "count": 99,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 86,
+   "count": 87,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 95,
+   "count": 98,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 91,
-   "raw_entries": 99
+   "count": 87,
+   "raw_entries": 100
   }
  ],
  "notes": [],
@@ -77,95 +77,97 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-3.1-flash-lite",
+ "model": "gemini-flash-lite-latest",
  "picks": [
   {
    "rank": 1,
-   "type": "debate",
+   "type": "useful",
    "source": "SBS",
-   "title": "'AI·무역·전쟁' 동상이몽…국제사회 분열 생중계"
+   "title": "말로 조작하는 PC…키보드·마우스 시대 저무나"
   },
   {
    "rank": 2,
    "type": "useful",
    "source": "SBS",
-   "title": "제자의 제자까지 60년 매달려…삼국유사 첫 완역본"
+   "title": "[더 시그널] 70m나 깎여나간 해안…'바다숲'이 대안 될까"
   },
   {
    "rank": 3,
    "type": "useful",
    "source": "SBS",
-   "title": "곧잘 답하다 \"맥락 이해 못해\"…'모두의 AI' 첫날 어땠나"
+   "title": "'국중박' 700만 시대…K컬처 열풍, 전통문화로"
   },
   {
    "rank": 4,
-   "type": "debate",
-   "source": "JTBC",
-   "title": "음식은 받고 바이크는 막고…갑질 논란 아파트, 이젠 ‘초소’까지"
+   "type": "useful",
+   "source": "연합뉴스TV",
+   "title": "삼성전자, 미 텍사스에 181조원 투자 확대…공장 3곳 증설"
   },
   {
    "rank": 5,
-   "type": "useful",
-   "source": "SBS",
-   "title": "\"버스 브레이크 안 들어\"…8대 연쇄추돌로 1명 사망"
+   "type": "debate",
+   "source": "연합뉴스",
+   "title": "美 4개주, AI기업에 '고위험AI 중단' 소송…\"러시안룰렛 멈춰야\""
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1760,
+   "body_chars": 2010,
    "video_candidates": 2,
    "video": true,
    "problems": [
-    "학습용 기사가 너무 짧음 (329자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "사실·의견 문장이(가) 너무 김 (31자, 30자 이내로): 말로 컴퓨터를 조작하는 서비스가 키보…",
+    "사실·의견 문장이(가) 너무 김 (31자, 30자 이내로): 화면에 뜬 사람의 행동을 인식해 점수…"
    ],
    "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 1900,
+   "body_chars": 2014,
    "video_candidates": 2,
    "video": true,
    "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 책의 처음부터 끝까지 빠짐없이 모두 …",
-    "낱말 뜻 보기이(가) 너무 김 (23자, 20자 이내로): 단어나 문장의 뜻을 알기 쉽게 풀어 …",
-    "요약 문장이(가) 너무 김 (36자, 35자 이내로): 스승에서 제자로 이어져 학술서로는 처…"
+    "사실 2개·의견 2개, 총 4문장이어야 함",
+    "학습용 기사가 너무 짧음 (419자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1821,
-   "video_candidates": 1,
-   "video": false,
+   "body_chars": 1872,
+   "video_candidates": 2,
+   "video": true,
    "problems": [
-    "육하원칙 why이(가) 너무 김 (19자, 18자 이내로): 새로운 인공지능 서비스를 제공하려고…"
+    "육하원칙 why이(가) 너무 김 (19자, 18자 이내로): 우리 전통문화에 대한 관심이 커져서…"
    ],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 0,
+   "body_chars": 939,
    "video_candidates": 0,
    "video": false,
-   "problems": [],
-   "alerts": [
-    "가정마다 생각이 크게 다를 수 있어요"
-   ]
+   "problems": [
+    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 쓰고 남은 돈을 은행에 모아두는 일이…",
+    "도전 문항이(가) 너무 김 (48자, 45자 이내로): 우리나라 기업이 다른 나라에 투자할 …"
+   ],
+   "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 1642,
-   "video_candidates": 1,
+   "body_chars": 1706,
+   "video_candidates": 0,
    "video": false,
    "problems": [
-    "발문 wonder_question이(가) 너무 김 (31자, 30자 이내로): 사고 예방을 위해 운전자가 지켜야 할…"
+    "학습용 기사가 너무 짧음 (438자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것",
+    "금지어 포함: 주가, 부고"
    ],
    "alerts": [
-    "아이들이 불안해할 수 있어요"
+    "혐오감을 줄 수 있어요"
    ]
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-16T00:54+09:00"
+ "finished_at": "2026-12-17T05:46+09:00"
 }
