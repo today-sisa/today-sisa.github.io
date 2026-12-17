@@ -39,6 +39,20 @@ function normalize(d){
 }
 const itemByRank = r => DAY.items.find(it => it.rank === Number(r)) || DAY.items[0];
 const full = it => it && !it.brief && it.words;
+/* 지난 날짜 뉴스를 '오늘 우리 반 주제'로 고를 때: 선생님 시트는 날짜 한 칸만 저장하므로
+   '뉴스 날짜(월일 4자리)-고른 날(월-일)' 모양으로 보냄. 예) 12월 12일 뉴스를 12월 15일에 고름 → "1212-12-15"
+   (시트 코드를 바꾸지 않아도 되고, 다음 날이 되면 저절로 끝남) */
+let PAST = null, LATEST = null;       // 학생: 선생님이 고른 지난 뉴스로 공부하는 중이면 그 날짜
+const encPast = news => `${news.slice(5,7)}${news.slice(8,10)}-${todayKST().slice(5)}`;
+function decTopicDate(s){
+  s = String(s || '');
+  const m = /^(\d{2})(\d{2})-(\d{2})-(\d{2})$/.exec(s);
+  if(!m || Number(s.slice(0,4)) >= 1900) return {news:s, set:null};
+  const y = Number(todayKST().slice(0,4));
+  const setDay = `${y}-${m[3]}-${m[4]}`;
+  const newsY = (m[1] + m[2]) > (m[3] + m[4]) ? y - 1 : y;
+  return {news:`${newsY}-${m[1]}-${m[2]}`, set:setDay};
+}
 
 /* ───────── 화면 이동 (뒤로 가기 지원) ───────── */
 const VIEWS = {};
@@ -71,7 +85,7 @@ function setStamp(dateStr){
 }
 /* 오늘 학습지가 아직 없을 때 (실패·만드는 중·쉬는 날) */
 let GEN = {};          // config.json의 쉬는 날 설정 (weekdays_only, skip_dates, pause_ranges)
-const isStale = () => !qs.get('date') && !!DAY && DAY.date !== todayKST();
+const isStale = () => !qs.get('date') && !PAST && !!DAY && DAY.date !== todayKST();
 function staleMsg(){
   const now = new Date(Date.now() + 9*3600e3), t = todayKST();
   const hour = now.getUTCHours(), wd = now.getUTCDay();
@@ -100,6 +114,7 @@ function bindStale(){
 function banners(forTeacher, it, withPast){
   let h = '';
   if(DAY.sample) h += `<div class="banner info">지금은 <b>예시 화면</b>이에요. 첫 자동 실행이 끝나면 실제 뉴스로 바뀝니다.</div>`;
+  if(PAST) h += `<div class="banner info">선생님이 고른 <b>지난 뉴스(${fmtDate(PAST)})</b>로 공부해요.</div>`;
   if(isStale()) h += withPast ? staleBox() : `<div class="banner info">${staleMsg().short}</div>`;
   if(forTeacher && it && (it.alerts||[]).length) h += `<div class="banner warn">${it.alerts.map(a => `⚠️ <b>${esc(a.label)}</b>${a.detail ? ` <span>(${esc(a.detail)})</span>` : ''}`).join('<br>')}<br><span class="muted">수업 전에 영상과 교사용을 한 번 봐 주세요.</span></div>`;
   return h;
@@ -249,12 +264,14 @@ VIEWS.teacherHome = () => {
   sayHello(mode);
   const paper = mode === 'paper';
   const mine = paper ? null : LS.get('myClass', null);
-  const topicRank = mine ? LS.get(`topic:${mine.url}:${DAY.date}`, null) : null;
+  const pp0 = mine ? LS.get(`pastPick:${mine.url}`, null) : null;
+  const pastPick = pp0 && pp0.set === todayKST() && pp0.date !== DAY.date ? pp0 : null;
+  const topicRank = mine && !pastPick ? LS.get(`topic:${mine.url}:${DAY.date}`, null) : null;
   show(`${banners(false, null, true)}
     <div class="mode-bar">지금: <b>${paper ? '🖨️ 종이 학습지' : '📱 웹앱 학습지'}</b> <button class="link-btn" id="chMode" type="button">바꾸기</button></div>
     ${paper ? '' : `<div class="panel">${mine
       ? `<b>우리 반: ${esc(mine.name)}</b>${mine.code ? ` · 반코드 <b>${esc(mine.code)}</b>` : ''}
-         <p class="muted" id="topicNow">오늘 주제: ${topicRank ? `${topicRank}순위 · ${teacherSrc(itemByRank(topicRank)) === 'article' ? '📖 기사' : '🎬 영상'}` : '아직 고르지 않음 (고를 때까지 아이들은 기다리는 화면을 봐요)'}</p>
+         <p class="muted" id="topicNow">오늘 주제: ${pastPick ? `<b>지난 뉴스</b> · ${fmtDate(pastPick.date)} ${pastPick.rank}순위` : topicRank ? `${topicRank}순위 · ${teacherSrc(itemByRank(topicRank)) === 'article' ? '📖 기사' : '🎬 영상'}` : '아직 고르지 않음 (고를 때까지 아이들은 기다리는 화면을 봐요)'}</p>
          <div class="row"><button class="btn sun small-btn" id="toRes" type="button">답 모아 보기</button>
            <button class="btn ghost small-btn" id="toLog" type="button">우리 반 기록</button>
            <button class="btn ghost small-btn" id="toQR" type="button">QR·반 링크 보기</button>
@@ -292,7 +309,7 @@ VIEWS.teacherHome = () => {
   toPast.onclick = () => go('pastNews');
   bindStale();
   if(mine) toLog.onclick = () => go('classLog', {tab:'date'});
-  if(mine){ toQR.onclick = () => go('classReady'); toRes.onclick = () => go('results', {r: topicRank || 1}); refreshTopic(mine); }
+  if(mine){ toQR.onclick = () => go('classReady'); toRes.onclick = () => pastPick ? go('results', {r: pastPick.rank, date: pastPick.date}) : go('results', {r: topicRank || 1}); refreshTopic(mine); }
   else if(!paper) toSetup.onclick = () => go('classSetup');
   document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => go('teacherNews', {r:Number(b.dataset.open)}));
   document.querySelectorAll('[data-reason]').forEach(b => b.onclick = () => sendFeedback(b.dataset.reason));
@@ -360,6 +377,16 @@ async function refreshTopic(mine){
   try{
     const r = await (await fetch(mine.url + '?action=topic')).json();
     const dr = r.ok && r.rank ? decRank(r.rank) : null;
+    const t = dr ? decTopicDate(r.date) : null;
+    if(t && t.set){
+      const pp = LS.get(`pastPick:${mine.url}`, null);
+      if(t.set === todayKST() && !(pp && pp.date === t.news && pp.rank === dr.rank && pp.set === t.set)){
+        LS.set(`pastPick:${mine.url}`, {date:t.news, set:t.set, rank:dr.rank});
+        if(history.state && history.state.view === 'teacherHome') VIEWS.teacherHome();
+      }
+      return;
+    }
+    if(dr && r.date === DAY.date) LS.del(`pastPick:${mine.url}`);
     if(dr && r.date === DAY.date && (LS.get(`topic:${mine.url}:${DAY.date}`, null) !== dr.rank || LS.get(`src:${DAY.date}:${dr.rank}`, 'video') !== dr.src)){
       LS.set(`topic:${mine.url}:${DAY.date}`, dr.rank); LS.set(`src:${DAY.date}:${dr.rank}`, dr.src);
       if(history.state && history.state.view === 'teacherHome') VIEWS.teacherHome();
@@ -367,27 +394,31 @@ async function refreshTopic(mine){
   }catch(e){}
 }
 
-async function setTopic(mine, rank, btn){
+async function setTopic(mine, rank, btn, D = DAY){
   if(btn){ btn.disabled = true; btn.textContent = '저장하는 중…'; }
-  const sent = encRank(rank, teacherSrc(itemByRank(rank)));
-  const payload = JSON.stringify({app:'today-news', action:'setTopic', date:DAY.date, rank: sent, key: mine.key || ''});
+  const past = D.date !== DAY.date;
+  const item = D.items.find(x => x.rank === Number(rank)) || D.items[0];
+  const sent = encRank(rank, teacherSrc(item, D));
+  const sentDate = past ? encPast(D.date) : D.date;
+  const payload = JSON.stringify({app:'today-news', action:'setTopic', date:sentDate, rank: sent, key: mine.key || ''});
   let ok = false, err = '';
   try{ const j = await (await fetch(mine.url, {method:'POST', body:payload})).json(); ok = !!j.ok; err = j.error || ''; }
   catch(e){
     try{ await fetch(mine.url, {method:'POST', body:payload, mode:'no-cors'});
       const t = await (await fetch(mine.url + '?action=topic')).json();  // 정말 저장됐는지 확인
-      ok = t.ok && t.date === DAY.date && Number(t.rank) === sent; if(!ok) err = 'key';
+      ok = t.ok && t.date === sentDate && Number(t.rank) === sent; if(!ok) err = 'key';
     }catch(e2){}
   }
   if(!ok){
     if(!btn) return;
     btn.disabled = false;
-    if(err === 'key'){ btn.textContent = '선생님 열쇠가 필요해요'; setTimeout(() => go('results', {r:rank}), 900); }
+    if(err === 'key'){ btn.textContent = '선생님 열쇠가 필요해요'; setTimeout(() => go('results', {r:rank, date: past ? D.date : undefined}), 900); }
     else btn.textContent = '다시 눌러 주세요 (저장 실패)';
     return;
   }
-  LS.set(`topic:${mine.url}:${DAY.date}`, rank);
-  if(btn) go('share', {r:rank});
+  if(past) LS.set(`pastPick:${mine.url}`, {date:D.date, set:todayKST(), rank});
+  else { LS.set(`topic:${mine.url}:${DAY.date}`, rank); LS.del(`pastPick:${mine.url}`); }
+  if(btn) go('share', {r:rank, date: past ? D.date : undefined});
 }
 
 async function sendFeedback(reason){
@@ -439,12 +470,15 @@ VIEWS.devNote = ({from}) => {
 
 /* ───────── 주제 공유: 큰 QR + 반코드 ───────── */
 
-VIEWS.share = ({r}) => {
+VIEWS.share = async ({r, date}) => {
   if(!teacherOK()) return go('teacherGate', {}, true);
-  const it = itemByRank(r), mine = getMode() === 'paper' ? null : LS.get('myClass', null);
-  const link = mine ? classLink(mine) : reviewLink(it);   // 반이 없으면 영상 보기 화면으로
+  let D; try{ D = await dayFor(date); }catch(e){ return show('<p class="muted">그날 학습지를 불러오지 못했어요.</p>'); }
+  const past = D.date !== DAY.date;
+  const it = D.items.find(x => x.rank === Number(r)) || D.items[0], mine = getMode() === 'paper' ? null : LS.get('myClass', null);
+  const src = teacherSrc(it, D);
+  const link = mine ? classLink(mine) : reviewLink(it, D);   // 반이 없으면 영상 보기 화면으로
   show(`<div class="share">
-      <p class="muted">${r}순위 · ${TYPE_NAME[it.type]}</p>
+      <p class="muted">${past ? `<b>지난 뉴스 · ${fmtDate(D.date)}</b> · ` : ''}${r}순위 · ${TYPE_NAME[it.type]}</p>
       <h2 class="share-title">${esc(it.title)}</h2>
       <div class="share-grid">
         <div class="share-qr" id="bigQR" aria-label="들어오는 QR 코드"></div>
@@ -452,15 +486,15 @@ VIEWS.share = ({r}) => {
           ${mine && mine.code ? `<p class="muted">반코드</p><div class="share-code">${esc(mine.code)}</div>` : ''}
           <p class="share-how">${mine
             ? (mine.code ? '학생 → 반코드 입력, 또는 QR 찍기' : 'QR을 찍어 들어와요')
-            : `QR을 찍으면 오늘 뉴스 ${teacherSrc(it) === 'article' ? '기사' : '영상'}가 열려요<br><span class="muted">학습지는 종이로 해요</span>`}</p>
+            : `QR을 찍으면 오늘 뉴스 ${src === 'article' ? '기사' : '영상'}가 열려요<br><span class="muted">학습지는 종이로 해요</span>`}</p>
         </div>
       </div>
       <h3>어떻게 할까요?</h3>
       <div class="choice two-col">
-        <button class="big" id="shTV" type="button"><strong>교실 화면으로 함께 보기</strong><span>${teacherSrc(it) === 'article' ? '기사' : '영상'}부터 TV에 띄우고 다 같이 이야기해요</span></button>
+        <button class="big" id="shTV" type="button"><strong>교실 화면으로 함께 보기</strong><span>${src === 'article' ? '기사' : '영상'}부터 TV에 띄우고 다 같이 이야기해요</span></button>
         ${mine
           ? `<button class="big" id="shSolo" type="button"><strong>아이들이 각자 보기</strong><span>이 화면을 띄워 두면 아이들이 QR${mine.code ? '·반코드' : ''}로 들어와 각자 풀어요</span></button>`
-          : `<button class="big" id="shSolo" type="button"><strong>아이들이 각자 ${teacherSrc(it) === 'article' ? '기사 읽기' : '영상 보기'}</strong><span>아이들이 QR로 ${teacherSrc(it) === 'article' ? '기사를 읽고' : '영상을 보고'}, 학습지는 종이로 해요</span></button>`}
+          : `<button class="big" id="shSolo" type="button"><strong>아이들이 각자 ${src === 'article' ? '기사 읽기' : '영상 보기'}</strong><span>아이들이 QR로 ${src === 'article' ? '기사를 읽고' : '영상을 보고'}, 학습지는 종이로 해요</span></button>`}
       </div>
       ${mine ? '' : `<div class="row" style="justify-content:center"><button class="btn sun" id="shPrint" type="button">학습지 인쇄</button></div>`}
       <div class="row"><button class="btn ghost small-btn" id="shFull" type="button">전체 화면</button>
@@ -468,12 +502,12 @@ VIEWS.share = ({r}) => {
         <button class="btn ghost small-btn" id="shBack" type="button">뉴스 목록으로</button></div>
     </div>`, true);
   drawQR(document.getElementById('bigQR'), link, 360);
-  shTV.onclick = () => { ITEM = it; SRC = teacherSrc(it); tvMode = true; state = {}; STUDENT = {number:'', name:'우리 반'}; go('step', {i:0, r:it.rank, tv:1}); };
-  if(!mine){ shPrint.onclick = () => printSheet(it, false); }
+  shTV.onclick = () => { ITEM = it; SRC = src; tvMode = true; state = {}; STUDENT = {number:'', name:'우리 반'}; go('step', {i:0, r:it.rank, tv:1}); };
+  if(!mine){ shPrint.onclick = () => printSheet(it, false, D); }
   shSolo.onclick = () => { shSolo.querySelector('span').textContent = '아이들이 들어오는 동안 이 화면을 그대로 띄워 두세요.'; document.getElementById('bigQR').scrollIntoView({behavior:'smooth', block:'center'}); };
   shFull.onclick = () => { const el = document.documentElement; (el.requestFullscreen ? el.requestFullscreen() : Promise.reject()).catch(() => {}); };
   shBack.onclick = () => go('teacherHome');
-  if(mine) shRes.onclick = () => go('results', {r});
+  if(mine) shRes.onclick = () => go('results', {r, date: past ? D.date : undefined});
 };
 
 /* ───────── 답 모아 보기 ───────── */
@@ -628,13 +662,15 @@ VIEWS.pastDay = async ({date}) => {
       <h3 style="margin-top:6px">${esc(it.title)}</h3><p>${(it.summary||[]).map(esc).join(' ')}</p>
       <div class="row">${full(it) ? `<button class="btn sun small-btn" data-pp="${it.rank}" type="button">학습지 인쇄</button>
         <button class="btn ghost small-btn" data-pg="${it.rank}" type="button">교사용</button>
-        ${mine ? `<button class="btn ghost small-btn" data-pr="${it.rank}" type="button">그날 답 보기</button>` : ''}` : ''}
+        ${mine ? `<button class="btn small-btn" data-pt="${it.rank}" type="button">오늘 우리 반 주제로 정하기</button>
+          <button class="btn ghost small-btn" data-pr="${it.rank}" type="button">그날 답 보기</button>` : ''}` : ''}
         ${it.video ? `<a class="btn ghost small-btn" href="${videoLink(it.video)}" target="_blank" rel="noopener">영상</a>` : ''}
         <a class="btn ghost small-btn" href="${esc(it.link)}" target="_blank" rel="noopener">기사 원문</a></div>
     </div></li>`).join('')}</ol>`);
   document.querySelectorAll('[data-pp]').forEach(b => b.onclick = () => printSheet(D.items.find(x => x.rank === Number(b.dataset.pp)), false, D));
   document.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => go('guide', {r:Number(b.dataset.pg), date:D.date}));
   document.querySelectorAll('[data-pr]').forEach(b => b.onclick = () => go('results', {r:Number(b.dataset.pr), date:D.date}));
+  document.querySelectorAll('[data-pt]').forEach(b => b.onclick = () => setTopic(mine, Number(b.dataset.pt), b, D));
 };
 
 /* ───────── 우리 반 기록 (웹앱 학습지) ───────── */
@@ -945,9 +981,15 @@ VIEWS.nameEntry = () => {
 
 async function classTopicRank(){
   if(qs.get('r')){ SRC = qs.get('a') ? 'article' : 'video'; return Number(qs.get('r')); }
+  if(PAST && LATEST){ DAY = LATEST; PAST = null; }   // 선생님이 주제를 바꿨을 수 있으니 다시 확인
   try{
     const r = await (await fetch(CLASS.url + '?action=topic')).json();
     if(r.ok && r.date === DAY.date && r.rank){ const d = decRank(r.rank); SRC = d.src; return d.rank; }
+    const t = r.ok && r.rank ? decTopicDate(r.date) : null;
+    if(t && t.set === todayKST()){             // 오늘 선생님이 지난 뉴스를 골랐음
+      try{ DAY = await dayFor(t.news); PAST = DAY.date; }catch(e){ return -1; }
+      const d = decRank(r.rank); SRC = d.src; return d.rank;
+    }
     if(r.ok) return 0;          // 선생님이 아직 오늘 주제를 고르지 않음
   }catch(e){}
   return -1;                    // 시트에 연결하지 못함
@@ -1250,7 +1292,7 @@ async function submit(ans, s){
   catch(e){ try{ await fetch(CLASS.url, {method:'POST', body:payload, mode:'no-cors'}); ok = true; }catch(e2){} }
   if(!ok){ send.disabled = false; sendMsg.textContent = '보내지 못했어요. 인터넷 연결을 확인하고 다시 눌러 주세요. (쓴 답은 이 기기에 남아 있어요)'; return; }
   LS.set(`done:${DAY.date}:${ITEM.rank}:${CLASS.url}`, true);
-  const days = new Set(LS.get('doneDays', [])); days.add(DAY.date); LS.set('doneDays', [...days].slice(-120));
+  const days = new Set(LS.get('doneDays', [])); days.add(todayKST()); LS.set('doneDays', [...days].slice(-120));
   go('sent', {}, true);
 }
 VIEWS.sent = () => {
@@ -1363,6 +1405,7 @@ async function boot(){
     try{ GEN = await getJSON('config.json'); }catch(e){ GEN = {}; }
     DAY = normalize(await getJSON(qs.get('date') ? `data/archive/${qs.get('date')}.json` : 'data/today.json'));
   }catch(e){ show(`<h2>학습지를 불러오지 못했어요</h2><p>잠시 뒤 새로고침해 주세요. 계속 안 되면 선생님께 알려 주세요.</p>`); return; }
+  LATEST = DAY;
   setStamp(DAY.date);
   document.getElementById('brandTitle').textContent = CFG.SITE_TITLE || '오늘의 시사';
 
