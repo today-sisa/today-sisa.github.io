@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 115,
+   "count": 114,
    "raw_entries": 120
   },
   {
@@ -33,37 +33,37 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 95,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 97,
+   "count": 89,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 99,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 87,
+   "count": 90,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 98,
+   "count": 100,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 87,
+   "count": 94,
    "raw_entries": 100
   }
  ],
@@ -77,97 +77,83 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-lite-latest",
+ "model": "gemini-flash-latest",
  "picks": [
   {
    "rank": 1,
-   "type": "useful",
-   "source": "SBS",
-   "title": "말로 조작하는 PC…키보드·마우스 시대 저무나"
+   "type": "debate",
+   "source": "JTBC",
+   "title": "'수능 AI 커닝' 6명, 10년 날렸다…국내 대학 입학도 금지"
   },
   {
    "rank": 2,
    "type": "useful",
    "source": "SBS",
-   "title": "[더 시그널] 70m나 깎여나간 해안…'바다숲'이 대안 될까"
+   "title": "\"채혈 한 번으로 암 100종 선별\"…FDA 첫 승인"
   },
   {
    "rank": 3,
-   "type": "useful",
-   "source": "SBS",
-   "title": "'국중박' 700만 시대…K컬처 열풍, 전통문화로"
+   "type": "debate",
+   "source": "JTBC",
+   "title": "한은까지 지방으로? \"선 넘었다\"…총재도 \"큰 충격\""
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "삼성전자, 미 텍사스에 181조원 투자 확대…공장 3곳 증설"
+   "source": "SBS",
+   "title": "\"색동 날개를 접습니다\"…아시아나, '통합 대한항공' 품으로"
   },
   {
    "rank": 5,
-   "type": "debate",
-   "source": "연합뉴스",
-   "title": "美 4개주, AI기업에 '고위험AI 중단' 소송…\"러시안룰렛 멈춰야\""
+   "type": "useful",
+   "source": "MBC",
+   "title": "엘니뇨, 설탕·커피·팜유도 끌어올린다‥\"시차 두고 더 오를 것\""
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 2010,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 1,
    "video": true,
    "problems": [
-    "사실·의견 문장이(가) 너무 김 (31자, 30자 이내로): 말로 컴퓨터를 조작하는 서비스가 키보…",
-    "사실·의견 문장이(가) 너무 김 (31자, 30자 이내로): 화면에 뜬 사람의 행동을 인식해 점수…"
+    "학습용 기사가 너무 짧음 (389자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
    ],
    "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 2014,
-   "video_candidates": 2,
+   "body_chars": 1769,
+   "video_candidates": 3,
    "video": true,
-   "problems": [
-    "사실 2개·의견 2개, 총 4문장이어야 함",
-    "학습용 기사가 너무 짧음 (419자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1872,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 1,
    "video": true,
-   "problems": [
-    "육하원칙 why이(가) 너무 김 (19자, 18자 이내로): 우리 전통문화에 대한 관심이 커져서…"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 939,
-   "video_candidates": 0,
-   "video": false,
-   "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 쓰고 남은 돈을 은행에 모아두는 일이…",
-    "도전 문항이(가) 너무 김 (48자, 45자 이내로): 우리나라 기업이 다른 나라에 투자할 …"
-   ],
+   "body_chars": 1885,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 1706,
-   "video_candidates": 0,
-   "video": false,
-   "problems": [
-    "학습용 기사가 너무 짧음 (438자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것",
-    "금지어 포함: 주가, 부고"
-   ],
-   "alerts": [
-    "혐오감을 줄 수 있어요"
-   ]
+   "body_chars": 0,
+   "video_candidates": 1,
+   "video": true,
+   "problems": [],
+   "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-17T05:46+09:00"
+ "finished_at": "2026-12-18T05:51+09:00"
 }
