@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 114,
+   "count": 113,
    "raw_entries": 120
   },
   {
@@ -15,8 +15,8 @@
   {
    "source": "SBS",
    "via": "direct",
-   "count": 15,
-   "raw_entries": 15
+   "count": 16,
+   "raw_entries": 17
   },
   {
    "source": "JTBC",
@@ -33,37 +33,37 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 96,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 89,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 97,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 90,
+   "count": 86,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 100,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 94,
+   "count": 97,
    "raw_entries": 100
   }
  ],
@@ -82,78 +82,76 @@
   {
    "rank": 1,
    "type": "debate",
-   "source": "JTBC",
-   "title": "'수능 AI 커닝' 6명, 10년 날렸다…국내 대학 입학도 금지"
+   "source": "SBS",
+   "title": "무대 위 캐릭터가 '아이돌'?…'버추얼 아이돌' K팝 주류될까"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "SBS",
-   "title": "\"채혈 한 번으로 암 100종 선별\"…FDA 첫 승인"
+   "source": "MBC",
+   "title": "'日 최상위 안보문서'에 \"독도는 일본땅\"‥정부, 즉각 강경 대응"
   },
   {
    "rank": 3,
    "type": "debate",
-   "source": "JTBC",
-   "title": "한은까지 지방으로? \"선 넘었다\"…총재도 \"큰 충격\""
+   "source": "SBS",
+   "title": "\"처방 안 될 약을 몰래…\" 청소년 오남용 안전장치는?"
   },
   {
    "rank": 4,
-   "type": "useful",
-   "source": "SBS",
-   "title": "\"색동 날개를 접습니다\"…아시아나, '통합 대한항공' 품으로"
+   "type": "debate",
+   "source": "MBC",
+   "title": "AI로 해킹 막는다‥징역형 올리고 포상금 도입"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "MBC",
-   "title": "엘니뇨, 설탕·커피·팜유도 끌어올린다‥\"시차 두고 더 오를 것\""
+   "source": "SBS",
+   "title": "폭설에 사라진 길…'설악산 27km' 직접 밟아 뚫었다"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 0,
-   "video_candidates": 1,
-   "video": true,
-   "problems": [
-    "학습용 기사가 너무 짧음 (389자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
-   "alerts": []
-  },
-  {
-   "rank": 2,
-   "body_chars": 1769,
-   "video_candidates": 3,
-   "video": true,
-   "problems": [],
-   "alerts": []
-  },
-  {
-   "rank": 3,
-   "body_chars": 0,
-   "video_candidates": 1,
-   "video": true,
-   "problems": [],
-   "alerts": []
-  },
-  {
-   "rank": 4,
-   "body_chars": 1885,
+   "body_chars": 2046,
    "video_candidates": 2,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
-   "rank": 5,
+   "rank": 2,
    "body_chars": 0,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [],
+   "alerts": []
+  },
+  {
+   "rank": 3,
+   "body_chars": 1757,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [],
+   "alerts": []
+  },
+  {
+   "rank": 4,
+   "body_chars": 1739,
    "video_candidates": 1,
+   "video": true,
+   "problems": [],
+   "alerts": []
+  },
+  {
+   "rank": 5,
+   "body_chars": 1779,
+   "video_candidates": 2,
    "video": true,
    "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-18T05:51+09:00"
+ "finished_at": "2026-12-21T05:52+09:00"
 }
