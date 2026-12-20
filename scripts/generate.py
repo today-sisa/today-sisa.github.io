@@ -342,10 +342,11 @@ def validate_picks(cfg: dict, raw: dict, cands: list[dict], limit: int = 5, cat_
         # 다시 한번 금지어
         if any(b in by_id[main]["title"] for b in cfg["banned_words"]):
             continue
+        career = p.get("career") is True
         cat_count[cat] = cat_count.get(cat, 0) + 1
         used.update(members)
         picks.append({
-            "members": members, "main": main, "category": cat, "type": typ,
+            "members": members, "main": main, "category": cat, "type": typ, "career": career,
             "score": p.get("score"), "topic": str(p.get("topic", ""))[:20],
             "reason": str(p.get("reason", ""))[:120],
         })
@@ -512,6 +513,7 @@ def build_worksheet_prompt(pick: dict, by_id: dict, body: str, videos: list[dict
     parts = [tpl, f"\n\n오늘 날짜: {d.year}년 {d.month}월 {d.day}일 (이 기사 보도일: {', '.join(pubs) or '최근'})",
              f"\n[기사 자료] ({pick['rank']}순위)",
              f"유형(type): {pick['type']}", f"분야: {pick['category']}", f"주제: {pick['topic']}",
+             f"진로 연계: {'예' if pick.get('career') else '아니오'}",
              f"대표 제목: {main['title']}"]
     for m in pick["members"]:
         c = by_id[m]
@@ -582,6 +584,15 @@ def check_worksheet(cfg: dict, ws: dict, pick: dict, source_text: str) -> list[s
         problems.append("사실 2개·의견 2개, 총 4문장이어야 함")
     for x in fo:
         too_long("사실·의견 문장", x.get("sentence", ""), LIMITS["sentence"])
+    car = m.get("career")
+    if pick.get("career"):
+        if not isinstance(car, dict) or len(car.get("jobs") or []) != 2 or not car.get("question"):
+            problems.append("진로 코너(career)는 직업 2개와 발문 1개가 있어야 함")
+        else:
+            for j in car["jobs"]:
+                too_long("진로 직업 이름", j.get("job", ""), 12)
+                too_long("진로 하는 일", j.get("does", ""), LIMITS["question"])
+            too_long("진로 발문", car.get("question", ""), LIMITS["question"])
     act = m.get("activity", {})
     need = {"useful": ["impact_question", "wonder_question"],
             "debate": ["issue", "side_a", "side_b", "choose_question", "other_side_question"],
@@ -658,6 +669,9 @@ def tone_problems(ws: dict) -> list[str]:
     texts += [v for k, v in act.items() if isinstance(v, str) and (k.endswith("_question") or k == "issue")]
     if m.get("challenge"):
         texts.append(m["challenge"])
+    if isinstance(m.get("career"), dict):
+        texts += [j.get("does", "") for j in m["career"].get("jobs") or [] if isinstance(j, dict)]
+        texts.append(m["career"].get("question", ""))
     art = m.get("article") or {}
     split = lambda para: [x for x in re.split(r"(?<=[.!?])\s+", para.strip()) if x] if isinstance(para, str) and para.strip() else []
     texts += split((art.get("background") or {}).get("text", ""))   # 배경지식 상자만 '~요'
@@ -714,6 +728,12 @@ def build_item(pick, by_id, ws, videos, cfg=None) -> dict:
     if pick["type"] == "media":
         main["headlines"] = [{"source": by_id[m]["source"], "title": by_id[m]["title"],
                               "link": by_id[m]["link"]} for m in pick["members"]]
+    if pick.get("career") and isinstance(main.get("career"), dict) and main["career"].get("jobs") and main["career"].get("question"):
+        main["career"] = {"jobs": [{"job": str(j.get("job", ""))[:15], "does": str(j.get("does", ""))[:40]}
+                                   for j in main["career"]["jobs"][:2] if isinstance(j, dict) and j.get("job")],
+                          "question": str(main["career"]["question"])[:40]}
+    else:
+        main.pop("career", None)   # 진로와 관련 없는 뉴스엔 진로 문항을 넣지 않음
     c = by_id[pick["main"]]
     return {
         **main,
@@ -867,6 +887,20 @@ def run():
         picks.append(p)
         if len(picks) == 5:
             break
+    # 진로 뉴스는 하루 1개 정도: 첫 번째만 진로로 두고, 하나도 없으면 영상 있는 진로 뉴스로 5순위를 바꿈
+    car = [p for p in picks if p.get("career")]
+    for p in car[1:]:
+        p["career"] = False
+    if not car and len(picks) == 5:
+        last = picks[-1]
+        for p in ordered:
+            if p in picks or not p.get("career") or not has(p):
+                continue
+            n = sum(1 for q in picks[:-1] if q["category"] == p["category"])
+            if n < 2:
+                picks[-1] = p
+                log(f"진로 뉴스를 넣으려고 5순위를 바꿈: {by_id[last['main']]['title']} → {by_id[p['main']]['title']}")
+                break
     for i, p in enumerate(picks):
         p["rank"] = i + 1
     log(f"후보 {len(pool)}개 중 영상 있는 뉴스 {sum(has(p) for p in pool)}개 → 최종 {len(picks)}개")

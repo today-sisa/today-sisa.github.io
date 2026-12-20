@@ -286,7 +286,7 @@ VIEWS.teacherHome = () => {
       : '반을 만들면 뉴스를 골라 <b>우리 반 주제로 정하기</b>를 할 수 있어요.'}</p>
     <ol class="rank-list">${DAY.items.map(it => `
       <li><span class="num">${it.rank}</span><div>
-        <span class="tag ${it.type}">${TYPE_NAME[it.type]}</span><span class="tag cat">${esc(it.category)}</span>${daysAgo(it)}
+        <span class="tag ${it.type}">${TYPE_NAME[it.type]}</span><span class="tag cat">${esc(it.category)}</span>${it.career ? '<span class="tag career">🧑‍🔧 진로</span>' : ''}${daysAgo(it)}
         ${topicRank === it.rank ? '<span class="picked-topic">오늘 우리 반 주제</span>' : ''}
         <h3 style="margin-top:6px">${esc(it.title)}</h3>
         <p>${esc((it.summary||[])[0] || '')}</p>
@@ -339,7 +339,7 @@ VIEWS.teacherNews = ({r}) => {
   else main = `<button class="btn sun big-link" id="nTopic" type="button">우리 반 주제로 정하기</button>
       <p class="muted">누르면 아이들 화면에 이 뉴스(${src === 'article' ? '기사' : '영상'})가 뜨고, QR·반코드 화면으로 넘어가요.${topicRank ? ` (지금 주제: ${topicRank}순위)` : ''}</p>`;
   show(`${banners(true, it)}
-    <p class="muted">${it.rank}순위 · <span class="tag ${it.type}">${TYPE_NAME[it.type]}</span><span class="tag cat">${esc(it.category)}</span>${daysAgo(it)}</p>
+    <p class="muted">${it.rank}순위 · <span class="tag ${it.type}">${TYPE_NAME[it.type]}</span><span class="tag cat">${esc(it.category)}</span>${it.career ? '<span class="tag career">🧑‍🔧 진로</span>' : ''}${daysAgo(it)}</p>
     <h2>${esc(it.title)}</h2>
     <p>${(it.summary||[]).map(esc).join(' ')}</p>
     <p class="muted">선정 이유: ${esc(it.reason)}</p>
@@ -628,8 +628,8 @@ function renderResults(body, it, rows, hide){
       <div class="ans">기사: ${esc((it.five_w||{})[k])}</div>
       ${list.map((x,i) => D[i].w5 && D[i].w5[k] ? `<div class="mini">${esc(D[i].w5[k])}${hide ? '' : ` <span class="muted">- ${esc(x.name)}</span>`}</div>` : '').join('')}</div>`).join('')}</div></div>`;
   }
-  const QS = [['impact_question'],['wonder_question'],['choose_question'],['other_side_question'],['why_question'],['rewrite_question'],['challenge']]
-    .map(([k]) => [k, k === 'challenge' ? it.challenge : a[k]]).filter(([k,q]) => q);
+  const QS = [['impact_question'],['wonder_question'],['choose_question'],['other_side_question'],['why_question'],['rewrite_question'],['career'],['challenge']]
+    .map(([k]) => [k, k === 'challenge' ? it.challenge : k === 'career' ? (it.career && it.career.question) : a[k]]).filter(([k,q]) => q);
   QS.forEach(([k,q]) => {
     const items = list.map((x,i) => {
       let v = (D[i].writes || {})[k];
@@ -658,7 +658,7 @@ VIEWS.pastDay = async ({date}) => {
   const mine = getMode() === 'web' ? LS.get('myClass', null) : null;
   show(`<h2>${fmtDate(D.date)}의 뉴스</h2>
     <ol class="rank-list">${D.items.map(it => `<li><span class="num">${it.rank}</span><div>
-      <span class="tag ${it.type}">${TYPE_NAME[it.type]||''}</span><span class="tag cat">${esc(it.category)}</span>
+      <span class="tag ${it.type}">${TYPE_NAME[it.type]||''}</span><span class="tag cat">${esc(it.category)}</span>${it.career ? '<span class="tag career">🧑‍🔧 진로</span>' : ''}
       <h3 style="margin-top:6px">${esc(it.title)}</h3><p>${(it.summary||[]).map(esc).join(' ')}</p>
       <div class="row">${full(it) ? `<button class="btn sun small-btn" data-pp="${it.rank}" type="button">학습지 인쇄</button>
         <button class="btn ghost small-btn" data-pg="${it.rank}" type="button">교사용</button>
@@ -797,7 +797,7 @@ function questionLabel(it, k){
   const a = it.activity || {};
   return {choose_question:a.choose_question, other_side_question:a.other_side_question, impact_question:a.impact_question,
     wonder_question:a.wonder_question, why_question:a.why_question, rewrite_question:a.rewrite_question,
-    challenge:it.challenge}[k] || k;
+    challenge:it.challenge, career:it.career && it.career.question}[k] || k;
 }
 VIEWS.guide = async ({r, date}) => {
   if(!teacherOK()) return go('teacherGate', {}, true);
@@ -809,6 +809,7 @@ VIEWS.guide = async ({r, date}) => {
     <div class="panel">
       <h3>교과 연계</h3><p>${(it.curriculum||[]).map(esc).join('<br>')}</p>
       <h3>육하원칙</h3>${Object.keys(W6).map(k => `<p>${W6[k]}: <b>${esc((it.five_w||{})[k])}</b></p>`).join('')}
+      ${it.career ? `<h3>🧑‍🔧 뉴스 속 직업 (진로)</h3>${it.career.jobs.map(j => `<p><b>${esc(j.job)}</b> · ${esc(j.does)}</p>`).join('')}` : ''}
       <h3>예시 답안</h3>${Object.entries(t.sample_answers||{}).map(([k,v]) => `<p class="muted">${esc(questionLabel(it,k))}</p><div class="answer">${esc(v)}</div>`).join('')}
       <h3>사실·의견 정답</h3>${(it.facts_opinions||[]).map(f => `<p>${esc(f.sentence)} → <b>${esc(f.answer)}</b> <span class="muted">${esc(f.reason)}</span></p>`).join('')}
       <h3>더 물어볼 질문</h3><ul>${(t.extra_questions||[]).map(q => `<li>${esc(q)}</li>`).join('')}</ul>
@@ -1231,14 +1232,22 @@ function collectAnswers(){
     push(a.other_side_question, state.other_side_question);
   }
   if(it.type === 'media'){ push('제목이 주는 느낌', state.feeling); push(a.why_question, state.why_question); push(a.rewrite_question, state.rewrite_question); }
+  if(it.career) push(it.career.question, state.career);
   if(it.challenge && state.challenge) push('[도전] ' + it.challenge, state.challenge);
-  return out.slice(0, 5);
+  return out.slice(0, 6);
 }
 function scores(){
   const it = ITEM;
   const w = (it.words||[]).filter((x,k) => state.words && state.words[k] === x.meaning).length;
   const f = (it.facts_opinions||[]).filter((x,k) => state.fo && state.fo[k] === x.answer).length;
   return {w, wn:(it.words||[]).length, f, fn:(it.facts_opinions||[]).length};
+}
+function careerBox(){
+  const it = ITEM, c = it.career;
+  if(!c || !(c.jobs||[]).length) return '';
+  const jobs = `<p class="muted">🧑‍🔧 뉴스 속 직업</p><div class="jobs">${c.jobs.map(j => `<div class="job"><b>${esc(j.job)}</b><span>${esc(j.does)}</span></div>`).join('')}</div>`;
+  if(tvMode) return `<div class="panel">${jobs}<p><b>${esc(c.question)}</b></p></div>`;
+  return `<div class="panel">${jobs}${writeBox('career', c.question, true)}</div>`;
 }
 function challengeBox(){
   const it = ITEM;
@@ -1249,7 +1258,7 @@ function challengeBox(){
 function finishStep(bar, toStep){
   const s = scores();
   if(soloMode){
-    show(bar + challengeBox() + `<div class="panel done-card"><div class="medal" aria-hidden="true">☀️</div><h2>오늘의 시사 끝!</h2>
+    show(bar + careerBox() + challengeBox() + `<div class="panel done-card"><div class="medal" aria-hidden="true">☀️</div><h2>오늘의 시사 끝!</h2>
       <p>낱말 ${s.w}/${s.wn} · 사실·의견 ${s.f}/${s.fn}</p><p class="muted">쓴 내용은 선생님께 말로 나눠 보세요.</p>
       <div class="row" style="justify-content:center"><button class="btn ghost" id="prev" type="button">이전</button></div></div>`);
     bindWrites();
@@ -1257,7 +1266,7 @@ function finishStep(bar, toStep){
     return;
   }
   if(tvMode){
-    show(bar + challengeBox() + `<div class="panel done-card"><div class="medal" aria-hidden="true">☀️</div><h2>오늘의 시사 끝!</h2>
+    show(bar + careerBox() + challengeBox() + `<div class="panel done-card"><div class="medal" aria-hidden="true">☀️</div><h2>오늘의 시사 끝!</h2>
       <div class="row" style="justify-content:center"><button class="btn ghost" id="prev" type="button">이전</button>
       <button class="btn" id="back" type="button">선생님 화면으로</button></div></div>`);
     prev.onclick = () => toStep(4);
@@ -1266,7 +1275,7 @@ function finishStep(bar, toStep){
   }
   const ans = collectAnswers();
   const empty = ans.filter(x => !x.a.trim() || x.a.endsWith('] ')).length;
-  show(bar + `<h2>선생님께 보내기</h2>${challengeBox()}
+  show(bar + `<h2>선생님께 보내기</h2>${careerBox()}${challengeBox()}
     <div class="panel"><p>낱말 <b>${s.w}/${s.wn}</b> · 사실·의견 <b>${s.f}/${s.fn}</b></p>
     ${ans.map(x => `<p class="muted">${esc(x.q)}</p><div class="answer">${esc(x.a) || '<i>비어 있어요</i>'}</div>`).join('')}</div>
     ${empty ? `<p class="muted">빈 칸이 ${empty}개 있어요. 그래도 보낼 수 있어요.</p>` : ''}
@@ -1283,7 +1292,7 @@ async function submit(ans, s){
   const wOK = (it.words||[]).map((x,k) => !!(state.words && state.words[k] === x.meaning));
   const fOK = (it.facts_opinions||[]).map((x,k) => !!(state.fo && state.fo[k] === x.answer));
   const detail = {v:1, rank:it.rank, words:wOK, fo:fOK, side:state.side || '', feeling:state.feeling || '', w5:state.w5 || {},
-    writes:Object.fromEntries(['impact_question','wonder_question','choose_question','other_side_question','why_question','rewrite_question','challenge']
+    writes:Object.fromEntries(['impact_question','wonder_question','choose_question','other_side_question','why_question','rewrite_question','career','challenge']
       .filter(k => state[k]).map(k => [k, String(state[k]).slice(0, 500)]))};
   const payload = JSON.stringify({app:'today-news', date:DAY.date, title:`[${it.rank}순위] ${it.title}`, number:STUDENT.number, name:STUDENT.name,
     words_score:`${s.w}/${s.wn} ${wOK.map(OX).join('')}`, fo_score:`${s.f}/${s.fn} ${fOK.map(OX).join('')}`, answers:ans, detail});
@@ -1370,7 +1379,10 @@ async function printSheet(it, withAnswers, D = DAY){
       <p class="small">기사에 없으면 '기사에 없음'이라고 써요.</p></div>
     <div class="box">${act}</div>
     <div class="box"><b class="t">④ 사실이면 '사', 의견이면 '의'</b>
-      <table>${(it.facts_opinions||[]).map(f=>`<tr><td>${esc(f.sentence)}</td><td style="width:14mm"></td></tr>`).join('')}</table></div></div>`;
+      <table>${(it.facts_opinions||[]).map(f=>`<tr><td>${esc(f.sentence)}</td><td style="width:14mm"></td></tr>`).join('')}</table></div>
+    ${it.career ? `<div class="box"><b class="t">⑤ 뉴스 속 직업</b>
+      <p>${it.career.jobs.map(j => `<b>${esc(j.job)}</b>: ${esc(j.does)}`).join('　/　')}</p>
+      <p class="q">✏️ ${esc(it.career.question)}</p>${lines(2)}</div>` : ''}</div>`;
   if(withAnswers){
     html += `<div class="pb"></div><h1>정답과 예시 답안</h1>
       <div class="box"><b class="t">낱말</b>${(it.words||[]).map(w=>`<p>${esc(w.word)}: ${esc(w.meaning)}</p>`).join('')}</div>
