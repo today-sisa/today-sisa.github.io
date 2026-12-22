@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 113,
+   "count": 119,
    "raw_entries": 120
   },
   {
@@ -15,8 +15,8 @@
   {
    "source": "SBS",
    "via": "direct",
-   "count": 16,
-   "raw_entries": 17
+   "count": 15,
+   "raw_entries": 16
   },
   {
    "source": "JTBC",
@@ -33,19 +33,19 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 94,
+   "count": 98,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 93,
+   "count": 94,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 94,
+   "count": 97,
    "raw_entries": 100
   },
   {
@@ -57,14 +57,14 @@
   {
    "source": "JTBC",
    "via": "google",
-   "count": 97,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 97,
-   "raw_entries": 100
+   "count": 91,
+   "raw_entries": 97
   }
  ],
  "notes": [],
@@ -82,62 +82,62 @@
   {
    "rank": 1,
    "type": "debate",
-   "source": "SBS",
-   "title": "무대 위 캐릭터가 '아이돌'?…'버추얼 아이돌' K팝 주류될까"
+   "source": "연합뉴스TV",
+   "title": "GMO 완전 표시제 시행…식품업계 우려도"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "MBC",
-   "title": "'日 최상위 안보문서'에 \"독도는 일본땅\"‥정부, 즉각 강경 대응"
+   "source": "SBS",
+   "title": "\"중국 쌀로 한국 파괴\" 충격 영상 일파만파…진실은?"
   },
   {
    "rank": 3,
    "type": "debate",
    "source": "SBS",
-   "title": "\"처방 안 될 약을 몰래…\" 청소년 오남용 안전장치는?"
+   "title": "\"AI로 5시간 뺏었고\"…무한 민원 후 황당 자랑글 '분통'"
   },
   {
    "rank": 4,
-   "type": "debate",
-   "source": "MBC",
-   "title": "AI로 해킹 막는다‥징역형 올리고 포상금 도입"
+   "type": "useful",
+   "source": "연합뉴스TV",
+   "title": "日 곰 이어 사슴까지 비상…美 주택가엔 퓨마가"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "SBS",
-   "title": "폭설에 사라진 길…'설악산 27km' 직접 밟아 뚫었다"
+   "source": "JTBC",
+   "title": "사흘에 한 번꼴 신모델…멈출 줄 모르는 AI 경쟁 [소셜픽]"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 2046,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 0,
-   "video_candidates": 2,
+   "body_chars": 1207,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 1757,
-   "video_candidates": 2,
+   "body_chars": 1302,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 1739,
+   "body_chars": 0,
    "video_candidates": 1,
    "video": true,
    "problems": [],
@@ -145,13 +145,15 @@
   },
   {
    "rank": 5,
-   "body_chars": 1779,
+   "body_chars": 0,
    "video_candidates": 2,
    "video": true,
-   "problems": [],
+   "problems": [
+    "발문 wonder_question이(가) 너무 김 (33자, 30자 이내로): 새로운 인공지능 기술에 대해 더 알고…"
+   ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-21T05:52+09:00"
+ "finished_at": "2026-12-22T11:16+09:00"
 }
