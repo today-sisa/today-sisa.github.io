@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 113,
+   "count": 111,
    "raw_entries": 120
   },
   {
@@ -33,38 +33,38 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 91,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 96,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 99,
+   "count": 100,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 90,
+   "count": 84,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 97,
+   "count": 99,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 92,
-   "raw_entries": 99
+   "count": 95,
+   "raw_entries": 100
   }
  ],
  "notes": [],
@@ -81,33 +81,33 @@
  "picks": [
   {
    "rank": 1,
-   "type": "debate",
-   "source": "MBC",
-   "title": "\"돈 없으면 죽으란 건가\"‥약값에 우는 환자들"
+   "type": "useful",
+   "source": "JTBC",
+   "title": "로봇 400대가 24시간 설거지만…5분마다 경험 공유 '집단 학습'"
   },
   {
    "rank": 2,
-   "type": "debate",
+   "type": "useful",
    "source": "SBS",
-   "title": "아빠는 '출입 금지'…아이 데리고 나갔다 '당혹'"
+   "title": "10월까지 출생아 7년 만에 최다…역대 최고 증가율"
   },
   {
    "rank": 3,
-   "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "충남 서천 규모 3.6 지진…올해 한반도 최대 규모 지진"
+   "type": "debate",
+   "source": "SBS",
+   "title": "새벽까지 부어라 마셔라?…\"짧고 굵게\" 사무실 송년회"
   },
   {
    "rank": 4,
    "type": "useful",
    "source": "JTBC",
-   "title": "아메리칸 드림은 옛말…72년 만에 '순이민' 감소"
+   "title": "친일행적·허위공적 등 확인된 독립유공자 24명 정부포상 취소"
   },
   {
    "rank": 5,
-   "type": "debate",
-   "source": "KBS",
-   "title": "‘공공기관 지방 이전’ 내일 발표…기관·규모 관심"
+   "type": "useful",
+   "source": "MBC",
+   "title": "미 반도체 통제법‥중국 \"보복\"·유럽·일본 '반발'"
   }
  ],
  "items": [
@@ -121,24 +121,21 @@
   },
   {
    "rank": 2,
-   "body_chars": 1976,
+   "body_chars": 981,
    "video_candidates": 2,
    "video": true,
-   "problems": [
-    "낱말 뜻 보기이(가) 너무 김 (21자, 20자 이내로): 아이에게 젖이나 밥을 먹이는 곳이에요…",
-    "낱말 뜻 보기이(가) 너무 김 (22자, 20자 이내로): 아이를 돌보기 위해 회사를 쉬는 거예…"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 924,
+   "body_chars": 1702,
    "video_candidates": 2,
    "video": true,
-   "problems": [],
-   "alerts": [
-    "아이들이 불안해할 수 있어요"
-   ]
+   "problems": [
+    "발문 issue이(가) 너무 김 (37자, 30자 이내로): 송년회는 식당 저녁 모임과 사무실 낮…"
+   ],
+   "alerts": []
   },
   {
    "rank": 4,
@@ -146,19 +143,21 @@
    "video_candidates": 1,
    "video": true,
    "problems": [
-    "육하원칙 why이(가) 너무 김 (20자, 18자 이내로): 나라 밖에서 들어오는 사람을 줄이려고…"
+    "발문 impact_question이(가) 너무 김 (33자, 30자 이내로): 가짜 독립유공자 상을 취소한 일은 어…"
    ],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 1013,
-   "video_candidates": 0,
-   "video": false,
-   "problems": [],
+   "body_chars": 0,
+   "video_candidates": 3,
+   "video": true,
+   "problems": [
+    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
+   ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-23T05:48+09:00"
+ "finished_at": "2026-12-24T05:58+09:00"
 }
