@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 111,
+   "count": 116,
    "raw_entries": 120
   },
   {
@@ -39,25 +39,25 @@
   {
    "source": "KBS",
    "via": "google",
-   "count": 93,
+   "count": 84,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 100,
+   "count": 99,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 84,
+   "count": 86,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 99,
+   "count": 96,
    "raw_entries": 100
   },
   {
@@ -82,59 +82,59 @@
   {
    "rank": 1,
    "type": "useful",
-   "source": "JTBC",
-   "title": "로봇 400대가 24시간 설거지만…5분마다 경험 공유 '집단 학습'"
+   "source": "연합뉴스TV",
+   "title": "스페이스X 로켓, 사상 첫 ’더블 캐치’ 성공"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "SBS",
-   "title": "10월까지 출생아 7년 만에 최다…역대 최고 증가율"
+   "source": "JTBC",
+   "title": "중국엔 \"더 휴전\" 동맹엔 \"더 사라\"…트럼프 '강약약강' 외교"
   },
   {
    "rank": 3,
-   "type": "debate",
-   "source": "SBS",
-   "title": "새벽까지 부어라 마셔라?…\"짧고 굵게\" 사무실 송년회"
+   "type": "useful",
+   "source": "MBC",
+   "title": "4인 가구 월 1천299만 원도‥공공임대 문턱 완화"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "JTBC",
-   "title": "친일행적·허위공적 등 확인된 독립유공자 24명 정부포상 취소"
+   "source": "연합뉴스TV",
+   "title": "마을 곳곳 누비며 행복 전하는 ’산타 버스’ [출근길인터뷰]"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "MBC",
-   "title": "미 반도체 통제법‥중국 \"보복\"·유럽·일본 '반발'"
+   "source": "SBS",
+   "title": "'풍덩' 2분 뒤 하늘에서 툭…반포대교에 숨겨진 비결"
   }
  ],
  "items": [
   {
    "rank": 1,
    "body_chars": 0,
-   "video_candidates": 1,
+   "video_candidates": 6,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 2,
-   "body_chars": 981,
+   "body_chars": 1748,
    "video_candidates": 2,
    "video": true,
    "problems": [],
-   "alerts": []
+   "alerts": [
+    "민감한 인물이 등장해요"
+   ]
   },
   {
    "rank": 3,
-   "body_chars": 1702,
+   "body_chars": 0,
    "video_candidates": 2,
    "video": true,
-   "problems": [
-    "발문 issue이(가) 너무 김 (37자, 30자 이내로): 송년회는 식당 저녁 모임과 사무실 낮…"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
@@ -142,22 +142,18 @@
    "body_chars": 0,
    "video_candidates": 1,
    "video": true,
-   "problems": [
-    "발문 impact_question이(가) 너무 김 (33자, 30자 이내로): 가짜 독립유공자 상을 취소한 일은 어…"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 0,
-   "video_candidates": 3,
-   "video": true,
-   "problems": [
-    "한쪽으로 기운 표현: 충격 (제목·요약·발문은 중립적으로)"
-   ],
+   "body_chars": 1719,
+   "video_candidates": 1,
+   "video": false,
+   "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-24T05:58+09:00"
+ "finished_at": "2026-12-25T05:47+09:00"
 }
