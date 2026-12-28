@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 115,
+   "count": 116,
    "raw_entries": 120
   },
   {
@@ -33,38 +33,38 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 86,
+   "count": 93,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 82,
+   "count": 85,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 96,
+   "count": 92,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 86,
+   "count": 80,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 93,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 98,
-   "raw_entries": 100
+   "count": 94,
+   "raw_entries": 99
   }
  ],
  "notes": [],
@@ -77,47 +77,49 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-lite-latest",
+ "model": "gemini-flash-latest",
  "picks": [
   {
    "rank": 1,
    "type": "debate",
    "source": "JTBC",
-   "title": "[인터뷰] \"직원 불편이 반대 이유 될 순 없어…'한은 이전' 득실 따져야\""
+   "title": "쿠바 대통령 \"비열한 공격이자 중상모략\"...국제사회도 미국 규탄"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "연합뉴스TV",
-   "title": "비싸진 겨울간식…호떡·핫도그·고구마 가격 올라"
+   "source": "JTBC",
+   "title": "일본인 3명 중 2명은 싫다했는데…이젠 \"한국 좋다\" 비호감 앞질러"
   },
   {
    "rank": 3,
    "type": "useful",
-   "source": "SBS",
-   "title": "'큼지막한 자막' 낭만극장마저…갈 곳 잃은 어르신들"
+   "source": "JTBC",
+   "title": "녹은 눈 다시 얼어붙는다…보이지 않는 살얼음 주의"
   },
   {
    "rank": 4,
-   "type": "debate",
-   "source": "JTBC",
-   "title": "[인터뷰] AI 시대, 인간은 어떻게?…김경일 교수가 짚은 '중요한 변수'"
+   "type": "useful",
+   "source": "YTN",
+   "title": "\"굴 안 먹어도 전파 가능\"...겨울철 노로바이러스 기승"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "KBS",
-   "title": "끊어진 다리 ‘뚝딱’ 연결…K-2 전차도 무사통과"
+   "source": "SBS",
+   "title": "코로나 때보다 더해…'나 홀로' 버티는 벼랑 끝 자영업"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1217,
-   "video_candidates": 2,
+   "body_chars": 1476,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
-   "alerts": []
+   "alerts": [
+    "아이들이 불안해할 수 있어요"
+   ]
   },
   {
    "rank": 2,
@@ -129,8 +131,8 @@
   },
   {
    "rank": 3,
-   "body_chars": 1728,
-   "video_candidates": 2,
+   "body_chars": 1746,
+   "video_candidates": 3,
    "video": true,
    "problems": [],
    "alerts": []
@@ -140,22 +142,18 @@
    "body_chars": 0,
    "video_candidates": 2,
    "video": true,
-   "problems": [
-    "한쪽으로 기운 표현: 꼭 필요한 (제목·요약·발문은 중립적으로)"
-   ],
+   "problems": [],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 0,
+   "body_chars": 1649,
    "video_candidates": 2,
    "video": true,
-   "problems": [
-    "학습용 기사가 너무 짧음 (418자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
-   ],
+   "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-28T05:51+09:00"
+ "finished_at": "2026-12-29T05:49+09:00"
 }
