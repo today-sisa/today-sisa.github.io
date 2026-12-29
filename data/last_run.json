@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 116,
+   "count": 115,
    "raw_entries": 120
   },
   {
@@ -33,37 +33,37 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 93,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 85,
+   "count": 90,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 92,
+   "count": 100,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 80,
+   "count": 84,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 97,
+   "count": 96,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 94,
+   "count": 96,
    "raw_entries": 99
   }
  ],
@@ -82,78 +82,78 @@
   {
    "rank": 1,
    "type": "debate",
-   "source": "JTBC",
-   "title": "쿠바 대통령 \"비열한 공격이자 중상모략\"...국제사회도 미국 규탄"
+   "source": "SBS",
+   "title": "\"합격하면 1억\" 30명 줄줄이…미국 '감독관'도 매수했다"
   },
   {
    "rank": 2,
    "type": "useful",
-   "source": "JTBC",
-   "title": "일본인 3명 중 2명은 싫다했는데…이젠 \"한국 좋다\" 비호감 앞질러"
+   "source": "SBS",
+   "title": "유리지갑 터는 '스텔스 증세'…정부, 과표 구간 손질한다"
   },
   {
    "rank": 3,
-   "type": "useful",
+   "type": "debate",
    "source": "JTBC",
-   "title": "녹은 눈 다시 얼어붙는다…보이지 않는 살얼음 주의"
+   "title": "\"입주민만\" 어쩔 수 없다? '외부인 출입 금지' 이제 그만"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "YTN",
-   "title": "\"굴 안 먹어도 전파 가능\"...겨울철 노로바이러스 기승"
+   "source": "연합뉴스",
+   "title": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서"
   },
   {
    "rank": 5,
    "type": "useful",
    "source": "SBS",
-   "title": "코로나 때보다 더해…'나 홀로' 버티는 벼랑 끝 자영업"
+   "title": "진도서 유출 기름, 100㎞ 떨어진 제주 어장까지 덮쳤다"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1476,
-   "video_candidates": 1,
-   "video": true,
-   "problems": [],
-   "alerts": [
-    "아이들이 불안해할 수 있어요"
-   ]
-  },
-  {
-   "rank": 2,
-   "body_chars": 0,
-   "video_candidates": 1,
+   "body_chars": 1720,
+   "video_candidates": 2,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
+   "rank": 2,
+   "body_chars": 1823,
+   "video_candidates": 2,
+   "video": true,
+   "problems": [],
+   "alerts": [
+    "민감한 인물이 등장해요"
+   ]
+  },
+  {
    "rank": 3,
-   "body_chars": 1746,
-   "video_candidates": 3,
+   "body_chars": 0,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 0,
-   "video_candidates": 2,
-   "video": true,
+   "body_chars": 1126,
+   "video_candidates": 0,
+   "video": false,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 5,
-   "body_chars": 1649,
-   "video_candidates": 2,
-   "video": true,
+   "body_chars": 1546,
+   "video_candidates": 0,
+   "video": false,
    "problems": [],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-29T05:49+09:00"
+ "finished_at": "2026-12-30T05:56+09:00"
 }
