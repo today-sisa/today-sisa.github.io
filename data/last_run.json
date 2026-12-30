@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 115,
+   "count": 112,
    "raw_entries": 120
   },
   {
@@ -33,7 +33,7 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 96,
+   "count": 93,
    "raw_entries": 100
   },
   {
@@ -51,19 +51,19 @@
   {
    "source": "SBS",
    "via": "google",
-   "count": 84,
+   "count": 82,
    "raw_entries": 100
   },
   {
    "source": "JTBC",
    "via": "google",
-   "count": 96,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 96,
+   "count": 99,
    "raw_entries": 99
   }
  ],
@@ -77,43 +77,43 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-latest",
+ "model": "gemini-flash-lite-latest",
  "picks": [
   {
    "rank": 1,
    "type": "debate",
    "source": "SBS",
-   "title": "\"합격하면 1억\" 30명 줄줄이…미국 '감독관'도 매수했다"
+   "title": "네이버·두나무 결합 막았다…공정위 \"소비자 피해 우려\""
   },
   {
    "rank": 2,
-   "type": "useful",
-   "source": "SBS",
-   "title": "유리지갑 터는 '스텔스 증세'…정부, 과표 구간 손질한다"
+   "type": "debate",
+   "source": "JTBC",
+   "title": "'한숨 푹푹' 상담원 괴롭히던 AI 비서 전화, 끊어도 된다"
   },
   {
    "rank": 3,
-   "type": "debate",
-   "source": "JTBC",
-   "title": "\"입주민만\" 어쩔 수 없다? '외부인 출입 금지' 이제 그만"
+   "type": "useful",
+   "source": "SBS",
+   "title": "\"올해 마지막 해넘이 보기 어려울 듯\"…31일 전국 눈·비"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "연합뉴스",
-   "title": "스페이스X, 달-지구 위성통신 '루나링크' 추진…FCC에 신청서"
+   "source": "KBS",
+   "title": "제주항에 22일째 머무는 어린 참돌고래…건강 상태는?"
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "SBS",
-   "title": "진도서 유출 기름, 100㎞ 떨어진 제주 어장까지 덮쳤다"
+   "source": "MBC",
+   "title": "靑 \"연말연시 사이버 공격 특별 대응\"‥핵심 시스템 3천 개 점검"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1720,
+   "body_chars": 1624,
    "video_candidates": 2,
    "video": true,
    "problems": [],
@@ -121,25 +121,25 @@
   },
   {
    "rank": 2,
-   "body_chars": 1823,
-   "video_candidates": 2,
+   "body_chars": 0,
+   "video_candidates": 1,
    "video": true,
-   "problems": [],
-   "alerts": [
-    "민감한 인물이 등장해요"
-   ]
+   "problems": [
+    "요약 문장이(가) 너무 김 (37자, 35자 이내로): 사람을 지키는 기준이라는 생각과 서비…"
+   ],
+   "alerts": []
   },
   {
    "rank": 3,
-   "body_chars": 0,
-   "video_candidates": 1,
+   "body_chars": 1770,
+   "video_candidates": 3,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 4,
-   "body_chars": 1126,
+   "body_chars": 0,
    "video_candidates": 0,
    "video": false,
    "problems": [],
@@ -147,13 +147,15 @@
   },
   {
    "rank": 5,
-   "body_chars": 1546,
+   "body_chars": 0,
    "video_candidates": 0,
    "video": false,
-   "problems": [],
+   "problems": [
+    "학습용 기사가 너무 짧음 (309자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+   ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-30T05:56+09:00"
+ "finished_at": "2026-12-31T05:53+09:00"
 }
