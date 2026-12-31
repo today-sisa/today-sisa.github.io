@@ -3,7 +3,7 @@
   {
    "source": "연합뉴스",
    "via": "direct",
-   "count": 112,
+   "count": 113,
    "raw_entries": 120
   },
   {
@@ -33,25 +33,25 @@
   {
    "source": "YTN",
    "via": "google",
-   "count": 93,
+   "count": 90,
    "raw_entries": 100
   },
   {
    "source": "KBS",
    "via": "google",
-   "count": 90,
+   "count": 91,
    "raw_entries": 100
   },
   {
    "source": "MBC",
    "via": "google",
-   "count": 100,
+   "count": 97,
    "raw_entries": 100
   },
   {
    "source": "SBS",
    "via": "google",
-   "count": 82,
+   "count": 84,
    "raw_entries": 100
   },
   {
@@ -63,8 +63,8 @@
   {
    "source": "연합뉴스TV",
    "via": "google",
-   "count": 99,
-   "raw_entries": 99
+   "count": 97,
+   "raw_entries": 100
   }
  ],
  "notes": [],
@@ -77,62 +77,62 @@
   "KBS": 17,
   "MBC": 17
  },
- "model": "gemini-flash-lite-latest",
+ "model": "gemini-flash-latest",
  "picks": [
   {
    "rank": 1,
-   "type": "debate",
-   "source": "SBS",
-   "title": "네이버·두나무 결합 막았다…공정위 \"소비자 피해 우려\""
+   "type": "useful",
+   "source": "JTBC",
+   "title": "\"2027년 어떨 것 같아?\" AI에 물었더니…'18개 사건' 예측"
   },
   {
    "rank": 2,
-   "type": "debate",
-   "source": "JTBC",
-   "title": "'한숨 푹푹' 상담원 괴롭히던 AI 비서 전화, 끊어도 된다"
+   "type": "useful",
+   "source": "연합뉴스TV",
+   "title": "휘발유 가격 상한 푼다…리터당 20원 더 떨어질 듯"
   },
   {
    "rank": 3,
    "type": "useful",
    "source": "SBS",
-   "title": "\"올해 마지막 해넘이 보기 어려울 듯\"…31일 전국 눈·비"
+   "title": "새해 혼인 신고 부부에 100만 원…첫째 낳으면 1천만 원"
   },
   {
    "rank": 4,
    "type": "useful",
-   "source": "KBS",
-   "title": "제주항에 22일째 머무는 어린 참돌고래…건강 상태는?"
+   "source": "YTN",
+   "title": "내년부터 종이팩만 따로 분리배출...\"헹궈서 납작하게\""
   },
   {
    "rank": 5,
    "type": "useful",
-   "source": "MBC",
-   "title": "靑 \"연말연시 사이버 공격 특별 대응\"‥핵심 시스템 3천 개 점검"
+   "source": "YTN",
+   "title": "'스포츠·공연 복합형 돔구장' 후보지로 부산·인천 선정"
   }
  ],
  "items": [
   {
    "rank": 1,
-   "body_chars": 1624,
+   "body_chars": 0,
    "video_candidates": 2,
+   "video": true,
+   "problems": [
+    "발문 impact_question이(가) 너무 김 (31자, 30자 이내로): 인공지능의 미래 예측은 우리 생활에 …"
+   ],
+   "alerts": []
+  },
+  {
+   "rank": 2,
+   "body_chars": 1105,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
   },
   {
-   "rank": 2,
-   "body_chars": 0,
-   "video_candidates": 1,
-   "video": true,
-   "problems": [
-    "요약 문장이(가) 너무 김 (37자, 35자 이내로): 사람을 지키는 기준이라는 생각과 서비…"
-   ],
-   "alerts": []
-  },
-  {
    "rank": 3,
-   "body_chars": 1770,
-   "video_candidates": 3,
+   "body_chars": 1850,
+   "video_candidates": 1,
    "video": true,
    "problems": [],
    "alerts": []
@@ -140,22 +140,22 @@
   {
    "rank": 4,
    "body_chars": 0,
-   "video_candidates": 0,
-   "video": false,
+   "video_candidates": 1,
+   "video": true,
    "problems": [],
    "alerts": []
   },
   {
    "rank": 5,
    "body_chars": 0,
-   "video_candidates": 0,
-   "video": false,
+   "video_candidates": 8,
+   "video": true,
    "problems": [
-    "학습용 기사가 너무 짧음 (309자) — happened 3문단(문단마다 3~4문장) + why 3~4문장, 합쳐서 500~800자로 다시 쓸 것"
+    "육하원칙 why이(가) 너무 김 (19자, 18자 이내로): 스포츠와 공연 시설을 함께 늘리려고…"
    ],
    "alerts": []
   }
  ],
  "status": "성공",
- "finished_at": "2026-12-31T05:53+09:00"
+ "finished_at": "2027-01-01T05:43+09:00"
 }
